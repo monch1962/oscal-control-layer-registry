@@ -74,22 +74,22 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 
 **Total CIRMP Controls:** ~25–30 controls (mapped to NIST 800-53)
 
-### **AESCSF (Australian Essential Eight Cyber Security Framework)**
+### **AESCSF (Australian Energy Sector Cyber Security Framework)**
 
-**AESCSF Definition:** Australian Essential Eight Cyber Security Framework (developed by ACSC). Provides essential security measures for Australian organizations to mitigate cyber threats. Core controls: application whitelisting, patch management, Multi-Factor Authentication (MFA), encryption, user access controls, security monitoring, event logging, incident response.
+**AESCSF Definition:** Australian Energy Sector Cyber Security Framework. Provides cyber security guidelines and control frameworks for critical energy infrastructure assets (power generation, transmission, distribution, control systems). Addresses critical infrastructure protection and operational resilience in energy sector.
 
 **Applicability to Fintech:**
-- Essential baseline security controls for all Australian organizations, including fintech
-- Reinforces Phase 1 controls (access control, encryption, logging, incident response)
-- Specifically addresses Australian cyber threat landscape
+- Fintech companies providing payment systems, settlement networks, or financial services to energy sector companies (utilities, retailers, generators)
+- Energy retailers and market operators require compliance with AESCSF for critical infrastructure protection
+- Fintech platforms serving energy sector (invoicing, billing, automated payments, settlement systems) must align with energy sector cyber security requirements
 - Complementary to Phase 1 fintech controls (CPS-234, PCI, AML/CFT) and Phase 1.1 frameworks (SOC 2, CIRMP)
 
 **Phase 1.1 Scope:**
-1. Download official AESCSF framework (from ACSC https://www.cyber.gov.au/)
-2. Map AESCSF core controls to NIST 800-53 families (SI, SI-02, IA, IA-02, SI-07, AU-02, AU-06, IR-01)
-3. Create ~20–25 AESCSF control definitions (application control, patch management, MFA, encryption, monitoring, incident response)
-4. Add fintech-specific guidance (how payment processors, neobanks, fintech platforms implement AESCSF)
-5. Design evidence templates (patch logs, MFA configuration, encryption certificates, monitoring dashboards)
+1. Download official AESCSF framework (from ACSC or relevant energy regulator)
+2. Map AESCSF control components to NIST 800-53 families (CA, SI, IA, AU, IR, CP, CM)
+3. Create ~20–25 AESCSF control definitions (operational resilience, control system security, incident response, asset management)
+4. Add fintech-specific guidance (how payment processors, settlement platforms, energy billing systems implement AESCSF)
+5. Design evidence templates (operational logs, control system access logs, incident reports, resilience test results)
 6. Governance board approval (bi-weekly review)
 7. Merge into v1.1.0 release alongside SOC 2 + CIRMP
 
@@ -159,22 +159,22 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 **Task:** Download & validate official AESCSF framework
 
 - [ ] **Download AESCSF Framework**
-  - Official source: Australian Cyber Security Centre (ACSC) https://www.cyber.gov.au/
-  - Document: Australian Essential Eight Cyber Security Framework, core controls guidance
-  - Confirm: Version, publication date, applicability to fintech
+  - Official source: Australian Cyber Security Centre (ACSC) or relevant energy sector regulator
+  - Document: Australian Energy Sector Cyber Security Framework, control guidelines
+  - Confirm: Version, publication date, applicability to fintech serving energy sector
 
 - [ ] **Map AESCSF → NIST 800-53**
-  - Create CSV: AESCSF Control / NIST 800-53 Family / Mapping Rationale
-  - Focus on NIST families: SI (system and information integrity), IA (identification & authentication), AU (audit & accountability), IR (incident response)
-  - Core AESCSF controls: application whitelisting, patch management, MFA, encryption, user access controls, monitoring, logging, incident response
-  - Document: Gaps between AESCSF and NIST (overlaps with Phase 1 fintech controls?)
-  - Example mapping: "AESCSF MFA" → NIST IA-02, IA-04; "AESCSF Patch Management" → NIST SI-02
+  - Create CSV: AESCSF Control / Category / NIST 800-53 Family / Mapping Rationale
+  - Focus on NIST families: CA (security assessment), SI (system integrity), IA (identification/auth), AU (audit), IR (incident response), CP (contingency planning), CM (configuration management)
+  - Core AESCSF controls: operational resilience, control system security, incident response, asset management, supply chain security
+  - Document: Gaps between AESCSF and NIST (overlaps with Phase 1 fintech controls or CIRMP?)
+  - Example mapping: "AESCSF Operational Resilience" → NIST CP-02, CP-04; "AESCSF Control System Security" → NIST SI-04, SI-07
 
-- [ ] **Assess Fintech Applicability & Overlap with Phase 1**
-  - For each AESCSF control: Feasible for payment processors, neobanks, fintech platforms?
-  - Mark: APPLICABLE, PARTIAL, NOT APPLICABLE
-  - **Overlap check:** How does AESCSF overlap with Phase 1 fintech controls (access control, encryption, logging, incident response)?
-  - Rationale: Where does AESCSF reinforce Phase 1 controls? Where does it add new guidance?
+- [ ] **Assess Fintech Applicability & Overlap**
+  - For each AESCSF control: Feasible for fintech serving energy sector (payment processors, settlement platforms, energy billing systems)?
+  - Mark: APPLICABLE (energy fintech), PARTIAL (broader fintech use), NOT APPLICABLE
+  - **Overlap check:** How does AESCSF overlap with Phase 1 fintech controls or Phase 1.1 CIRMP?
+  - Rationale: Where does AESCSF add unique guidance for energy sector fintech? Where is it redundant with other frameworks?
 
 **Deliverable:** AESCSF Mapping Matrix (CSV, 20–25 controls × 7 columns)
 
@@ -195,38 +195,42 @@ For each of 25–30 CIRMP controls, create YAML definition (see example below fo
 For each of 20–25 AESCSF controls, create YAML definition:
 
 ```yaml
-control_id: AESCSF-SI-01
-title: "Multi-Factor Authentication (MFA) Implementation"
-source: "Australian Essential Eight Cyber Security Framework, ACSC"
-nist_mapping: "IA-02, IA-04"
+control_id: AESCSF-OP-01
+title: "Operational Resilience & Control System Security"
+source: "Australian Energy Sector Cyber Security Framework"
+nist_mapping: "CP-02, CP-04, SI-04, SI-07"
 narrative: |
-  Implement multi-factor authentication (MFA) for all users accessing 
-  systems and applications. MFA is essential baseline security for 
-  Australian organizations to mitigate cyber threats (phishing, credential 
-  compromise, unauthorized access).
+  Energy infrastructure operators must maintain operational resilience and 
+  secure control systems to prevent disruption to energy supply and protect 
+  critical infrastructure from cyber threats.
   
-  For fintech: MFA is critical for payment processors, neobanks, fintech 
-  platforms to protect customer accounts, prevent fraud, and meet regulatory 
-  compliance (CPS-234, PCI DSS).
+  For fintech: Fintech platforms serving energy sector (payment processors, 
+  settlement networks, billing systems) must align with energy operational 
+  resilience requirements to ensure continuity of financial services for 
+  energy companies.
 
 fintech_implementation: |
-  Payment Processor: MFA for all production access (API keys, payment gateway 
-  administration, settlement controls). Use authenticator apps (Google Authenticator, 
-  Microsoft Authenticator), hardware tokens (YubiKey), or SMS (fallback only).
+  Energy Payment Processor: Ensure 99.9%+ uptime for energy utility payment 
+  processing. Implement redundant systems, failover mechanisms, disaster 
+  recovery plans. Validate compatibility with energy operator SCADA/control 
+  system integration requirements. Provide real-time transaction monitoring 
+  for large volumes (utility billing, market settlement).
   
-  Neobank: MFA for customer login (all mobile + web access), customer support 
-  staff (admin access), and system administrators (critical operations). Consider 
-  biometric options (fingerprint, face recognition) for customer-facing MFA.
+  Energy Settlement Platform: Ensure settlement matching resilience for energy 
+  market operations. Implement control system security (air-gapped or VPN-based 
+  access to critical settlement logic). Provide audit trails for regulatory 
+  compliance (AESO, NEMCO, etc.).
   
-  Fintech Platform: MFA for all users (borrowers, lenders, internal staff). 
-  Enforce for sensitive operations (loan approval, fund transfer, data access).
+  Energy Billing System: Ensure billing accuracy and system availability during 
+  peak demand periods. Implement access controls for critical billing calculations. 
+  Provide incident response capabilities for billing errors or service disruptions.
 
 evidence_types:
-  - MFA configuration audit (% of users with MFA enabled)
-  - MFA failed/successful authentication logs
-  - MFA policy document (signed by security/compliance officer)
-  - MFA hardware token inventory (if applicable)
-  - User access audit (MFA enrollment confirmation)
+  - Uptime/availability logs (99.9%+ target confirmation)
+  - Disaster recovery test results (failover capability confirmed)
+  - Control system access logs (restricted to authorized personnel)
+  - Settlement matching audit trail (transaction integrity verification)
+  - Incident response records (billing errors, service disruptions, resolution)
 ```
 
 **Deliverable:** 50 SOC 2 + 25–30 CIRMP + 20–25 AESCSF Control YAML definitions + Evidence templates (~95–105 controls total)
