@@ -247,6 +247,38 @@
       "lastReviewDate": "2026-12-10"
     },
     {
+      "regulatory": "Security of Critical Infrastructure Act 2018 (SOCI Act) & CIRMP Rules 2023",
+      "jurisdiction": "Australia",
+      "applicableTo": [
+        "Critical Infrastructure",
+        "Essential Services",
+        "Material Suppliers"
+      ],
+      "mappedCatalogs": [
+        {
+          "catalogId": "soci-act",
+          "relationship": "native",
+          "coverage": "SOCI Act cyber / risk-management obligations (Parts 2A-2C)",
+          "notes": "The SOCI Act's cyber-security and risk-management obligations are modeled as an analyst-maintained, unofficial OSCAL catalogue (monch1962/oscal-cirmp-soci, pinned compilation C2026C00213). Use for planning and cross-walk, not as the legal basis for sign-off without counsel review. Coverage is an illustrative analyst estimate, not a regulator-verified mapping."
+        },
+        {
+          "catalogId": "cirmp",
+          "relationship": "native",
+          "coverage": "CIRMP Part 2 risk-management program obligations (baseline + enhanced)",
+          "notes": "The CIRMP Rules obligations are modeled as an analyst-maintained, unofficial OSCAL catalogue (monch1962/oscal-cirmp-soci, pinned compilation F2026C00562). Use for planning and cross-walk, not as the legal basis for sign-off without counsel review. Coverage is an illustrative analyst estimate, not a regulator-verified mapping."
+        },
+        {
+          "catalogId": "nist-800-53-rev5.2.0",
+          "relationship": "complementary",
+          "coverage": "60%",
+          "notes": "NIST 800-53 provides detailed control granularity beyond the SOCI/CIRMP obligation-level catalogue where a broader security program is required. Coverage is an illustrative analyst estimate, not a regulator-verified mapping."
+        }
+      ],
+      "regulatoryBody": "Department of Home Affairs / Federal Register of Legislation",
+      "auNzNotes": "SOCI Act critical-infrastructure obligations apply to Australian operators of critical infrastructure assets; CIRMP is the risk-management program regime under the Act. New Zealand has no direct equivalent.",
+      "lastReviewDate": "2026-12-10"
+    },
+    {
       "regulatory": "NIST SP 800-171 Revision 3 (CUI Protection) - AU/NZ Defense Contractors",
       "jurisdiction": "Australia & New Zealand (US Defense Supply Chain)",
       "applicableTo": [
@@ -332,6 +364,8 @@
       ],
       "criticalInfrastructure": [
         "Australian ISM",
+        "CIRMP Rules 2023 (SOCI Act)",
+        "SOCI Act 2018",
         "NIST 800-53",
         "CIS Controls",
         "Sector-specific guidance"
@@ -364,7 +398,8 @@
       "criticalInfrastructure": [
         "NZ ISM",
         "NIST 800-53",
-        "CIS Controls"
+        "CIS Controls",
+        "CIRMP Rules 2023 / SOCI Act 2018 (for assets serving AU critical infrastructure)"
       ]
     }
   },

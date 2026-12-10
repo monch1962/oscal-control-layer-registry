@@ -9,7 +9,7 @@
 
 ## EXECUTIVE SUMMARY
 
-Mantel Group has committed to evolving the **oscal-catalog-registry** from a control taxonomy reference into a comprehensive fintech compliance capability platform. After a **6-hat structured analysis** (Blue, White, Green, Yellow, Black, Red thinking), the recommended path is:
+Mantel Group has committed to evolving the **oscal-control-layer-registry** from a control taxonomy reference into a comprehensive fintech compliance capability platform. After a **6-hat structured analysis** (Blue, White, Green, Yellow, Black, Red thinking), the recommended path is:
 
 **Phase 1 (Weeks 1–12):** Fintech MVP + SSP Templates  
 - **Success Probability:** 70–75% (vs. 50–65% baseline)
@@ -192,7 +192,7 @@ Mantel Group has committed to evolving the **oscal-catalog-registry** from a con
 ## GITHUB REPO STRUCTURE (Expected After Phase 1)
 
 ```
-oscal-catalog-registry/
+oscal-control-layer-registry/
 ├── catalogs/
 │   └── fintech-controls-v1.0/
 │       ├── controls.yaml (AML, KYC, fraud, wire, privacy, AC, logging, IR/BC)

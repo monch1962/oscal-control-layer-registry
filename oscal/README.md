@@ -1,0 +1,41 @@
+# Vendored OSCAL catalogs
+
+This directory vendors the **actual OSCAL catalogs** this registry curates, so a
+consumer can pull them from the repo rather than following a link. It is
+deliberately distinct from `catalogs/` (the reference *cards* that describe each
+framework); this is the machine-readable content those cards point to.
+
+| File | Catalog | Status |
+|---|---|---|
+| `cirmp-rules.catalog.json` | CIRMP Rules 2023 (LIN 23/006) obligations | analyst-maintained, unofficial |
+| `soci-act.catalog.json` | SOCI Act 2018 cyber / risk-management obligations | analyst-maintained, unofficial |
+| `VERSION-VERIFICATION.md` | Record the vendored text was verified against the Federal Register (2026-12-10) | — |
+
+## Provenance (why these are unofficial)
+
+Neither the CIRMP Rules nor the SOCI Act has a **regulator-published** OSCAL
+catalog. The catalogs here are **analyst-maintained, unofficial** derivations:
+converted from the compiled instrument, pinned to a specific compilation, and
+cross-verified against the Federal Register. Each catalog's `metadata.props`
+records the pin: `registration-id` (principal instrument), `compilation-id`
+(the exact compilation), `verified-at`, `licence`, and a `provenance` use-gate
+(planning / cross-walk, not the legal basis for an assurance sign-off).
+
+- **CIRMP Rules** — principal instrument `F2023L00112`; compilation id
+  `F2026C00562` (Compilation No. 2, compilation date 10 June 2026).
+- **SOCI Act** — principal instrument `C2018A00029`; compilation id
+  `C2026C00213` (Compilation No. 9, compilation date 4 June 2026).
+
+Validate against the pinned `schemas/` (NIST OSCAL catalog v1.2.3) and the
+compiled legislation before relying on these in an engagement.
+
+## Refreshing
+
+If either instrument is amended and a newer compilation is published, the
+catalog must be re-derived and re-pinned before the vendored copy is updated —
+do not hand-edit the JSON. Regeneration is deterministic from the obligation
+data and structured per the catalog's own generator; update the pin in
+`VERSION-VERIFICATION.md` at the same time.
+
+**Last updated:** 2026-12-10 — catalogs verified against the Federal Register,
+validated against the NIST OSCAL catalog schema v1.2.3.

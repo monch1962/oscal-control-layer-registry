@@ -1,0 +1,639 @@
+{
+  "catalog": {
+    "uuid": "0fca622f-2a72-574a-a099-d924a064689a",
+    "metadata": {
+      "title": "CIRMP Rules 2023 — obligations (unofficial)",
+      "published": "2026-06-10T00:00:00Z",
+      "last-modified": "2026-12-10T00:00:00Z",
+      "version": "Security of Critical Infrastructure (Critical Infrastructure risk management program) Rules (LIN 23/006) 2023 — Compilation No. 2, compilation date 10 June 2026",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "osc-version",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "Security of Critical Infrastructure (Critical Infrastructure risk management program) Rules (LIN 23/006) 2023 — Compilation No. 2, compilation date 10 June 2026"
+        },
+        {
+          "name": "osc-version-as-of-compilation-date",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "2026-06-10"
+        },
+        {
+          "name": "generated-at",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "2026-12-10T00:00:00Z"
+        },
+        {
+          "name": "status",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "unofficial"
+        },
+        {
+          "name": "maintainer",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "analyst-maintained"
+        },
+        {
+          "name": "licence",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "Catalogue content: CC0 (public domain). Underlying Commonwealth legislation remains subject to Crown copyright (CC BY 4.0); see the vendored source."
+        },
+        {
+          "name": "registration-id",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "F2023L00112"
+        },
+        {
+          "name": "compilation-id",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "F2026C00562"
+        },
+        {
+          "name": "compilation",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "Compilation No. 2"
+        },
+        {
+          "name": "verified-at",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "2026-12-10"
+        },
+        {
+          "name": "provenance",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "Converted from the compiled instrument (Security of Critical Infrastructure (Critical Infrastructure risk management program) Rules (LIN 23/006) 2023, Compilation No. 2, compilation id F2026C00562, registered F2023L00112); see source/. This catalogue is analyst-maintained for scoping, planning and cross-walk use, not legal advice: it summarises obligations as a faithful plain-language paraphrase and does not certify compliance or reproduce the legal text verbatim. Verify any obligation against the compiled legislation before relying on it in an engagement."
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "general",
+        "class": "obligation-group",
+        "title": "General",
+        "controls": [
+          {
+            "id": "CIRMP-S6",
+            "class": "obligation",
+            "title": "Material risk (definition)",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s6"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.6"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S6-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.6"
+                  }
+                ],
+                "prose": "Material risk for a critical infrastructure asset includes: (a) a stoppage or major slowdown of the asset's function for an unmanageable period; (b) a substantive loss of access to, or deliberate or accidental manipulation of, a critical component of the asset; (c) an interference with the asset's operational technology or information communication technology essential to its function; (d) the storage, transmission or processing of sensitive operational information outside Australia; (e) remote access to operational control or operational monitoring systems of the asset; and (f) impact to the availability, integrity, reliability or confidentiality of the data storage system holding business critical data."
+              }
+            ]
+          },
+          {
+            "id": "CIRMP-S7",
+            "class": "obligation",
+            "title": "General — all hazards",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s7"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.7"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S7-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.7"
+                  }
+                ],
+                "prose": "The responsible entity must establish and maintain a process or system in its CIRMP to: identify the operational context of the asset; identify the material risks to the asset; so far as reasonably practicable, minimise or eliminate the material risks and mitigate the relevant impact of each hazard on the asset; review the CIRMP to ensure compliance with s.30AE of the Act; and keep the CIRMP current to comply with s.30AF. It must also have regard to whether the CIRMP describes the outcome of the risk identification, interdependencies between the asset and other critical infrastructure assets, the positions responsible for developing/reviewing the CIRMP and their contact details, the risk management methodology used, and the circumstances in which the CIRMP will be reviewed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "general-enhanced",
+        "class": "obligation-group",
+        "title": "General (enhanced)",
+        "controls": [
+          {
+            "id": "CIRMP-S6A",
+            "class": "obligation",
+            "title": "Additional material risks — enhanced requirements",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s6a"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.6A"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S6A-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.6A"
+                  }
+                ],
+                "prose": "For a CI asset specified in subsection 4A(1) (enhanced requirements), the responsible entity must establish and maintain a process or system in its CIRMP to, so far as reasonably practicable, minimise or eliminate the additional material risks: (a) any impairment of the asset's functions that could prejudice Australia's social stability, economic stability, national security or defence; (b) compromise or impairment of the asset's functions due to or in connection with foreign ownership, control or influence (FOCI); (c) offshore or remote access to critical components; and (d) offshore or remote access to business critical data."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cyber-and-information-security",
+        "class": "obligation-group",
+        "title": "Cyber and information security",
+        "controls": [
+          {
+            "id": "CIRMP-S8",
+            "class": "obligation",
+            "title": "Cyber and information security hazards",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s8"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.8"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S8-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.8"
+                  }
+                ],
+                "prose": "The responsible entity must establish and maintain a process or system in its CIRMP to, so far as reasonably practicable: minimise or eliminate any material risk of a cyber and information security hazard occurring; and mitigate the relevant impact of such a hazard on the asset. Within 12 months after the end of the applicable period (s.4(2)), the entity must comply with one of the frameworks in the s.8(4) table (AS ISO/IEC 27001:2015; ASD Essential Eight Maturity Model at maturity level one; the NIST Framework for Improving Critical Infrastructure Cybersecurity; the US DoE Cybersecurity Capability Maturity Model at Maturity Indicator Level 1; or the 2020-21 AESCSF Framework Core at Security Profile 1) or an equivalent framework, and must have regard to whether the CIRMP describes the cyber and information security hazards that could have a relevant impact."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cyber-and-information-security-enhanced",
+        "class": "obligation-group",
+        "title": "Cyber and information security (enhanced)",
+        "controls": [
+          {
+            "id": "CIRMP-S8A",
+            "class": "obligation",
+            "title": "Cyber and information security hazards — enhanced requirements",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s8a"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.8A"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S8A-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.8A"
+                  }
+                ],
+                "prose": "For a CI asset specified in subsection 4A(1) (enhanced requirements), the responsible entity must establish and maintain a process or system in its CIRMP, so far as reasonably practicable, to minimise or eliminate material risks arising from: failure to patch or update operating or security systems in a timely manner; failure to replace legacy systems or adequately mitigate risks from redundant, unsupported, obsolete or discontinued components or technology; deployment or hosting of advanced, novel or emerging technology in a manner that could prejudice the asset's availability, integrity, reliability or confidentiality; and use of such technology against the asset. It must also comply with one of the enhanced frameworks in the s.8A(3) table (AS ISO/IEC 27001:2023; Essential Eight Maturity Model at maturity level two; NIST CSF 2.0; US DoE C2M2 v2.1 at Maturity Indicator Level 2; or the 2023 AESCSF Framework Core at Security Profile 2) or an equivalent, and have regard to whether the CIRMP contains appropriate measures to minimise or eliminate material risks."
+              }
+            ]
+          },
+          {
+            "id": "CIRMP-S8B",
+            "class": "obligation",
+            "title": "Credential compromise hazards",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s8b"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.8B"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S8B-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.8B"
+                  }
+                ],
+                "prose": "For a CI asset specified in subsection 4A(1), where the entity complies with a framework that does not require phishing-resistant multi-factor authentication, the entity must establish and maintain a process or system in its CIRMP to: outline the systems or networks where phishing-resistant MFA is required; minimise or eliminate any material risk of a credential compromise hazard; and mitigate its relevant impact. Under s.8B(4)-(5) the entity must implement phishing-resistant MFA controls for those systems/networks and centrally log, monitor and routinely review both successful and unsuccessful MFA attempts."
+              }
+            ]
+          },
+          {
+            "id": "CIRMP-S8C",
+            "class": "obligation",
+            "title": "Lateral movement hazards",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s8c"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.8C"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S8C-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.8C"
+                  }
+                ],
+                "prose": "For a CI asset specified in subsection 4A(1), the responsible entity must establish and maintain a process or system in its CIRMP to: identify and maintain an inventory of critical systems and how they are connected with other critical systems or computers; recover and restore critical systems if an incident has had or is having a relevant impact; ensure continued availability of the asset while rebuilding or restoring critical systems; and, so far as reasonably practicable, minimise or eliminate any material risk of a lateral movement hazard and mitigate its relevant impact."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "personnel",
+        "class": "obligation-group",
+        "title": "Personnel",
+        "controls": [
+          {
+            "id": "CIRMP-S9",
+            "class": "obligation",
+            "title": "Personnel hazards",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s9"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.9"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S9-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.9"
+                  }
+                ],
+                "prose": "For personnel hazards, the responsible entity must establish and maintain a process or system in its CIRMP to: identify its critical workers; permit a critical worker access to critical components only where assessed suitable; and, so far as reasonably practicable, minimise or eliminate material risks arising from malicious or negligent employees or contractors and from the off-boarding process for outgoing employees and contractors. Suitability assessment may rely on an AusCheck background check; the entity must notify the Secretary if a background check is no longer required for a critical worker, and must consider specified matters (including whether access would be prejudicial to security) in making suitability assessments."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "personnel-enhanced",
+        "class": "obligation-group",
+        "title": "Personnel (enhanced)",
+        "controls": [
+          {
+            "id": "CIRMP-S9A",
+            "class": "obligation",
+            "title": "Personnel hazards — enhanced requirements",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s9a"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.9A"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S9A-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.9A"
+                  }
+                ],
+                "prose": "For a CI asset specified in subsection 4A(1), the responsible entity must establish and maintain a process or system in its CIRMP to address: unauthorised or unsupervised access to critical components; the compromise or misuse of credentials and privileged access; access to the asset by persons other than critical workers; and incoming and outgoing critical workers. It must permit critical-worker access only where suitably assessed (including via AusCheck background check or holding a relevant security clearance) and proactively monitor developments that may affect ongoing suitability."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "supply-chain",
+        "class": "obligation-group",
+        "title": "Supply chain",
+        "controls": [
+          {
+            "id": "CIRMP-S10",
+            "class": "obligation",
+            "title": "Supply chain hazards",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s10"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.10"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S10-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.10"
+                  }
+                ],
+                "prose": "For supply chain hazards, the responsible entity must establish and maintain in its CIRMP a process or system to, so far as reasonably practicable: minimise or eliminate material risks from unauthorised access, interference or exploitation of the asset's supply chain; misuse of privileged access to the asset by any provider in the supply chain; disruption of the asset due to an issue in the supply chain; threats to people, assets, equipment, products, services, distribution and intellectual property within supply chains; risks arising from major suppliers; and any failure or lowered capacity of other assets and entities in the entity's supply chain; and to mitigate the relevant impact of a supply chain hazard on the asset. It must also have regard to whether the CIRMP lists the entity's major suppliers and describes the relevant supply chain hazards."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "supply-chain-enhanced",
+        "class": "obligation-group",
+        "title": "Supply chain (enhanced)",
+        "controls": [
+          {
+            "id": "CIRMP-S10A",
+            "class": "obligation",
+            "title": "Supply chain hazards — enhanced requirements",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s10a"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.10A"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S10A-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.10A"
+                  }
+                ],
+                "prose": "For a CI asset specified in subsection 4A(1), the responsible entity must establish and maintain a process or system in its CIRMP to apply the supply chain requirements (including identification of critical components and suppliers, and management of supply-chain material risks) with additional regard to risks arising from dependencies on suppliers and any failure to maintain a secure and resilient supply chain for critical components."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "physical-security-and-natural-hazards",
+        "class": "obligation-group",
+        "title": "Physical security and natural hazards",
+        "controls": [
+          {
+            "id": "CIRMP-S11",
+            "class": "obligation",
+            "title": "Physical security hazards and natural hazards",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s11"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.11"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S11-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.11"
+                  }
+                ],
+                "prose": "For physical security hazards and natural hazards, the responsible entity must establish and maintain a process or system in its CIRMP to: identify the physical critical components of the asset; so far as reasonably practicable, minimise or eliminate material risk and mitigate the relevant impact of a physical security hazard on a physical critical component and a natural hazard on the asset; respond to incidents of unauthorised access to a physical critical component; control access to physical critical components (restricting access to critical workers or accompanied visitors); and test the security arrangements to detect, delay, deter, respond to and recover from a breach."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "physical-security-and-natural-hazards-enhanced",
+        "class": "obligation-group",
+        "title": "Physical security and natural hazards (enhanced)",
+        "controls": [
+          {
+            "id": "CIRMP-S11A",
+            "class": "obligation",
+            "title": "Physical security and natural hazards — enhanced requirements",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s11a"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.11A"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S11A-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.11A"
+                  }
+                ],
+                "prose": "For a CI asset specified in subsection 4A(1), the responsible entity must establish and maintain a process or system in its CIRMP to centrally manage physical security and natural hazards, and so far as reasonably practicable outline and consider the physical security consequences arising from the occurrence of all hazards (including cyber, credential compromise, lateral movement, personal and supply chain hazards). It must outline the location, ownership and nature of the site, the critical components, areas holding business critical data or containing critical components, and related matters."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "4155320b-0e6f-50b6-9ee6-76a4abfdb680",
+          "title": "Security of Critical Infrastructure (Critical Infrastructure risk management program) Rules (LIN 23/006) 2023 — Compilation No. 2 (vendored)",
+          "description": "Australian Federal Register of Legislation: instrument F2023L00112, Compilation No. 2 (compilation id F2026C00562).",
+          "rlinks": [
+            {
+              "href": "./source/cirmp-rules/cirmp-rules-COMPILATION-2.md"
+            },
+            {
+              "href": "https://www.legislation.gov.au/Details/F2026C00562"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

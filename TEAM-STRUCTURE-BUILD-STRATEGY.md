@@ -238,7 +238,7 @@
 ### **Phase 1: Minimal CI/CD (Manual Validation)**
 
 **Tool Stack:**
-- **Git Hosting:** GitHub (Mantel's existing account; assumes `github.com/mantel/oscal-catalog-registry`)
+- **Git Hosting:** GitHub (Mantel's existing account; assumes `github.com/mantel/oscal-control-layer-registry`)
 - **Schema Validation:** oscal-cli (command-line tool, runs locally + in CI)
 - **Link Validation:** markdown-link-check (Node.js tool, runs in CI)
 - **Markdown Linting:** markdownlint (style check)
@@ -526,7 +526,7 @@ Payback period: 1–4 months
 1. [ ] **Leadership Approval:** Get sign-off on Phase 1 roadmap + budget ($50K)
 2. [ ] **Team Confirmation:** Lock in 2 FTE consultant allocation (Weeks 1–12)
 3. [ ] **Contractor Hiring:** Hire Python developer (target start: Week 1)
-4. [ ] **GitHub Setup:** Create/enable `github.com/mantel/oscal-catalog-registry` with team access
+4. [ ] **GitHub Setup:** Create/enable `github.com/mantel/oscal-control-layer-registry` with team access
 5. [ ] **Calendar Blocks:** Reserve Consultant #1 & #2 for 100% allocation (no client work)
 6. [ ] **Tools Access:** Ensure team has OSCAL tools (oscal-cli, GitHub Actions, Markdown validators)
 

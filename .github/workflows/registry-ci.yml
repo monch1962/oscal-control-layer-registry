@@ -1,8 +1,11 @@
 name: registry-ci
 
-# Offline consistency gate: the catalog index must match the shipped cards,
-# and every shipped card must be internally consistent. No network access is
-# used, so an offline/clean runner cannot produce a false failure.
+# Offline consistency gates: the catalog index must match the shipped cards,
+# every shipped card must be internally consistent, and every vendored OSCAL
+# catalog under oscal/ must be valid per the pinned NIST schema. The schema
+# and catalogs are vendored in the repo; only the two Python packages
+# (jsonschema, regex) the schema validator needs are fetched from PyPI, so the
+# gates themselves are otherwise offline and cannot produce a false failure.
 
 on:
   push:
@@ -18,7 +21,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Install schema-validation deps
+        run: pip install --quiet jsonschema regex
       - name: Index is not stale
         run: python scripts/generate-index.py --check
       - name: Index, cards and sources are consistent
         run: python scripts/validate-catalogs.py
+      - name: Vendored catalogs valid per NIST OSCAL schema v1.2.3
+        run: python scripts/validate-oscal.py

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""validate-catalogs.py — offline consistency gate for the OSCAL catalog registry.
+"""validate-catalogs.py — offline consistency gate for the OSCAL control layer
+registry.
 
 No network dependency. Fails (exit 1) on any of:
   1. A shipped index entry has no real card at its cardPath.

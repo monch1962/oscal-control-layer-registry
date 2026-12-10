@@ -1,0 +1,863 @@
+{
+  "catalog": {
+    "uuid": "9a82ce30-95a1-553c-a02e-1b124f93b50c",
+    "metadata": {
+      "title": "SOCI Act 2018 — scoped cyber & risk-management obligations (unofficial)",
+      "published": "2026-06-04T00:00:00Z",
+      "last-modified": "2026-12-10T00:00:00Z",
+      "version": "Security of Critical Infrastructure Act 2018 (No. 29, 2018) — Compilation No. 9, compilation date 4 June 2026 (C2026C00213)",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "osc-version",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "Security of Critical Infrastructure Act 2018 (No. 29, 2018) — Compilation No. 9, compilation date 4 June 2026 (C2026C00213)"
+        },
+        {
+          "name": "osc-version-as-of-compilation-date",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "2026-06-04"
+        },
+        {
+          "name": "generated-at",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "2026-12-10T00:00:00Z"
+        },
+        {
+          "name": "status",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "unofficial"
+        },
+        {
+          "name": "maintainer",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "analyst-maintained"
+        },
+        {
+          "name": "licence",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "Catalogue content: CC0 (public domain). Underlying Commonwealth legislation remains subject to Crown copyright (CC BY 4.0); see the vendored source."
+        },
+        {
+          "name": "registration-id",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "C2018A00029"
+        },
+        {
+          "name": "compilation-id",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "C2026C00213"
+        },
+        {
+          "name": "compilation",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "Compilation No. 9"
+        },
+        {
+          "name": "verified-at",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "2026-12-10"
+        },
+        {
+          "name": "provenance",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "Converted from the compiled instrument (Security of Critical Infrastructure Act 2018 (No. 29, 2018), Compilation No. 9, compilation id C2026C00213, registered C2018A00029); see source/. This catalogue is analyst-maintained for scoping, planning and cross-walk use, not legal advice: it summarises obligations as a faithful plain-language paraphrase and does not certify compliance or reproduce the legal text verbatim. Verify any obligation against the compiled legislation before relying on it in an engagement."
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "part-2a-cirmp",
+        "class": "obligation-group",
+        "title": "Part 2A — CIRMP",
+        "controls": [
+          {
+            "id": "SOCI-30AC",
+            "class": "obligation",
+            "title": "Responsible entity must have a critical infrastructure risk management program",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30ac"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30AC"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30AC-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30AC"
+                  }
+                ],
+                "prose": "The responsible entity for one or more critical infrastructure assets to which Part 2A applies must have a critical infrastructure risk management program that applies to the entity, unless an exemption applies."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30AD",
+            "class": "obligation",
+            "title": "Compliance with the critical infrastructure risk management program",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30ad"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30AD"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30AD-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30AD"
+                  }
+                ],
+                "prose": "The responsible entity must comply with its critical infrastructure risk management program (a civil penalty provision)."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30AE",
+            "class": "obligation",
+            "title": "Review of the critical infrastructure risk management program",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30ae"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30AE"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30AE-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30AE"
+                  }
+                ],
+                "prose": "The responsible entity must review the critical infrastructure risk management program on a regular basis (a civil penalty provision, 200 penalty units)."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30AF",
+            "class": "obligation",
+            "title": "Update of the critical infrastructure risk management program",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30af"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30AF"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30AF-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30AF"
+                  }
+                ],
+                "prose": "The responsible entity must take all reasonable steps to ensure that the critical infrastructure risk management program is up to date (a civil penalty provision, 200 penalty units)."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30AG",
+            "class": "obligation",
+            "title": "Annual report on the critical infrastructure risk management program",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30ag"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30AG"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30AG-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30AG"
+                  }
+                ],
+                "prose": "Within 90 days after the end of each financial year, the responsible entity must give the relevant Commonwealth regulator (or, if none, the Secretary) a report on its critical infrastructure risk management program, including whether the program was up to date at the end of the financial year and any hazard that had a significant relevant impact on an asset during the period. If the entity has a board or other governing body, the report must be approved by that body."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30AH",
+            "class": "obligation",
+            "title": "Meaning of critical infrastructure risk management program",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30ah"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30AH"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30AH-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30AH"
+                  }
+                ],
+                "prose": "A critical infrastructure risk management program is a written program that applies to a particular responsible entity, the purpose of which is to do the following for each applicable asset: identify each hazard where there is a material risk that its occurrence could have a relevant impact on the asset; so far as reasonably practicable, minimise or eliminate any material risk of such a hazard occurring; and so far as reasonably practicable, mitigate the relevant impact of such a hazard on the asset. It must comply with any requirements specified in the rules."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "part-2aa-reporting",
+        "class": "obligation-group",
+        "title": "Part 2AA — Reporting",
+        "controls": [
+          {
+            "id": "SOCI-30AQ",
+            "class": "obligation",
+            "title": "Reporting obligations for assets not covered by a critical infrastructure risk management program",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30aq"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30AQ"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30AQ-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30AQ"
+                  }
+                ],
+                "prose": "An entity that is a responsible entity for a critical infrastructure asset to which Part 2A does not apply must give reports to the Secretary in relation to that asset as required by Part 2AA."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "part-2b-cyber-incident-notification",
+        "class": "obligation-group",
+        "title": "Part 2B — Cyber incident notification",
+        "controls": [
+          {
+            "id": "SOCI-30BC",
+            "class": "obligation",
+            "title": "Notification of critical cyber security incidents",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30bc"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30BC"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30BC-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30BC"
+                  }
+                ],
+                "prose": "If the responsible entity for a critical infrastructure asset becomes aware that a cyber security incident has occurred, is occurring, or is likely to occur and has had, is having, or is likely to have a significant impact (whether direct or indirect) on the availability of the asset, the entity must give the relevant Commonwealth body a report about the incident as soon as practicable and in any event within 12 hours of becoming aware, in the approved form (oral or written), plus a written record within 84 hours if given orally (civil penalty, 50 penalty units)."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30BD",
+            "class": "obligation",
+            "title": "Notification of other cyber security incidents",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30bd"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30BD"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30BD-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30BD"
+                  }
+                ],
+                "prose": "A responsible entity for a critical infrastructure asset must report to the relevant Commonwealth body any other cyber security incident that has had, is having, or is likely to have a relevant impact on the asset, as required by s.30BD (cover non-significant impacts on the asset's availability, integrity, reliability or confidentiality)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "part-2c-enhanced-cyber-obligations-sons",
+        "class": "obligation-group",
+        "title": "Part 2C — Enhanced cyber obligations (SoNS)",
+        "controls": [
+          {
+            "id": "SOCI-30CD",
+            "class": "obligation",
+            "title": "Responsible entity must have an incident response plan",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30cd"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30CD"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30CD-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30CD"
+                  }
+                ],
+                "prose": "Where an entity is the responsible entity for a system of national significance and the statutory incident response planning obligations apply, the entity must adopt and maintain an incident response plan that applies to the entity in relation to the system and cyber security incidents (civil penalty, 200 penalty units)."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30CE",
+            "class": "obligation",
+            "title": "Compliance with the incident response plan",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30ce"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30CE"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30CE-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30CE"
+                  }
+                ],
+                "prose": "The responsible entity must comply with its incident response plan (a civil penalty provision)."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30CG",
+            "class": "obligation",
+            "title": "Update of the incident response plan",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30cg"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30CG"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30CG-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30CG"
+                  }
+                ],
+                "prose": "The responsible entity must take all reasonable steps to ensure its incident response plan is up to date."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30CH",
+            "class": "obligation",
+            "title": "Copy of the incident response plan to the Secretary",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30ch"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30CH"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30CH-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30CH"
+                  }
+                ],
+                "prose": "The responsible entity must give the Secretary a copy of its incident response plan, and any variation to it, as required by s.30CH."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30CJ",
+            "class": "obligation",
+            "title": "Incident response plan content",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30cj"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30CJ"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30CJ-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30CJ"
+                  }
+                ],
+                "prose": "An incident response plan must include the matters required by s.30CJ (the content an incident response plan for a system of national significance and cyber security incidents must meet)."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30CM",
+            "class": "obligation",
+            "title": "Requirement to undertake a cyber security exercise",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30cm"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30CM"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30CM-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30CM"
+                  }
+                ],
+                "prose": "The Secretary may, by written notice to the responsible entity for a system of national significance, require the entity to undertake a cyber security exercise in relation to the system and all (or one or more specified) types of cyber security incidents, within a specified period (not earlier than 30 days after the notice). The notice may require designated officers to observe the exercise and have access to premises."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30CQ",
+            "class": "obligation",
+            "title": "Internal evaluation report",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30cq"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30CQ"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30CQ-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30CQ"
+                  }
+                ],
+                "prose": "The responsible entity must prepare internal evaluation reports relating to the cyber security incidents relevant to a system of national significance, as required by s.30CQ (an evaluation report obligation)."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-30CU",
+            "class": "obligation",
+            "title": "Requirement to undertake a vulnerability assessment",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-30cu"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, s.30CU"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-30CU-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, s.30CU"
+                  }
+                ],
+                "prose": "The Secretary may, by written notice to the responsible entity for a system of national significance, require the entity to undertake (or cause to be undertaken) a vulnerability assessment in relation to the system and all (or one or more specified) types of cyber security incidents, within a specified period. In deciding to give the notice, the Secretary must have regard to the likely costs, the reasonableness and proportionality of the requirement, and any other relevant matters, and must consult the entity first."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "out-of-scope-referenced",
+        "class": "obligation-group",
+        "title": "Out of scope (referenced)",
+        "controls": [
+          {
+            "id": "SOCI-PART2",
+            "class": "obligation",
+            "title": "Register of Critical Infrastructure Assets (out of scope)",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-part2"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, Part 2 (ss.23-30)"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-PART2-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, Part 2 (ss.23-30)"
+                  }
+                ],
+                "prose": "Placeholder: Part 2 imposes obligations to give information to and notify the Register of Critical Infrastructure Assets (initial obligation s.23; ongoing obligation s.24; notifiable events s.26). Out of scope for this catalog's cyber/risk-management focus but included as a referenced placeholder so the scoped set is not mistaken for the whole Act."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-PART3",
+            "class": "obligation",
+            "title": "Ministerial directions (out of scope)",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-part3"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, Part 3 (ss.31-34)"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-PART3-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, Part 3 (ss.31-34)"
+                  }
+                ],
+                "prose": "Placeholder: Part 3 empowers the Minister to give directions where there is a risk of an act or omission prejudicial to security. Out of scope here; cited for completeness."
+              }
+            ]
+          },
+          {
+            "id": "SOCI-PART4",
+            "class": "obligation",
+            "title": "Gathering and using information (out of scope)",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "soci-part4"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "SOCI Act, Part 4 (ss.36-47)"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              }
+            ],
+            "parts": [
+              {
+                "id": "SOCI-PART4-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "SOCI Act, Part 4 (ss.36-47)"
+                  }
+                ],
+                "prose": "Placeholder: Part 4 covers the Secretary's powers to obtain information or documents and restrictions on use/disclosure of protected information. Out of scope here; cited for completeness."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "81923b5c-2eb3-5fe9-be6e-e448503aa5cf",
+          "title": "Security of Critical Infrastructure Act 2018 (No. 29, 2018) — Compilation No. 9 (vendored)",
+          "description": "Australian Federal Register of Legislation: instrument C2018A00029, Compilation No. 9 (compilation id C2026C00213).",
+          "rlinks": [
+            {
+              "href": "./source/soci-act/soci-act-COMPILATION-9.md"
+            },
+            {
+              "href": "https://www.legislation.gov.au/Details/C2026C00213"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

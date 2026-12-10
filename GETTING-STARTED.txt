@@ -4,7 +4,7 @@ OSCAL CATALOG REGISTRY — GETTING STARTED
 
 🎯 QUICK LINKS
 
-Repository:        ~/Projects/oscal-catalog-registry
+Repository:        ~/Projects/oscal-control-layer-registry
 Main Documentation: README.md
 Quick Start Guide:  QUICKSTART.md
 Contributing:       CONTRIBUTING.md

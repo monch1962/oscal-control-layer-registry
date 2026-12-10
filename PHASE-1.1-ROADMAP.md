@@ -291,7 +291,7 @@ Evidence Type 3: Access Review Audit
 ### **Week 15: Integration into Main Catalog**
 
 **Owner:** Consultant #1 (or Python dev, if available)  
-**Task:** Merge Phase 1.1 controls into the catalog registry, keeping each framework in its own sector dir
+**Task:** Merge Phase 1.1 controls into the control-layer registry, keeping each framework in its own sector dir
 
 Framework placement (NOT all under fintech — CIRMP/AESCSF/SOCI are critical-infrastructure & energy controls, they live under Government/ per the registry's canonical layout):
 
