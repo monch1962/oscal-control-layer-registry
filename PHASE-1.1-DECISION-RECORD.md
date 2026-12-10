@@ -1,0 +1,152 @@
+# PHASE 1.1 DECISION: SOC 2 & SERVICE ORGANIZATION CONTROLS
+
+**Decision Date:** 2026-12-10  
+**Approval:** ✅ **OPTION B** — Defer SOC 2 to v1.1.0 (Weeks 13–16, post-Phase 1 GA)  
+**New Document:** `PHASE-1.1-ROADMAP.md` (committed to repo)
+
+---
+
+## WHAT THIS MEANS
+
+### **Phase 1 Remains UNCHANGED**
+- **Timeline:** Weeks 1–12 (fintech MVP only, v1.0.0 GA)
+- **Scope:** 175 fintech controls (AML, KYC, fraud, wire transfers, privacy, access control, logging, incident response)
+- **Release:** v1.0.0 GA at Week 12 (on schedule)
+
+### **Phase 1.1 is NEW**
+- **Timeline:** Weeks 13–16 (4 weeks post-GA launch, parallel to Phase 2 planning)
+- **Scope:** Add ~50 SOC 2 controls (AICPA Trust Services Criteria) + CIRMP (pending clarification)
+- **Release:** v1.1.0 release (non-breaking addition to fintech catalog)
+- **Cost:** $500–1K (mostly labor already budgeted)
+- **Team:** 1 FTE Consultant #1 + 0.5 FTE Consultant #2
+
+### **Phase 2 Timing UNCHANGED**
+- **Start:** Week 17 (not delayed by Phase 1.1)
+- **Options:** Component Library (Option 2) OR Workflow Integration (Option 7), depending on Week 6 PoC verdict
+- **Parallel Work:** Phase 1.1 (Weeks 13–16) + Phase 2 planning (Weeks 13–16) → Phase 2 engineering starts Week 17
+
+---
+
+## PHASE 1.1 ROADMAP AT A GLANCE
+
+| Week | Owner | Deliverable | Gate |
+|------|-------|---|---|
+| **Week 13** | Consultant #1 | Download AICPA SOC 2 criteria; map to NIST 800-53; research CIRMP | Mapping rationale approved |
+| **Week 14** | Consultant #1 + #2 | 50 SOC 2 control YAML definitions; fintech guidance; evidence templates | Governance review scheduled |
+| **Week 15** | Governance Board | Bi-weekly control approval (3–4 sessions); 100% approval gate | All controls approved |
+| **Week 15** | Consultant #1 | Merge SOC 2 controls into v1.1 branch; catalog integration; OSCAL validation | v1.1.0-rc.1 builds |
+| **Week 16** | Consultant #2 | Internal beta testing (2–3 service org customers); refinement | 4.0+/5 feedback |
+| **Week 16** | Both | v1.1.0 GA release; public announcement; documentation | Release tagged |
+
+---
+
+## WHY OPTION B (NOT OPTION A OR C)?
+
+| Option | Timeline | Risk | Tradeoff |
+|--------|----------|------|----------|
+| **A: Add to Phase 1** | Weeks 1–16 (expand to 16 wks) | Longer time-to-market; scope creep | Broader scope but slower |
+| **B: Defer to v1.1 (CHOSEN)** | Phase 1 (Weeks 1–12) + Phase 1.1 (Weeks 13–16) | Phased execution requires 2 releases | Fast Phase 1 MVP + iterative expansion |
+| **C: Defer to Phase 2+** | Phase 1 (Weeks 1–12) + much later | Pushes SOC 2 far into future; customer requests delayed | Simplest execution, largest delay |
+
+**Option B wins because:**
+1. Phase 1 ships on time (Week 12 GA, v1.0.0 fintech-only)
+2. Phase 1.1 ships quickly after (Week 16 GA, v1.1.0 with SOC 2)
+3. Phase 2 NOT delayed (Weeks 17+ for Component Library or Workflow Integration)
+4. Early fintech customers validate Phase 1 → informs Phase 1.1 design
+5. Total calendar time (Weeks 1–16) is reasonable for 2 releases
+
+---
+
+## CRITICAL DEPENDENCY: CIRMP CLARIFICATION
+
+**Before Week 13 Kickoff, Need Definition:**
+
+1. **What is CIRMP?**
+   - AU/NZ compliance framework?
+   - Specific to service organizations, fintech, or broader?
+   - Different from SOC 2 or complementary?
+
+2. **Official Source?**
+   - Where to download?
+   - Version / publication date?
+   - License (can Mantel publish mappings)?
+
+3. **Scope Estimate?**
+   - How many controls (~20? ~50?)?
+   - Overlap with SOC 2 (redundant or complementary)?
+
+4. **Fintech Relevance?**
+   - Required for Mantel's fintech customer base?
+   - Required for AU/NZ service org compliance?
+
+**Once clarified:** Consultant #1 will add CIRMP mapping to Phase 1.1 scope (Week 13 work)
+
+---
+
+## REPO STRUCTURE (UPDATED)
+
+```
+oscal-catalog-registry/
+├── PHASE-1-ROADMAP.md (Weeks 1–12, fintech MVP, v1.0.0)
+├── PHASE-1.1-ROADMAP.md (Weeks 13–16, SOC 2 + CIRMP, v1.1.0) ← NEW
+├── PHASE-1-GO-LIVE-KICKOFF.md (operational plan, Week 1)
+├── PHASE-2-ROADMAP.md (Weeks 17+, components or workflow) ← TBD
+├── ...
+└── catalogs/
+    ├── fintech-controls-v1.0/ (Phase 1)
+    └── fintech-controls-v1.1/ (Phase 1.1 addition: SOC 2 + CIRMP)
+```
+
+---
+
+## TIMELINE VISUALIZATION
+
+```
+Phase 1 (Fintech MVP)        Phase 1.1 (SOC 2)         Phase 2 (Components/Workflow)
+Weeks 1–12 ✅               Weeks 13–16 ✅            Weeks 17–30+ ⏳
+v1.0.0 GA                   v1.1.0 GA                v2.0.0 OR Phase 2 artifact
+
+|---12 weeks---|---4 weeks---|---14 weeks---|
+Fintech         SOC 2 +      Components or
+(Phase 1)       CIRMP        Workflow
+                (Phase 1.1)  (Phase 2)
+```
+
+---
+
+## SUCCESS CRITERIA (PHASE 1.1 COMPLETION)
+
+Hit **ALL 5** to declare Phase 1.1 SUCCESS:
+
+1. ✅ **50 SOC 2 controls curated** (AICPA Trust Services Criteria mapped to NIST 800-53)
+2. ✅ **Evidence templates validated** (logs, policies, audit reports designed + tested)
+3. ✅ **Governance board approval** (100% of controls approved by Week 15)
+4. ✅ **OSCAL schema validation** (v1.1.0-rc.1 builds without errors)
+5. ✅ **v1.1.0 public release** (tagged on GitHub; public announcement Week 16)
+
+**If Phase 1.1 SUCCESS:** Catalog now covers fintech + service organization controls  
+**If Phase 1.1 PARTIAL:** Identify gaps; resolve in v1.1.1 patch or v1.2.0 minor release  
+**If Phase 1.1 FAILURE:** Conduct retrospective; defer CIRMP to later release if applicable
+
+---
+
+## NEXT STEPS
+
+**Before Phase 1 Kickoff (This Week):**
+1. [ ] Confirm Phase 1 approval (you just did ✅)
+2. [ ] Add Phase 1.1 roadmap to execution planning (you just did ✅)
+3. **NEW:** Clarify CIRMP definition (before Week 13 Phase 1.1 kickoff)
+   - Email to David: "What is CIRMP? Should it be in Phase 1.1?"
+
+**After Phase 1 GA (Week 13):**
+1. [ ] Consultant #1 kicks off Phase 1.1 work (source analysis, mapping)
+2. [ ] Phase 2 planning begins (parallel, based on Week 6 PoC verdict)
+3. [ ] Phase 1.1 progresses Weeks 13–16; Phase 2 engineering starts Week 17
+
+---
+
+**Prepared by:** Hermes Agent  
+**Decision Date:** 2026-12-10  
+**Status:** ✅ **APPROVED** — Option B (defer SOC 2 to v1.1.0 release)  
+**Next Meeting:** Phase 1 Week 1 Kickoff (TBD date/time)  
+**Question for David:** What is CIRMP? (definition needed before Week 13)
