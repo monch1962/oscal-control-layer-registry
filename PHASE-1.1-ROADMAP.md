@@ -42,8 +42,6 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 
 ### **SOC 2 Trust Principles (AICPA)**
 
-[Note: Confirm CIRMP definition — if CIRMP is a specific AU/NZ framework, we'll add it here]
-
 **SOC 2 Control Categories** (mapping to NIST 800-53):
 
 | SOC 2 Principle | Focus Area | Approx. Controls | NIST Families |
@@ -54,7 +52,7 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 | **Confidentiality (C)** | Data classification, access restrictions | 10–15 | AC, SC, SI |
 | **Privacy (P)** | Personal data handling, consent, retention | 10–15 | CP, SC, SI |
 
-**Total Phase 1.1 Controls:** ~50 SOC 2 controls (mapped to NIST 800-53)
+**Total SOC 2 Controls:** ~50 controls (mapped to NIST 800-53)
 
 ### **CIRMP (Critical Infrastructure Risk Management Program)**
 
@@ -66,7 +64,7 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 - Complementary to fintech compliance controls (CPS-234, PCI, AML/CFT)
 
 **Phase 1.1 Scope:**
-1. Download official CIRMP framework (from CISA or Australian Cyber Security Centre)
+1. Download official CIRMP framework (from ACSC or Australian Cyber Security Centre)
 2. Map CIRMP risk management components to NIST 800-53 families (CA, RA, IR, CP, CM)
 3. Create ~25–30 CIRMP control definitions (risk assessment, mitigation, incident response, resilience)
 4. Add fintech-specific guidance (how payment processors, neobanks, fintech platforms implement CIRMP)
@@ -74,7 +72,32 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 6. Governance board approval (bi-weekly review)
 7. Merge into v1.1.0 release alongside SOC 2
 
-**Total Phase 1.1 Controls:** ~75 controls (50 SOC 2 + 25 CIRMP)
+**Total CIRMP Controls:** ~25–30 controls (mapped to NIST 800-53)
+
+### **AESCSF (Australian Essential Eight Cyber Security Framework)**
+
+**AESCSF Definition:** Australian Essential Eight Cyber Security Framework (developed by ACSC). Provides essential security measures for Australian organizations to mitigate cyber threats. Core controls: application whitelisting, patch management, Multi-Factor Authentication (MFA), encryption, user access controls, security monitoring, event logging, incident response.
+
+**Applicability to Fintech:**
+- Essential baseline security controls for all Australian organizations, including fintech
+- Reinforces Phase 1 controls (access control, encryption, logging, incident response)
+- Specifically addresses Australian cyber threat landscape
+- Complementary to Phase 1 fintech controls (CPS-234, PCI, AML/CFT) and Phase 1.1 frameworks (SOC 2, CIRMP)
+
+**Phase 1.1 Scope:**
+1. Download official AESCSF framework (from ACSC https://www.cyber.gov.au/)
+2. Map AESCSF core controls to NIST 800-53 families (SI, SI-02, IA, IA-02, SI-07, AU-02, AU-06, IR-01)
+3. Create ~20–25 AESCSF control definitions (application control, patch management, MFA, encryption, monitoring, incident response)
+4. Add fintech-specific guidance (how payment processors, neobanks, fintech platforms implement AESCSF)
+5. Design evidence templates (patch logs, MFA configuration, encryption certificates, monitoring dashboards)
+6. Governance board approval (bi-weekly review)
+7. Merge into v1.1.0 release alongside SOC 2 + CIRMP
+
+**Total AESCSF Controls:** ~20–25 controls (mapped to NIST 800-53)
+
+---
+
+**Total Phase 1.1 Controls:** ~95–105 controls (50 SOC 2 + 25–30 CIRMP + 20–25 AESCSF)
 
 ---
 
@@ -130,51 +153,83 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 
 ---
 
-### **Week 14: SOC 2 & CIRMP Control Narratives & Fintech Guidance**
+### **Week 13: AESCSF Research & Framework Analysis**
+
+**Owner:** Consultant #1  
+**Task:** Download & validate official AESCSF framework
+
+- [ ] **Download AESCSF Framework**
+  - Official source: Australian Cyber Security Centre (ACSC) https://www.cyber.gov.au/
+  - Document: Australian Essential Eight Cyber Security Framework, core controls guidance
+  - Confirm: Version, publication date, applicability to fintech
+
+- [ ] **Map AESCSF → NIST 800-53**
+  - Create CSV: AESCSF Control / NIST 800-53 Family / Mapping Rationale
+  - Focus on NIST families: SI (system and information integrity), IA (identification & authentication), AU (audit & accountability), IR (incident response)
+  - Core AESCSF controls: application whitelisting, patch management, MFA, encryption, user access controls, monitoring, logging, incident response
+  - Document: Gaps between AESCSF and NIST (overlaps with Phase 1 fintech controls?)
+  - Example mapping: "AESCSF MFA" → NIST IA-02, IA-04; "AESCSF Patch Management" → NIST SI-02
+
+- [ ] **Assess Fintech Applicability & Overlap with Phase 1**
+  - For each AESCSF control: Feasible for payment processors, neobanks, fintech platforms?
+  - Mark: APPLICABLE, PARTIAL, NOT APPLICABLE
+  - **Overlap check:** How does AESCSF overlap with Phase 1 fintech controls (access control, encryption, logging, incident response)?
+  - Rationale: Where does AESCSF reinforce Phase 1 controls? Where does it add new guidance?
+
+**Deliverable:** AESCSF Mapping Matrix (CSV, 20–25 controls × 7 columns)
+
+---
+
+### **Week 14: SOC 2, CIRMP & AESCSF Control Narratives & Fintech Guidance**
 
 **Owner:** Consultant #1 + Consultant #2 (pair work)  
-**Task:** Create SOC 2 + CIRMP control definitions (similar to Phase 1 fintech controls)
+**Task:** Create SOC 2 + CIRMP + AESCSF control definitions (similar to Phase 1 fintech controls)
 
-**SOC 2 Controls (25 controls, by trust principle):**
+**SOC 2 Controls (50 controls, by trust principle):**
 For each of 50 SOC 2 controls, create YAML definition (see example below for SOC 2-CC-01)
 
 **CIRMP Controls (25–30 controls, by risk management component):**
-For each of 25–30 CIRMP controls, create YAML definition:
+For each of 25–30 CIRMP controls, create YAML definition (see example below for CIRMP-RA-01)
+
+**AESCSF Controls (20–25 controls, by core control area):**
+For each of 20–25 AESCSF controls, create YAML definition:
 
 ```yaml
-control_id: CIRMP-RA-01
-title: "Critical Infrastructure Risk Assessment"
-source: "Australian SOCI Act, CIRMP Guidance"
-nist_mapping: "RA-02, RA-03, RA-05"
+control_id: AESCSF-SI-01
+title: "Multi-Factor Authentication (MFA) Implementation"
+source: "Australian Essential Eight Cyber Security Framework, ACSC"
+nist_mapping: "IA-02, IA-04"
 narrative: |
-  Responsible entities must conduct comprehensive risk assessments of 
-  critical infrastructure assets, identifying threats, vulnerabilities, 
-  and mitigation strategies.
+  Implement multi-factor authentication (MFA) for all users accessing 
+  systems and applications. MFA is essential baseline security for 
+  Australian organizations to mitigate cyber threats (phishing, credential 
+  compromise, unauthorized access).
   
-  For fintech: Risk assessment is critical for payment systems, 
-  settlement networks, banking platforms identified as critical infrastructure.
+  For fintech: MFA is critical for payment processors, neobanks, fintech 
+  platforms to protect customer accounts, prevent fraud, and meet regulatory 
+  compliance (CPS-234, PCI DSS).
 
 fintech_implementation: |
-  Payment Processor: Annual risk assessment of payment processing pipeline 
-  (data ingestion → validation → routing → settlement). Include threat model 
-  (fraud, cyber-attack, outage), vulnerability scan, impact analysis.
+  Payment Processor: MFA for all production access (API keys, payment gateway 
+  administration, settlement controls). Use authenticator apps (Google Authenticator, 
+  Microsoft Authenticator), hardware tokens (YubiKey), or SMS (fallback only).
   
-  Neobank: Risk assessment of core banking system, identity platform, 
-  fund transfer network. Include business continuity risk, data breach risk, 
-  operational resilience.
+  Neobank: MFA for customer login (all mobile + web access), customer support 
+  staff (admin access), and system administrators (critical operations). Consider 
+  biometric options (fingerprint, face recognition) for customer-facing MFA.
   
-  Fintech Platform: Risk assessment of lending/BNPL platform, borrower data, 
-  credit decisioning system. Include algorithmic risk, credit risk, fraud risk.
+  Fintech Platform: MFA for all users (borrowers, lenders, internal staff). 
+  Enforce for sensitive operations (loan approval, fund transfer, data access).
 
 evidence_types:
-  - Risk assessment report (annual, signed by CISO/compliance officer)
-  - Risk register (threats, vulnerabilities, mitigations, owner, status)
-  - Threat model documentation (attack trees, vectors, impact)
-  - Vulnerability scan results (penetration test, security audit)
-  - Risk mitigation evidence (controls in place, testing results)
+  - MFA configuration audit (% of users with MFA enabled)
+  - MFA failed/successful authentication logs
+  - MFA policy document (signed by security/compliance officer)
+  - MFA hardware token inventory (if applicable)
+  - User access audit (MFA enrollment confirmation)
 ```
 
-**Deliverable:** 50 SOC 2 Control YAML definitions + 25–30 CIRMP Control YAML definitions + Evidence templates
+**Deliverable:** 50 SOC 2 + 25–30 CIRMP + 20–25 AESCSF Control YAML definitions + Evidence templates (~95–105 controls total)
 
 ---
 
@@ -299,15 +354,15 @@ Evidence Type 3: Access Review Audit
 
 | Milestone | Timeline | Gate | Approval |
 |-----------|----------|------|----------|
-| **SOC 2 Source & Mapping** | End of Week 13 | Governance board review | SOC 2 mapping rationale approved |
-| **SOC 2 Narratives & Guidance** | End of Week 14 | Governance board review | 50 control definitions approved |
-| **Governance Board Approval** | Week 15 | Consensus vote | 100% of SOC 2 controls approved |
+| **SOC 2, CIRMP & AESCSF Source & Mapping** | End of Week 13 | Governance board review | SOC 2 + CIRMP + AESCSF mapping rationale approved |
+| **Control Definitions & Guidance** | End of Week 14 | Governance board review | 95–105 control definitions approved |
+| **Governance Board Approval** | Week 15 | Consensus vote | 100% of SOC 2 + CIRMP + AESCSF controls approved |
 | **Catalog Integration** | End of Week 15 | OSCAL validation pass | v1.1.0-rc.1 builds without errors |
 | **Internal Beta Testing** | End of Week 15 | Customer feedback | 4.0+/5 on control clarity + evidence usefulness |
 | **v1.1.0 GA Release** | End of Week 16 | Leadership approval | Public announcement + GitHub release tag |
 
 **Success Criteria (Phase 1.1 Completion):**
-- ✅ 50 SOC 2 controls curated + approved + released
+- ✅ 95–105 controls curated + approved + released (50 SOC 2 + 25–30 CIRMP + 20–25 AESCSF)
 - ✅ Evidence templates validated in customer beta
 - ✅ OSCAL schema validation passes (100%)
 - ✅ v1.1.0 public release on schedule (Week 16)

@@ -72,10 +72,10 @@
 - Risk management component (RA, CP, IR, CM families in NIST 800-53)
 
 **Phase 1.1 Scope:**
-- ~25–30 CIRMP control definitions (risk assessment, mitigation, incident response, resilience)
-- Fintech-specific guidance (how payment processors, neobanks, fintech platforms implement CIRMP)
-- Evidence templates (risk registers, incident logs, resilience test results, audit trails)
-- **Total Phase 1.1 Controls:** ~75 (50 SOC 2 + 25 CIRMP)
+- ~50 SOC 2 controls (AICPA Trust Services Criteria, service organization controls)
+- ~25–30 CIRMP controls (Australia's Critical Infrastructure Risk Management Program, SOCI Act)
+- ~20–25 AESCSF controls (Australian Essential Eight Cyber Security Framework, baseline security)
+- **Total Phase 1.1 Controls:** ~95–105 (mapped to NIST 800-53 families)
 
 **Official Sources:**
 - Australian Cyber Security Centre (ACSC): https://www.cyber.gov.au/
