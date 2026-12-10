@@ -1,8 +1,6 @@
 # PCI DSS v4.0.1 — AU/NZ Considerations
 
 **[shipped]** — reference card. This describes the framework and links official sources; it is not itself an OSCAL catalog.
-**id:** PCI-DSS-v4.0.1-AU
-
 **Version:** 4.0.1
 **Published:** 2024-03-01
 **Authority:** PCI Security Standards Council (with AU/NZ context)

@@ -61,8 +61,11 @@ def main() -> int:
         text = io.open(card, encoding="utf-8").read()
         if "**[shipped]**" not in text:
             problems.append("index marks %s shipped but %s is not tagged [shipped]" % (c["id"], c["cardPath"]))
-        if not ID_RE.search(text):
-            problems.append("card %s is missing an explicit **id:** line" % c["cardPath"])
+        # The id is the filename stem (single source of truth); the index entry id
+        # must equal it or the pair has drifted.
+        stem = os.path.splitext(os.path.basename(card))[0]
+        if c["id"] != stem:
+            problems.append("index id %r must equal the card filename stem %r (%s)" % (c["id"], stem, c["cardPath"]))
         src = c.get("source", {})
         if not is_url(src.get("officialUrl", "")):
             problems.append("entry %s missing/ill-formed officialUrl" % c["id"])
@@ -78,8 +81,7 @@ def main() -> int:
             text = io.open(p, encoding="utf-8").read()
             if "**[shipped]**" not in text:
                 continue
-            m = ID_RE.search(text)
-            card_id = m.group(1) if m else os.path.splitext(fn)[0]
+            card_id = os.path.splitext(fn)[0]
             if card_id not in by_id:
                 problems.append("card %s (%s) is not indexed" % (os.path.relpath(p, REPO_ROOT).replace(os.sep, "/"), card_id))
 

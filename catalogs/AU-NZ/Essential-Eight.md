@@ -1,8 +1,6 @@
 # ASD Essential Eight Mitigations
 
 **[shipped]** — reference card. This describes the framework and links official sources; it is not itself an OSCAL catalog.
-**id:** Essential-Eight
-
 **Version:** Current maturity model (ML0–ML3)
 **Published:** Ongoing (ACSC)
 **Authority:** Australian Cyber Security Centre

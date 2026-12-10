@@ -1,8 +1,6 @@
 # NIST Cybersecurity Framework 2.0
 
 **[shipped]** — reference card. This describes the framework and links official sources; it is not itself an OSCAL catalog.
-**id:** CSF-2.0
-
 **Version:** 2.0
 **Published:** 2024-02-26
 **Authority:** NIST official

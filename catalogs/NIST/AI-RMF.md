@@ -1,8 +1,6 @@
 # NIST AI Risk Management Framework
 
 **[shipped]** — reference card. This describes the framework and links official sources; it is not itself an OSCAL catalog.
-**id:** AI-RMF
-
 **Version:** 1.0
 **Published:** 2023-01-26
 **Authority:** NIST official

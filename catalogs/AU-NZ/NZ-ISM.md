@@ -1,8 +1,6 @@
 # New Zealand Information Security Manual (NZ ISM)
 
 **[shipped]** — reference card. This describes the framework and links official sources; it is not itself an OSCAL catalog.
-**id:** NZ-ISM
-
 **Version:** Current (NZ GCSB)
 **Published:** Ongoing
 **Authority:** New Zealand Government Chief Digital Officer / GCSB

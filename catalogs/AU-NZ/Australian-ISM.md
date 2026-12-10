@@ -2,8 +2,6 @@
 
 **[shipped]** — reference card. This describes the framework and links official sources; it is not itself an OSCAL catalog.
 
-**id:** au-ism
-
 **Version:** Latest (evolving; linked to ASD guidance)
 **Published:** Ongoing (last major update 2023)
 **Authority:** Australian Signals Directorate (ASD) — Australian Government

@@ -22,7 +22,8 @@ CATALOGS_DIR = os.path.join(REPO_ROOT, "catalogs")
 INDEX_PATH = os.path.join(REPO_ROOT, "metadata", "catalog-index.json")
 
 SHIPPED_TAG = "**[shipped]**"
-FIELD_RE = re.compile(r"^\*\*(?P<key>[^*:]+?)\*\*:\s*(?P<value>.+)$")
+# Bold marker closes after the colon: `**Version:** x` -> key "Version", value "x".
+FIELD_RE = re.compile(r"^(?:-\s*)?\*\*(?P<key>[^*]+?)\*\*\s*[: ]\s*(?P<value>.+)$")
 UNIFY_AU = {"CRITICAL": "high", "HIGH": "high", "MEDIUM": "medium", "LOW": "low"}
 
 
@@ -34,12 +35,14 @@ def parse_card(path: str):
     for line in text.splitlines():
         m = FIELD_RE.match(line.strip())
         if m:
-            key = m.group("key")
+            key = m.group("key").rstrip(":")
             if key not in fields:
                 fields[key] = m.group("value").strip()
     first_line = text.splitlines()[0].strip() if text.splitlines() else ""
     name = first_line.lstrip("# ").strip()
-    card_id = fields.get("id", "") or os.path.splitext(os.path.basename(path))[0]
+    # Single source of truth for a catalog's id: the filename stem. No other
+    # id is honoured, so a card rename is the only thing that renames it.
+    card_id = os.path.splitext(os.path.basename(path))[0]
     # Source URLs: tolerate `Official URL`/`Official Source` and any `**...OSCAL...:**` key.
     official_url = fields.get("Official URL", "") or fields.get("Official Source", "")
     oscal_url = ""

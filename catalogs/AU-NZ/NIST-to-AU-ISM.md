@@ -1,8 +1,6 @@
 # NIST 800-53 ↔ Australian ISM Cross-Reference
 
 **[shipped]** — reference card. This describes the framework and links official sources; it is not itself an OSCAL catalog.
-**id:** NIST-to-AU-ISM
-
 **Version:** 1.0
 **Published:** 2026-12-10
 **Authority:** David Mitchell (Mantel Group) — analyst-maintained

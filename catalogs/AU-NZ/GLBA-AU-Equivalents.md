@@ -1,8 +1,6 @@
 # GLBA Safeguards Rule — AU/NZ Equivalence
 
 **[shipped]** — reference card. This describes the framework and links official sources; it is not itself an OSCAL catalog.
-**id:** GLBA-AU-Equivalents
-
 **Version:** 1.0
 **Published:** 2026-12-10
 **Authority:** David Mitchell (Mantel Group) — analyst-maintained

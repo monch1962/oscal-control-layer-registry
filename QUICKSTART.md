@@ -150,7 +150,7 @@ oscal-catalog-registry/
 │   ├── Government/            ← FedRAMP [shipped]; AU-Cyber-Strategy [planned]
 │   └── Community/             ← CIS, Grundschutz++ [shipped]
 ├── metadata/
-│   ├── catalog-index.json     ← Machine-readable index (marks each entry shipped vs planned)
+│   ├── catalog-index.json     ← Machine-readable index (shipped cards only)
 │   ├── au-nz-compliance-map.json  ← Regulatory → catalog mapping [illustrative]
 │   └── sources.json           ← Source URLs (for validation)
 ├── profiles/                  ← Future: tailored control sets
@@ -160,9 +160,10 @@ oscal-catalog-registry/
 └── README.md                  ← Full documentation
 ```
 
-> **Reading the index honestly:** an entry marked `planned` in
-> `catalog-index.json` is intent, not content. Only `[shipped]` cards under
-> `catalogs/` are readable today.
+> **Reading the index honestly:** `catalog-index.json` contains only
+> `[shipped]` cards — everything it lists is readable today. Intended-but-not-
+> yet-curated catalogs appear as `[indexed, planned]` in the README, never in
+> the index, so a tool cannot mistake intent for content.
 
 ---
 

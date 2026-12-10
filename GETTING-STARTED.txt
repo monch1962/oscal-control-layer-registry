@@ -175,7 +175,7 @@ REPOSITORY STATUS
 
 Initialized:   2026-12-10
 Commits:       11
-Catalogs:      18 shipped + 1 planned (see README.md for the list)
+Catalogs:      18 shipped (see README.md; AU-Cyber-Strategy is indexed-planned)
 Size:          ~300K
 License:       CC0 (public domain reference database)
 Maintainer:    David Mitchell (Mantel Group)

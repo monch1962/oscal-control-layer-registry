@@ -14,7 +14,7 @@ Two distinct halves live in this repository, and it is worth telling them apart 
 Every claim in this registry carries a status so the README cannot over-claim:
 
 - **`[shipped]`** — the reference card exists under `catalogs/` and the metadata indexes it. You can read it today.
-- **`[indexed, planned]`** — the framework matters enough to track, but the card is not curated yet. It appears in `metadata/catalog-index.json` as a *planned* entry so tooling sees the intent, without pretending the card exists.
+- **`[indexed, planned]`** — the framework matters enough to track, but the card is not curated yet. Planned catalogs are listed in this README's tree only; `metadata/catalog-index.json` contains *only* shipped cards, because the index is a projection of what actually exists. Tooling sees intent in the README, and reality in the index.
 - **`[illustrative]`** — analyst narrative (e.g. a coverage percentage in the compliance map). It is an estimate for planning, not a regulator-verified figure.
 
 There is no fabricated catalog content in this registry. Where a framework has no official OSCAL publication, the card says so plainly rather than inventing one.
@@ -120,7 +120,7 @@ fact about the source — it is not an invitation to guess at one.
 
 ### For Tool Builders
 
-- Use `metadata/catalog-index.json` to discover catalogs and their source URLs. The index marks each entry `shipped` (card exists) or `planned` (intent only) — do not treat a `planned` entry as a readable catalog.
+- Use `metadata/catalog-index.json` to discover catalogs and their source URLs. The index contains only `[shipped]` cards — everything in it is readable today. Planned catalogs (intent only) are listed in the README, not the index, so a tool never mistakes intent for content.
 - Pull OSCAL XML/JSON from the **official** sources listed in each card.
 - Validate index↔file↔source consistency with `python scripts/validate-catalogs.py` (offline).
 
@@ -128,6 +128,7 @@ fact about the source — it is not an invitation to guess at one.
 
 - Use the AU/NZ applicability notes to contextualise controls for local audits.
 - The compliance map's coverage figures are `[illustrative]` analyst estimates — planning input, never a regulator-verified mapping.
+- The registry "describes, never certifies": a card states what a framework is and links official sources; it does not establish that any organisation satisfies its controls.
 
 ## Maintenance & Updates
 
