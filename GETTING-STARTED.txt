@@ -1,0 +1,182 @@
+================================================================================
+OSCAL CATALOG REGISTRY — GETTING STARTED
+================================================================================
+
+🎯 QUICK LINKS
+
+Repository:        ~/Projects/oscal-catalog-registry
+Main Documentation: README.md
+Quick Start Guide:  QUICKSTART.md
+Contributing:       CONTRIBUTING.md
+
+📁 DIRECTORY STRUCTURE
+
+catalogs/
+├── NIST/                   NIST official catalogs (OSCAL format)
+│   ├── SP-800-53-rev5.2.0.md
+│   ├── SP-800-171-rev3.md
+│   ├── CSF-2.0.md
+│   └── AI-RMF.md
+├── AU-NZ/                  Australian & New Zealand frameworks
+│   ├── Australian-ISM.md   (CRITICAL for AU Government)
+│   ├── NZ-ISM.md           (For NZ Government)
+│   ├── PCI-DSS-v4.0.1-AU.md
+│   └── GLBA-AU-Equivalents.md
+├── Fintech/                Payment & financial frameworks
+├── Government/             Government & regulatory frameworks
+└── Community/              International standards (Grundschutz++, CIS)
+
+metadata/
+├── catalog-index.json             Machine-readable metadata (tool integration)
+├── au-nz-compliance-map.json      Regulatory → framework mapping
+└── sources.json                   Verification sources
+
+profiles/                   OSCAL profiles (tailored control sets) — PLACEHOLDER
+components/                 OSCAL components (tool implementations) — PLACEHOLDER
+assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
+
+📋 WHAT'S IN THIS REPOSITORY RIGHT NOW
+
+✅ OSCAL Catalogs (linked)
+   - NIST SP 800-53 Rev 5.2.0 (1000+ controls)
+   - NIST SP 800-171 Rev 3 (97 CUI requirements)
+   - NIST CSF 2.0 (cybersecurity framework functions)
+   - NIST AI RMF (AI risk management)
+   - FedRAMP baselines (US federal cloud services)
+   - CIS Controls (top 18 security controls)
+   - Grundschutz++ (1000 German security controls in OSCAL)
+
+✅ AU/NZ Specific Content
+   - Australian ISM (Information Security Manual) — MANDATORY for AU Government
+   - ASD Essential Eight Mitigations — TOP PRIORITY for AU security
+   - New Zealand ISM — For NZ Government agencies
+   - AU/NZ Privacy Act mappings
+   - PCI DSS + GLBA guidance for AU/NZ fintech
+
+✅ Metadata for Integration
+   - Machine-readable catalog index (JSON)
+   - Regulatory compliance mapping (AU/NZ)
+   - Source verification links + last verified dates
+
+✅ Documentation
+   - Contributing guide (how to add new catalogs)
+   - Quick-start guide (use-case driven)
+   - Full README with structure explanation
+
+⏳ COMING SOON (Future Expansion)
+
+🟡 OSCAL Profiles
+   - Fintech baseline (PCI + GLBA + NYDFS + local privacy)
+   - AU Government baseline (ISM-aligned)
+   - NZ Government baseline
+   - Defense contractor baseline (SP 800-171 + Essential Eight)
+
+🟡 OSCAL Components
+   - Cloud provider implementations (AWS, Azure, GCP)
+   - SaaS components (Okta, Datadog, CrowdStrike, etc.)
+   - AU/NZ tool components (RegScale, GovReady-Q, etc.)
+
+🟡 OSCAL Assessment Plans & Results
+   - Assessment templates (AU Government, fintech)
+   - Example assessment findings
+   - FedRAMP assessment guidance
+
+================================================================================
+HOW TO USE THIS REPOSITORY
+================================================================================
+
+SCENARIO 1: I need to implement ISM compliance for my AU Government Agency
+└─→ Start with: catalogs/AU-NZ/Australian-ISM.md
+    Then map to: catalogs/NIST/SP-800-53-rev5.2.0.md for detailed guidance
+    Use metadata: au-nz-compliance-map.json for ISM ↔ NIST 800-53 mapping
+
+SCENARIO 2: I'm building a compliance tool and need OSCAL catalogs
+└─→ Read: metadata/catalog-index.json (machine-readable)
+    Download: OSCAL XML/JSON from GitHub links provided
+    Example: Pull NIST 800-53 from https://github.com/usnistgov/oscal-content
+
+SCENARIO 3: I need to audit an Australian fintech firm against multiple frameworks
+└─→ Start with: metadata/au-nz-compliance-map.json
+    Map findings to: PCI DSS + GLBA + NYDFS + Australian Privacy Act
+    Reference: Cross-mapping in au-nz-compliance-map.json
+
+SCENARIO 4: I want to add a new AU/NZ regulatory framework
+└─→ Read: CONTRIBUTING.md for submission guidelines
+    Create: New markdown file in catalogs/AU-NZ/
+    Update: metadata/au-nz-compliance-map.json with new mapping
+    Submit: Pull request
+
+================================================================================
+NEXT STEPS: PHASE 2 — INTEGRATION
+================================================================================
+
+This repository currently serves as a REFERENCE DATABASE. Future phases:
+
+Phase 1 (NOW):  Catalog curation + metadata
+                └─→ ✅ Complete. Repo ready for reference.
+
+Phase 2 (NEXT): CSV schema + weekly NIST validator
+                └─→ Create CSV working copy + git history
+                    Build Python validator (pulls NIST, diffs CSV)
+                    Set up GitHub Actions for weekly sync
+
+Phase 3:        Airtable client interface + exports
+                └─→ Import CSV into Airtable
+                    Share read-only views with clients
+                    Export weekly to OSCAL/CSV formats
+
+Phase 4:        GitHub public portal (thought leadership)
+                └─→ Searchable control browser
+                    Fintech mapping blog + SEO
+                    Community contribution workflow
+
+PHASE 2 START: See ~/hats-sessions/2026-12-10-nist-oscal-curation/synthesis.md
+               for detailed Phase 1-3 roadmap + effort estimates.
+
+================================================================================
+KEY FILES TO READ
+================================================================================
+
+README.md              Full documentation + structure explanation
+QUICKSTART.md          Use-case driven getting started (3 min read)
+CONTRIBUTING.md        How to add new catalogs/frameworks
+catalog-index.json     Machine-readable metadata (for tool integration)
+au-nz-compliance-map.json  Regulatory → framework mapping (compliance planning)
+
+================================================================================
+QUESTIONS?
+================================================================================
+
+Where are the OSCAL XML/JSON files?
+  → Links are provided in each catalog markdown file and in catalog-index.json
+  → Official sources: https://github.com/usnistgov/oscal-content (NIST)
+  → Official sources: https://github.com/GSA/fedramp-automation (FedRAMP)
+
+Do we have official OSCAL catalogs for ISO 27001, PCI DSS, GLBA?
+  → NO. These organizations have not published official OSCAL catalogs yet.
+  → Vendor mappings available; monitored for future official releases.
+
+How do I keep this repository updated?
+  → Phase 2 includes automated weekly sync for NIST catalogs (GitHub Actions)
+  → Quarterly manual review of AU/NZ regulatory changes
+  → Community contributions via pull requests
+
+Can I add new frameworks?
+  → YES. See CONTRIBUTING.md for submission guidelines.
+  → Required: Markdown entry + catalog-index.json update + au-nz-compliance-map.json (if AU/NZ relevant)
+
+================================================================================
+REPOSITORY STATUS
+================================================================================
+
+Initialized:   2026-12-10
+Commits:       2 (initial structure + metadata)
+Catalogs:      12 (8 NIST/international + 4 AU/NZ)
+Size:          292K
+License:       CC0 (public domain reference database)
+Maintainer:    David Mitchell (Mantel Group)
+
+Ready for:     Reference, tool integration, compliance planning
+Waiting for:   Phase 2 (CSV + validator automation)
+
+================================================================================
