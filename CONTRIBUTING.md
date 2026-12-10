@@ -1,0 +1,149 @@
+# Contributing to oscal-catalog-registry
+
+This repository is a curated, vendor-neutral registry of NIST OSCAL catalogs and frameworks relevant to Australia and New Zealand compliance contexts. We welcome contributions that:
+
+- Add new catalogs or frameworks
+- Improve AU/NZ applicability mappings
+- Update catalog versions and source links
+- Propose new OSCAL artifact types (profiles, components, assessments, SSPs)
+- Fix errors or clarify documentation
+
+## Contribution Guidelines
+
+### Adding a New Catalog
+
+1. **Create a markdown file** in the appropriate directory:
+   - `catalogs/NIST/` for official NIST catalogs
+   - `catalogs/AU-NZ/` for Australian/NZ frameworks
+   - `catalogs/Fintech/` for fintech-specific frameworks
+   - `catalogs/Government/` for government/regulatory frameworks
+   - `catalogs/Community/` for community or international standards
+
+2. **Follow the template:**
+   ```markdown
+   # [Catalog Name]
+
+   **Version:** [version]
+   **Published:** [YYYY-MM-DD]
+   **Authority:** [official source]
+   **OSCAL Status:** [official OSCAL | vendor mappings | not yet OSCAL]
+   **AU/NZ Relevance:** [High | Medium | Low]
+
+   ## Overview
+   [2-3 sentence description]
+
+   ## Source
+   - **Official URL:** [link]
+   - **OSCAL XML/JSON:** [GitHub or repo link]
+   - **Last Verified:** [YYYY-MM-DD]
+
+   ## Coverage
+   [Control families, counts, domains]
+
+   ## AU/NZ Applicability
+
+   ### Australia
+   - **Regulatory:** [which AU laws/standards?]
+   - **Industry Relevance:** [which sectors?]
+   - **Compliance Context:** [how do AU orgs use this?]
+
+   ### New Zealand
+   - **Regulatory:** [which NZ laws/standards?]
+   - **Industry Relevance:** [which sectors?]
+   - **Compliance Context:** [how do NZ orgs use this?]
+
+   ## Cross-References
+   [Links to related catalogs]
+
+   ## Notes
+   [Implementation guidance, caveats, special considerations]
+   ```
+
+3. **Update metadata:**
+   - Add entry to `metadata/catalog-index.json` with catalog ID, version, source, AU/NZ relevance
+   - If the catalog maps to regulatory requirements, add entry to `metadata/au-nz-compliance-map.json`
+
+4. **Submit a pull request** with:
+   - Description of the catalog (what is it, why it matters)
+   - Links to official sources (verified, not dead links)
+   - AU/NZ applicability assessment
+   - Any known limitations or caveats
+
+### Updating Catalog Versions
+
+If a catalog has been updated (new version released):
+
+1. **Update the markdown file:**
+   - Change version number and published date
+   - Update source links if URLs changed
+   - Update coverage numbers if controls changed
+   - Add a "What's New" section summarizing changes from prior version
+
+2. **Update `catalog-index.json`:**
+   - Update `version`, `published`, `verifiedDate`
+   - Update `controls` count if changed
+
+3. **Submit a pull request** with:
+   - Description of version changes (security fixes, new controls, clarifications)
+   - Links to official release notes (if available)
+
+### Proposing AU/NZ Compliance Mappings
+
+If you discover a new regulatory requirement or mapping that should be tracked:
+
+1. **Update `metadata/au-nz-compliance-map.json`:**
+   - Add a new entry under `auNzComplianceMappings`
+   - Specify jurisdiction (Australia, New Zealand, or both)
+   - List which catalogs map to this requirement
+   - Describe the applicability and coverage percentage
+
+2. **Example:**
+   ```json
+   {
+     "regulatory": "Queensland Government ICT Governance",
+     "jurisdiction": "Australia",
+     "applicableTo": ["Queensland Government Agencies"],
+     "mappedCatalogs": [
+       {
+         "catalogId": "nist-800-53-rev5.2.0",
+         "relationship": "primary-mapping",
+         "coverage": "85%",
+         "notes": "..."
+       }
+     ]
+   }
+   ```
+
+3. **Submit a pull request** with:
+   - Explanation of the regulatory requirement and its scope
+   - Which organizations must comply
+   - How it maps to existing catalogs
+   - Links to official regulatory sources
+
+### Adding New OSCAL Artifact Types
+
+Currently this registry focuses on **catalogs**. Future expansion to profiles, components, assessments, and SSPs is planned. If you'd like to contribute in these areas:
+
+1. **Create a directory** (e.g., `profiles/`, `components/`, `assessments/`)
+2. **Create a README.md** documenting structure and submission process
+3. **Submit a pull request** proposing the structure
+
+## Code of Conduct
+
+- Be respectful and inclusive
+- Assume good intent
+- Provide constructive feedback
+- Cite sources for claims
+- No spam or promotional content
+
+## Questions?
+
+- **For catalog accuracy:** Check `metadata/sources.json` for source verification
+- **For AU/NZ applicability:** Refer to official ACSC, NZIST, or Privacy Commissioner guidance
+- **For OSCAL technical details:** See https://pages.nist.gov/OSCAL/
+
+---
+
+**Thank you for contributing!**
+
+**Last Updated:** 2026-12-10
