@@ -241,19 +241,15 @@ Git history (expected by Week 12):
 
 **Phase 1.1 Execution:**
 1. **Week 13:** Download AICPA SOC 2 Trust Services Criteria; map to NIST 800-53
-2. **Week 13:** CIRMP clarified (SOCI Act program); download + map to NIST 800-53
-3. **Week 14:** Create 50 SOC 2 control YAML definitions + fintech guidance
+2. **Week 13:** CIRMP clarified (SOCI Act program); download + map to NIST 800-53 (cross-sector)
+3. **Week 14:** Create 50 SOC 2 control YAML definitions + implementation guidance per framework (SOC 2 → service orgs; CIRMP → cross-sector critical infrastructure; AESCSF → energy sector)
 4. **Week 14:** Design evidence templates (logs, policies, audit reports)
 5. **Week 15:** Governance board bi-weekly review + approval of all controls
-6. **Week 15:** Merge SOC 2 controls into v1.1 branch; integrate into catalog
+6. **Week 15:** Merge SOC 2 controls into v1.1 branch; integrate into catalog (SOC 2 under Fintech; CIRMP/AESCSF/SOCI under Government)
 7. **Week 16:** Internal beta testing (2–3 service org customers); refinement
 8. **Week 16:** v1.1.0 GA release + public announcement
 
-**Critical Dependency:** Clarify **CIRMP definition** before Week 13 starts.
-- What is CIRMP? (AU/NZ framework? Other?)
-- Official source (URL)?
-- Relevance to fintech + service organizations?
-- Scope estimate (20 controls? 50 controls?)
+**CIRMP — RESOLVED ✅:** CIRMP = Critical Infrastructure Risk Management Program (Australia's SOCI Act). Cross-sector applicability (responsible entities across all covered critical-infrastructure sectors); scope set by the SOCI Act, not by industry. Official source: Australian Cyber Security Centre (ACSC). ~25–30 controls mapped to NIST 800-53 (CA, RA, IR, CP, CM).
 
 **Timeline Impact:** Phase 1.1 (Weeks 13–16) runs PARALLEL to Phase 2 planning, NOT sequential.
 - Phase 1.1 and Phase 2 START together (Week 13 = end of Phase 1 GA + start of Phase 1.1 + Phase 2 planning)

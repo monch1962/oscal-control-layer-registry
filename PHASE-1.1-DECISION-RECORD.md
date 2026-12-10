@@ -32,7 +32,7 @@
 | Week | Owner | Deliverable | Gate |
 |------|-------|---|---|
 | **Week 13** | Consultant #1 | Download AICPA SOC 2 criteria; map to NIST 800-53; research CIRMP | Mapping rationale approved |
-| **Week 14** | Consultant #1 + #2 | 50 SOC 2 control YAML definitions; fintech guidance; evidence templates | Governance review scheduled |
+| **Week 14** | Consultant #1 + #2 | 50 SOC 2 control YAML definitions; implementation guidance per framework; evidence templates | Governance review scheduled |
 | **Week 15** | Governance Board | Bi-weekly control approval (3–4 sessions); 100% approval gate | All controls approved |
 | **Week 15** | Consultant #1 | Merge SOC 2 controls into v1.1 branch; catalog integration; OSCAL validation | v1.1.0-rc.1 builds |
 | **Week 16** | Consultant #2 | Internal beta testing (2–3 service org customers); refinement | 4.0+/5 feedback |
@@ -64,11 +64,11 @@
 **What is CIRMP?**
 - Australia's Security of Critical Infrastructure (SOCI) Act mandates that "responsible entities" managing critical infrastructure assets must adopt, maintain, and comply with a written risk management program
 - Applies to critical infrastructure protection, risk assessment, incident response, and resilience
-- Fintech companies involved in payment systems, settlement networks, banking platforms are "responsible entities" under SOCI Act
+- Scope is set by the SOCI Act across all covered critical-infrastructure sectors (energy, communications, transport, health, financial markets, etc.) — it is not sector- or fintech-specific; any organisation meeting the "responsible entity" definition falls under it regardless of industry
 
-**Fintech Relevance:**
-- **High relevance** to Mantel's fintech customer base (many are critical infrastructure providers)
-- Complementary to Phase 1 fintech controls (CPS-234, PCI, AML/CFT)
+**Applicability:**
+- Cross-sector: applies to responsible entities across all covered critical-infrastructure sectors, not any single industry
+- Complementary to the ISM and sector baseline frameworks
 - Risk management component (RA, CP, IR, CM families in NIST 800-53)
 
 **Phase 1.1 Scope:**
@@ -126,7 +126,7 @@ Hit **ALL 5** to declare Phase 1.1 SUCCESS:
 4. ✅ **OSCAL schema validation** (v1.1.0-rc.1 builds without errors)
 5. ✅ **v1.1.0 public release** (tagged on GitHub; public announcement Week 16)
 
-**If Phase 1.1 SUCCESS:** Catalog now covers fintech + service organization controls  
+**If Phase 1.1 SUCCESS:** Catalog now covers fintech + service organization controls, plus AU critical-infrastructure & energy frameworks (CIRMP, SOCI, AESCSF)  
 **If Phase 1.1 PARTIAL:** Identify gaps; resolve in v1.1.1 patch or v1.2.0 minor release  
 **If Phase 1.1 FAILURE:** Conduct retrospective; defer CIRMP to later release if applicable
 

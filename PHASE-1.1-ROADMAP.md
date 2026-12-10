@@ -58,16 +58,16 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 
 **CIRMP Definition:** Australia's Critical Infrastructure Risk Management Program under the Security of Critical Infrastructure Act (SOCI Act). Responsible entities managing critical infrastructure assets must adopt, maintain, and comply with a written risk management program.
 
-**Applicability to Fintech:**
-- Fintech companies involved in critical infrastructure (payment systems, settlement networks, banking platforms) are "responsible entities" under SOCI Act
-- CIRMP applies to critical infrastructure protection, risk assessment, incident response, and resilience
-- Complementary to fintech compliance controls (CPS-234, PCI, AML/CFT)
+**Applicability:**
+- CIRMP applies to "responsible entities" of Australia's critical infrastructure across all covered sectors (energy, communications, transport, health, financial markets, etc.), as defined by the SOCI Act — it is a cross-sector program, not sector- or fintech-specific
+- CIRMP covers critical infrastructure protection, risk assessment, incident response, and resilience
+- It overlaps with (but is not limited to) sector baseline frameworks and is complementary to the ISM
 
 **Phase 1.1 Scope:**
 1. Download official CIRMP framework (from ACSC or Australian Cyber Security Centre)
 2. Map CIRMP risk management components to NIST 800-53 families (CA, RA, IR, CP, CM)
 3. Create ~25–30 CIRMP control definitions (risk assessment, mitigation, incident response, resilience)
-4. Add fintech-specific guidance (how payment processors, neobanks, fintech platforms implement CIRMP)
+4. Capture sector-agnostic implementation guidance (how responsible entities across critical-infrastructure sectors implement CIRMP) — do NOT narrow it to one industry
 5. Design evidence templates (risk registers, incident logs, resilience test results)
 6. Governance board approval (bi-weekly review)
 7. Merge into v1.1.0 release alongside SOC 2
@@ -78,17 +78,16 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 
 **AESCSF Definition:** Australian Energy Sector Cyber Security Framework. Provides cyber security guidelines and control frameworks for critical energy infrastructure assets (power generation, transmission, distribution, control systems). Addresses critical infrastructure protection and operational resilience in energy sector.
 
-**Applicability to Fintech:**
-- Fintech companies providing payment systems, settlement networks, or financial services to energy sector companies (utilities, retailers, generators)
-- Energy retailers and market operators require compliance with AESCSF for critical infrastructure protection
-- Fintech platforms serving energy sector (invoicing, billing, automated payments, settlement systems) must align with energy sector cyber security requirements
-- Complementary to Phase 1 fintech controls (CPS-234, PCI, AML/CFT) and Phase 1.1 frameworks (SOC 2, CIRMP)
+**Applicability:**
+- AESCSF applies to operators of critical energy infrastructure: generation, transmission, distribution, market operators, and their control systems
+- Energy retailers and market operators must align with AESCSF for critical infrastructure protection and operational resilience
+- It applies to any organisation that operates or materially supports energy-sector critical infrastructure — scope is determined by the energy regulatory framework, not by the industry of a company supplying services
 
 **Phase 1.1 Scope:**
 1. Download official AESCSF framework (from ACSC or relevant energy regulator)
 2. Map AESCSF control components to NIST 800-53 families (CA, SI, IA, AU, IR, CP, CM)
 3. Create ~20–25 AESCSF control definitions (operational resilience, control system security, incident response, asset management)
-4. Add fintech-specific guidance (how payment processors, settlement platforms, energy billing systems implement AESCSF)
+4. Capture energy-sector implementation guidance (how energy operators and their material suppliers implement AESCSF) — do NOT tie it to the financial sector
 5. Design evidence templates (operational logs, control system access logs, incident reports, resilience test results)
 6. Governance board approval (bi-weekly review)
 7. Merge into v1.1.0 release alongside SOC 2 + CIRMP
@@ -136,7 +135,7 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 - [ ] **Download CIRMP Framework**
   - Official source: Australian Cyber Security Centre (ACSC) https://www.cyber.gov.au/
   - Document: Security of Critical Infrastructure (SOCI) Act + CIRMP guidance
-  - Confirm: Version, publication date, which fintech customer types are "responsible entities"
+  - Confirm: Version, publication date, which organisation types are "responsible entities" (cross-sector, per the SOCI Act)
 
 - [ ] **Map CIRMP → NIST 800-53**
   - Create CSV: CIRMP Control / Category / NIST 800-53 Family / Mapping Rationale
@@ -144,10 +143,10 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
   - Document: Gaps between CIRMP and NIST (CIRMP not in NIST, or vice versa)
   - Example mapping: "CIRMP Risk Assessment" → NIST RA-02, RA-03, RA-05
 
-- [ ] **Assess Applicability to Fintech Customers**
-  - For each CIRMP control: Does it apply to fintech customers that are "responsible entities" (payment systems, settlement networks, critical banking platforms) under the SOCI Act?
-  - Mark: APPLICABLE (fintech customer is a responsible entity), PARTIAL (only some fintech types), NOT APPLICABLE (no critical-infrastructure exposure)
-  - Rationale: CIRMP is a critical-infrastructure program; the question is which fintech customers fall under it, not whether CIRMP is fintech.
+- [ ] **Assess Applicability**
+  - For each CIRMP control: Apply to the SOCI-Act responsible-entity definition (cross-sector critical infrastructure), not to any single industry
+  - Mark: APPLICABLE (responsible entities across covered sectors), PARTIAL (only some sectors), NOT APPLICABLE (not critical-infrastructure)
+  - Rationale: CIRMP is a cross-sector critical-infrastructure program; scope is set by the SOCI Act, not by the industry of the entity.
 
 **Deliverable:** CIRMP Mapping Matrix (CSV, 25–30 controls × 7 columns)
 
@@ -161,29 +160,29 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 - [ ] **Download AESCSF Framework**
   - Official source: Australian Cyber Security Centre (ACSC) or relevant energy sector regulator
   - Document: Australian Energy Sector Cyber Security Framework, control guidelines
-  - Confirm: Version, publication date, which fintech customers serving the energy sector fall in scope
+  - Confirm: Version, publication date, which energy operators and suppliers fall in scope
 
 - [ ] **Map AESCSF → NIST 800-53**
   - Create CSV: AESCSF Control / Category / NIST 800-53 Family / Mapping Rationale
   - Focus on NIST families: CA (security assessment), SI (system integrity), IA (identification/auth), AU (audit), IR (incident response), CP (contingency planning), CM (configuration management)
   - Core AESCSF controls: operational resilience, control system security, incident response, asset management, supply chain security
-  - Document: Gaps between AESCSF and NIST (overlaps with Phase 1 fintech controls or CIRMP?)
+  - Document: Gaps between AESCSF and NIST (overlaps with CIRMP or other catalogued critical-infrastructure frameworks?)
   - Example mapping: "AESCSF Operational Resilience" → NIST CP-02, CP-04; "AESCSF Control System Security" → NIST SI-04, SI-07
 
-- [ ] **Assess Applicability to Energy-Sector Fintech Customers & Overlap**
-  - For each AESCSF control: Does it apply to fintech customers serving the energy sector (payment processors, settlement platforms, energy billing systems)?
-  - Mark: APPLICABLE (energy-sector fintech customer), PARTIAL (broader fintech use), NOT APPLICABLE
-  - **Overlap check:** Does AESCSF overlap with Phase 1 fintech controls or Phase 1.1 CIRMP?
-  - Rationale: AESCSF is an energy-sector framework; the question is which fintech customers serving energy infrastructure are exposed, not whether AESCSF is fintech. An authoritative energy regulator (not the registry) decides who must comply.
+- [ ] **Assess Applicability & Overlap**
+  - For each AESCSF control: Apply to energy-sector operators and their material suppliers (generation, transmission, distribution, market operators, control systems) per the energy regulatory framework
+  - Mark: APPLICABLE (energy operator / material supplier of one), PARTIAL (only some energy functions), NOT APPLICABLE
+  - **Overlap check:** Does AESCSF overlap with CIRMP or other catalogued critical-infrastructure frameworks?
+  - Rationale: AESCSF is an energy-sector framework; scope is set by the energy regulatory framework (not by the industry of any supplier), and the regulator — not the registry — decides who must comply.
 
 **Deliverable:** AESCSF Mapping Matrix (CSV, 20–25 controls × 7 columns)
 
 ---
 
-### **Week 14: SOC 2, CIRMP & AESCSF Control Narratives & Fintech Guidance**
+### **Week 14: SOC 2, CIRMP & AESCSF Control Narratives & Implementation Guidance**
 
 **Owner:** Consultant #1 + Consultant #2 (pair work)  
-**Task:** Create SOC 2 + CIRMP + AESCSF control definitions (similar to Phase 1 fintech controls)
+**Task:** Create SOC 2 + CIRMP + AESCSF control definitions, with implementation guidance kept appropriate to each framework's scope (SOC 2 → service orgs; CIRMP → cross-sector critical infrastructure; AESCSF → energy sector)
 
 **SOC 2 Controls (50 controls, by trust principle):**
 For each of 50 SOC 2 controls, create YAML definition (see example below for SOC 2-CC-01)
@@ -201,36 +200,33 @@ source: "Australian Energy Sector Cyber Security Framework"
 nist_mapping: "CP-02, CP-04, SI-04, SI-07"
 narrative: |
   Energy infrastructure operators must maintain operational resilience and 
-  secure control systems to prevent disruption to energy supply and protect 
-  critical infrastructure from cyber threats.
-  
-  For fintech: Fintech platforms serving energy sector (payment processors, 
-  settlement networks, billing systems) must align with energy operational 
-  resilience requirements to ensure continuity of financial services for 
-  energy companies.
+  secure control systems (SCADA / OT) to prevent disruption to energy supply 
+  and protect critical infrastructure from cyber threats.
 
-fintech_implementation: |
-  Energy Payment Processor: Ensure 99.9%+ uptime for energy utility payment 
-  processing. Implement redundant systems, failover mechanisms, disaster 
-  recovery plans. Validate compatibility with energy operator SCADA/control 
-  system integration requirements. Provide real-time transaction monitoring 
-  for large volumes (utility billing, market settlement).
-  
-  Energy Settlement Platform: Ensure settlement matching resilience for energy 
-  market operations. Implement control system security (air-gapped or VPN-based 
-  access to critical settlement logic). Provide audit trails for regulatory 
-  compliance (AESO, NEMCO, etc.).
-  
-  Energy Billing System: Ensure billing accuracy and system availability during 
-  peak demand periods. Implement access controls for critical billing calculations. 
-  Provide incident response capabilities for billing errors or service disruptions.
+implementation_guidance: |
+  Generation / Transmission / Distribution Operator: Ensure 99.9%+ availability 
+  of control-system functions. Implement redundant systems, failover 
+  mechanisms, and tested disaster recovery plans. Harden SCADA/OT network 
+  segregation (air-gapped or strongly access-controlled interfaces) and monitor 
+  control-system integrity. Provide audit trails for regulatory compliance 
+  (AEMO, AER, state/territory energy regulators, market operators).
+
+  Material Supplier to an Energy Operator: Align security requirements with the 
+  operator's control-system and data-integrity obligations. Apply segregated 
+  or restricted access to any interface into energy operational technology, 
+  maintain audit logs, and provide incident-response capabilities for any 
+  service or integration that touches operational systems.
+
+  Energy Market Participant: Ensure transactional integrity and resilience of 
+  settlement and market functions during peak demand periods, with appropriate 
+  access controls, monitoring, and incident response.
 
 evidence_types:
-  - Uptime/availability logs (99.9%+ target confirmation)
+  - Availability/uptime logs for control-system functions (target confirmation)
   - Disaster recovery test results (failover capability confirmed)
-  - Control system access logs (restricted to authorized personnel)
-  - Settlement matching audit trail (transaction integrity verification)
-  - Incident response records (billing errors, service disruptions, resolution)
+  - SCADA/OT network access logs (restricted to authorized personnel)
+  - Control-system integrity/audit trail (transaction and command verification)
+  - Incident response records (operational events, service disruptions, resolution)
 ```
 
 **Deliverable:** 50 SOC 2 + 25–30 CIRMP + 20–25 AESCSF Control YAML definitions + Evidence templates (~95–105 controls total)
@@ -279,12 +275,12 @@ Evidence Type 3: Access Review Audit
 
 **Bi-weekly Governance Board Meeting (Week 15):**
 - Review 50 SOC 2 controls (10–15 per session, spread over 2–3 meetings)
-- Approval checklist (same as Phase 1):
-  - [ ] Is this control from an authoritative source? (AICPA SOC 2)
-  - [ ] Is this control relevant to fintech? (payment processors, neobanks, fintech platforms)
+- Approval checklist (per framework):
+  - [ ] Is this control from an authoritative source? (AICPA SOC 2; ASD/ACSC for CIRMP; energy regulator for AESCSF)
+  - [ ] Is the applicability scoped correctly for the framework? (SOC 2 → service orgs; CIRMP → cross-sector critical infrastructure; AESCSF → energy sector)
   - [ ] Is the NIST mapping accurate?
   - [ ] Are evidence templates realistic?
-  - [ ] Is the fintech implementation guidance clear?
+  - [ ] Is the implementation guidance clear and correct for the framework's actual scope (not tied to one industry)?
 - Approved controls → merge to GitHub branch `feature/soc2-v1.1`
 - Rejected controls → revise + re-submit
 
@@ -347,7 +343,7 @@ catalogs/
 - [ ] **Release Notes (v1.1.0)**
   - What's new: "Added 50 SOC 2 controls (AICPA Trust Services Criteria) + 50 evidence templates"
   - Breaking changes: None (backward compatible with v1.0.0)
-  - Known limitations: (if any, e.g., "AESCSF applicability limited to energy-sector fintech")
+  - Known limitations: (if any, e.g., "AESCSF applicability limited to energy-sector operators and their material suppliers")
 
 - [ ] **v1.1.0 GA Release**
   - Git tag: `v1.1.0` (final release)
@@ -410,7 +406,7 @@ catalogs/
 4. [ ] Execute Week 13–16 roadmap as planned
 
 **CLARIFIED ✅:**
-- **CIRMP:** Critical Infrastructure Risk Management Program (Australia's Security of Critical Infrastructure Act). AU/NZ-specific to Australia; confirmed in Phase 1.1 scope; ~25–30 controls mapped to NIST 800-53 (CA, RA, IR, CP, CM). Full definition + fintech relevance in the "CIRMP" section above.
+- **CIRMP:** Critical Infrastructure Risk Management Program (Australia's Security of Critical Infrastructure Act). AU/NZ-specific to Australia; confirmed in Phase 1.1 scope; ~25–30 controls mapped to NIST 800-53 (CA, RA, IR, CP, CM). Full definition + cross-sector applicability in the "CIRMP" section above.
 
 ---
 
