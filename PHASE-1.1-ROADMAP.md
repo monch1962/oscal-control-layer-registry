@@ -4,7 +4,7 @@
 **Timeline:** Weeks 13–16 (4 weeks post-Phase 1 GA launch)  
 **Effort:** 1 FTE (Consultant #1) + 0.5 FTE (Consultant #2)  
 **Budget:** $5–8K (minimal, mostly labor already allocated)  
-**Success Criteria:** v1.1.0 release with ~50 SOC 2 controls integrated into fintech catalog
+**Success Criteria:** v1.1.0 release with ~50 SOC 2 controls under Fintech/ and ~45–55 CIRMP/AESCSF/SOCI controls under Government/
 
 ---
 
@@ -295,33 +295,37 @@ Evidence Type 3: Access Review Audit
 ### **Week 15: Integration into Main Catalog**
 
 **Owner:** Consultant #1 (or Python dev, if available)  
-**Task:** Merge SOC 2 controls into fintech catalog
+**Task:** Merge Phase 1.1 controls into the catalog registry, keeping each framework in its own sector dir
 
-- [ ] **Update catalog structure**
-  ```
-  catalogs/fintech-controls-v1.0/
-  ├── catalogs/fintech-controls-v1.1/  # NEW
-  │   ├── fintech-controls.yaml (original fintech controls from v1.0)
-  │   ├── soc2-controls.yaml (NEW: 50 SOC 2 controls)
-  │   ├── cirmp-controls.yaml (NEW: IF applicable, ~20-30 controls)
-  │   ├── control-sources.csv (UPDATED: include SOC 2 + CIRMP)
-  │   └── README.md (UPDATED: scope + contents)
-  ```
+Framework placement (NOT all under fintech — CIRMP/AESCSF/SOCI are critical-infrastructure & energy controls, they live under Government/ per the registry's canonical layout):
+
+```
+catalogs/
+├── Fintech/
+│   └── fintech-controls-v1.1/          # NEW — SOC 2 service-org overlay
+│       ├── fintech-controls.yaml       # original fintech controls from v1.0 (unchanged)
+│       └── soc2-controls.yaml          # NEW: 50 SOC 2 (AICPA TSC) controls
+├── Government/
+│   ├── cirmp-controls.yaml             # NEW: CIRMP ~25-30 controls (SOCI Act program)
+│   ├── soci-act.md                     # NEW: SOCI Act reference card (legislation)
+│   └── aescsf-controls.yaml            # NEW: AESCSF ~20-25 controls (energy sector)
+└── control-sources.csv                 # UPDATED: include SOC 2 + CIRMP + AESCSF sources
+```
 
 - [ ] **Update semantic version**
   - v1.0.0 → v1.1.0 (minor release: added SOC 2 controls, non-breaking)
   - Git tag: `v1.1.0-rc.1` (release candidate for final review)
 
 - [ ] **Update catalog metadata**
-  - `catalog-index.json`: Add SOC 2 catalog entry
-  - `au-nz-compliance-map.json`: Add SOC 2 coverage (if relevant to AU/NZ)
-  - `sources.json`: Add AICPA SOC 2 source reference
+  - `catalog-index.json`: Add SOC 2 entry under Fintech; CIRMP/AESCSF/SOCI entries under Government
+  - `au-nz-compliance-map.json`: Add SOC 2 + CIRMP + AESCSF coverage (all `[illustrative]`)
+  - `sources.json`: Add AICPA SOC 2, SOCI Act, and AESCSF source references
 
 - [ ] **OSCAL schema validation**
   - Run oscal-cli validation on all new controls
   - Ensure backward compatibility (Phase 1 fintech controls unaffected)
 
-**Deliverable:** v1.1.0 catalog with SOC 2 controls integrated + git commit
+**Deliverable:** v1.1.0 release with SOC 2 under Fintech + CIRMP/AESCSF/SOCI under Government + git commit
 
 ---
 

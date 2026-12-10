@@ -16,7 +16,7 @@
 ### **Phase 1.1 is NEW**
 - **Timeline:** Weeks 13–16 (4 weeks post-GA launch, parallel to Phase 2 planning)
 - **Scope:** Add ~50 SOC 2 controls (AICPA Trust Services Criteria) + ~25–30 CIRMP controls (clarified: SOCI Act program) + ~20–25 AESCSF controls
-- **Release:** v1.1.0 release (non-breaking addition to fintech catalog)
+- **Release:** v1.1.0 release (non-breaking addition; SOC 2 under Fintech, CIRMP/AESCSF/SOCI under Government)
 - **Cost:** $500–1K (mostly labor already budgeted)
 - **Team:** 1 FTE Consultant #1 + 0.5 FTE Consultant #2
 
@@ -94,8 +94,9 @@ oscal-catalog-registry/
 ├── PHASE-2-ROADMAP.md (Weeks 17+, components or workflow) ← TBD
 ├── ...
 └── catalogs/
-    ├── fintech-controls-v1.0/ (Phase 1)
-    └── fintech-controls-v1.1/ (Phase 1.1 addition: SOC 2 + CIRMP)
+    ├── Fintech/fintech-controls-v1.0/        (Phase 1)
+    ├── Fintech/fintech-controls-v1.1/        (Phase 1.1: SOC 2 service-org overlay)
+    └── Government/                            (CIRMP, SOCI Act, AESCSF — NOT fintech)
 ```
 
 ---

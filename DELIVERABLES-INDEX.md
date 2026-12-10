@@ -233,7 +233,7 @@ Git history (expected by Week 12):
 **Approved via Option B: Defer SOC 2 to v1.1.0 release**
 
 **New Document:** `PHASE-1.1-ROADMAP.md` (in repo root)
-- **Scope:** Add ~50 SOC 2 controls (AICPA Trust Services Criteria) to fintech catalog
+- **Scope:** Add ~50 SOC 2 controls (AICPA Trust Services Criteria) under Fintech/; add CIRMP, AESCSF & SOCI Act controls under Government/ (critical-infrastructure & energy frameworks, NOT fintech)
 - **Timeline:** Weeks 13–16 (4 weeks post-Phase 1 GA launch)
 - **Effort:** 1 FTE (Consultant #1) + 0.5 FTE (Consultant #2)
 - **Cost:** $500–1K (mostly labor already budgeted)
