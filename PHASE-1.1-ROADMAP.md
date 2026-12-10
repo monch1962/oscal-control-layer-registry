@@ -119,10 +119,10 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
   - Document any gaps (SOC 2 not in NIST, or vice versa)
   - Example mapping: "SOC 2 CC6.1 (Logical and Physical Access) → NIST AC-02, AC-03, AC-04"
 
-- [ ] **Assess Fintech Applicability**
-  - For each SOC 2 control: Feasible for payment processors, neobanks, fintech platforms?
-  - Mark: APPLICABLE (all 3 fintech types), PARTIAL (1–2 types), NOT APPLICABLE (too generic)
-  - Rationale: Why is this SOC 2 control relevant to fintech (beyond generic service org requirements)?
+- [ ] **Assess Applicability to Fintech Customers**
+  - For each SOC 2 control: Does it apply to payment processors, neobanks, fintech platforms acting as service organisations?
+  - Mark: APPLICABLE (all 3 fintech customer types), PARTIAL (1–2 types), NOT APPLICABLE (too generic)
+  - Rationale: Why does this SOC 2 control matter to fintech customers (beyond generic service org requirements)?
 
 **Deliverable:** SOC 2 Mapping Matrix (CSV, 50 controls × 7 columns)
 
@@ -136,7 +136,7 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 - [ ] **Download CIRMP Framework**
   - Official source: Australian Cyber Security Centre (ACSC) https://www.cyber.gov.au/
   - Document: Security of Critical Infrastructure (SOCI) Act + CIRMP guidance
-  - Confirm: Version, publication date, applicability to fintech
+  - Confirm: Version, publication date, which fintech customer types are "responsible entities"
 
 - [ ] **Map CIRMP → NIST 800-53**
   - Create CSV: CIRMP Control / Category / NIST 800-53 Family / Mapping Rationale
@@ -144,10 +144,10 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
   - Document: Gaps between CIRMP and NIST (CIRMP not in NIST, or vice versa)
   - Example mapping: "CIRMP Risk Assessment" → NIST RA-02, RA-03, RA-05
 
-- [ ] **Assess Fintech Applicability**
-  - For each CIRMP control: Feasible for payment processors, neobanks, fintech platforms?
-  - Mark: APPLICABLE (all 3 fintech types), PARTIAL (1–2 types), NOT APPLICABLE
-  - Rationale: Why is this CIRMP control relevant to fintech (beyond generic critical infrastructure)?
+- [ ] **Assess Applicability to Fintech Customers**
+  - For each CIRMP control: Does it apply to fintech customers that are "responsible entities" (payment systems, settlement networks, critical banking platforms) under the SOCI Act?
+  - Mark: APPLICABLE (fintech customer is a responsible entity), PARTIAL (only some fintech types), NOT APPLICABLE (no critical-infrastructure exposure)
+  - Rationale: CIRMP is a critical-infrastructure program; the question is which fintech customers fall under it, not whether CIRMP is fintech.
 
 **Deliverable:** CIRMP Mapping Matrix (CSV, 25–30 controls × 7 columns)
 
@@ -161,7 +161,7 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 - [ ] **Download AESCSF Framework**
   - Official source: Australian Cyber Security Centre (ACSC) or relevant energy sector regulator
   - Document: Australian Energy Sector Cyber Security Framework, control guidelines
-  - Confirm: Version, publication date, applicability to fintech serving energy sector
+  - Confirm: Version, publication date, which fintech customers serving the energy sector fall in scope
 
 - [ ] **Map AESCSF → NIST 800-53**
   - Create CSV: AESCSF Control / Category / NIST 800-53 Family / Mapping Rationale
@@ -170,11 +170,11 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
   - Document: Gaps between AESCSF and NIST (overlaps with Phase 1 fintech controls or CIRMP?)
   - Example mapping: "AESCSF Operational Resilience" → NIST CP-02, CP-04; "AESCSF Control System Security" → NIST SI-04, SI-07
 
-- [ ] **Assess Fintech Applicability & Overlap**
-  - For each AESCSF control: Feasible for fintech serving energy sector (payment processors, settlement platforms, energy billing systems)?
-  - Mark: APPLICABLE (energy fintech), PARTIAL (broader fintech use), NOT APPLICABLE
-  - **Overlap check:** How does AESCSF overlap with Phase 1 fintech controls or Phase 1.1 CIRMP?
-  - Rationale: Where does AESCSF add unique guidance for energy sector fintech? Where is it redundant with other frameworks?
+- [ ] **Assess Applicability to Energy-Sector Fintech Customers & Overlap**
+  - For each AESCSF control: Does it apply to fintech customers serving the energy sector (payment processors, settlement platforms, energy billing systems)?
+  - Mark: APPLICABLE (energy-sector fintech customer), PARTIAL (broader fintech use), NOT APPLICABLE
+  - **Overlap check:** Does AESCSF overlap with Phase 1 fintech controls or Phase 1.1 CIRMP?
+  - Rationale: AESCSF is an energy-sector framework; the question is which fintech customers serving energy infrastructure are exposed, not whether AESCSF is fintech. An authoritative energy regulator (not the registry) decides who must comply.
 
 **Deliverable:** AESCSF Mapping Matrix (CSV, 20–25 controls × 7 columns)
 
