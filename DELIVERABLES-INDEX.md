@@ -228,6 +228,39 @@ Git history (expected by Week 12):
 
 ---
 
+## PHASE 1.1 (POST-GA, WEEKS 13–16): SOC 2 & SERVICE ORGANIZATION CONTROLS
+
+**Approved via Option B: Defer SOC 2 to v1.1.0 release**
+
+**New Document:** `PHASE-1.1-ROADMAP.md` (in repo root)
+- **Scope:** Add ~50 SOC 2 controls (AICPA Trust Services Criteria) to fintech catalog
+- **Timeline:** Weeks 13–16 (4 weeks post-Phase 1 GA launch)
+- **Effort:** 1 FTE (Consultant #1) + 0.5 FTE (Consultant #2)
+- **Cost:** $500–1K (mostly labor already budgeted)
+- **Target Release:** v1.1.0 (semantic versioning: non-breaking addition)
+
+**Phase 1.1 Execution:**
+1. **Week 13:** Download AICPA SOC 2 Trust Services Criteria; map to NIST 800-53
+2. **Week 13:** Clarify CIRMP definition (pending your input); map if applicable
+3. **Week 14:** Create 50 SOC 2 control YAML definitions + fintech guidance
+4. **Week 14:** Design evidence templates (logs, policies, audit reports)
+5. **Week 15:** Governance board bi-weekly review + approval of all controls
+6. **Week 15:** Merge SOC 2 controls into v1.1 branch; integrate into catalog
+7. **Week 16:** Internal beta testing (2–3 service org customers); refinement
+8. **Week 16:** v1.1.0 GA release + public announcement
+
+**Critical Dependency:** Clarify **CIRMP definition** before Week 13 starts.
+- What is CIRMP? (AU/NZ framework? Other?)
+- Official source (URL)?
+- Relevance to fintech + service organizations?
+- Scope estimate (20 controls? 50 controls?)
+
+**Timeline Impact:** Phase 1.1 (Weeks 13–16) runs PARALLEL to Phase 2 planning, NOT sequential.
+- Phase 1.1 and Phase 2 START together (Week 13 = end of Phase 1 GA + start of Phase 1.1 + Phase 2 planning)
+- No delay to Phase 2 (Week 17 start for Component Library or Workflow Integration)
+
+---
+
 ## NEXT STEPS (This Week)
 
 **Immediate Actions (Do This Week):**
@@ -262,6 +295,14 @@ Git history (expected by Week 12):
    - Identify 2–3 early-stage fintech prospects (Sales)
    - Secure written commitment for Weeks 7–8 participation
    - Expected: Pilot customer list confirmed
+
+7. [ ] **CLARIFY CIRMP DEFINITION** (For David)
+   - What is CIRMP? (AU/NZ framework? Other compliance standard?)
+   - Official source / URL?
+   - Relevance to fintech + service organizations?
+   - Scope estimate (# of controls)?
+   - Should it be in Phase 1.1 scope?
+   - Expected: Definition + scope guidance provided to Consultant #1
 
 ---
 

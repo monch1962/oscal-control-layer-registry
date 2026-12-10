@@ -153,10 +153,16 @@
   - Monthly control review cadence (1st FTE = 4 hours/month ongoing)
   - Escalation path for control questions, evidence requests, audit challenges
 
+- [ ] **Phase 1.1 Planning (v1.1 Release: Weeks 13–16)**
+  - Review Phase 1 success metrics (Weeks 7–12)
+  - Plan v1.1 roadmap: Add SOC 2 / Service Organization Controls (see PHASE-1.1-ROADMAP.md)
+  - Effort: 1 FTE (Consultant #1) + 0.5 FTE (Consultant #2), 4 weeks post-GA
+  - Target: v1.1.0 by Week 16 (~50 SOC 2 controls added to existing fintech catalog)
+
 - [ ] **Phase 2 Planning**
   - Review Option 2 PoC results (Weeks 1–6, now completed)
-  - If PoC passes: Create Phase 2 roadmap for Component Library (Weeks 13–26)
-  - If PoC fails: Pivot to Option 7 (Workflow-integrated, Weeks 13–24)
+  - If PoC passes: Create Phase 2 roadmap for Component Library (Weeks 17–30)
+  - If PoC fails: Pivot to Option 7 (Workflow-integrated, Weeks 17–28)
   - Approval: Leadership sign-off on Phase 2 commitment
 
 - [ ] **Success Metrics Dashboard** (Month 1–3)
