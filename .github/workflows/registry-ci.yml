@@ -1,0 +1,24 @@
+name: registry-ci
+
+# Offline consistency gate: the catalog index must match the shipped cards,
+# and every shipped card must be internally consistent. No network access is
+# used, so an offline/clean runner cannot produce a false failure.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Index is not stale
+        run: python scripts/generate-index.py --check
+      - name: Index, cards and sources are consistent
+        run: python scripts/validate-catalogs.py

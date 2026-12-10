@@ -2,177 +2,162 @@
 
 A curated, vendor-neutral registry of NIST OSCAL catalogs and related frameworks, with emphasis on Australia and New Zealand compliance contexts. Designed to evolve beyond catalogs to include other OSCAL artifact types (profiles, components, assessment plans, SSPs).
 
+## What is here
+
+Two distinct halves live in this repository, and it is worth telling them apart before you read further:
+
+1. **The catalog registry (this README).** Reference cards for security frameworks, and structured metadata (`metadata/`) a tool can consume. This is the public, vendor-neutral part.
+2. **The Mantel product-planning documents** (`PHASE-1*`, `SIX-HATS-SYNTHESIS-RECOMMENDATION.md`, `TEAM-STRUCTURE-BUILD-STRATEGY.md`, `CATALOG-CURATION-STRATEGY.md`, `DELIVERABLES-INDEX.md`). These are internal working plans for building a fintech compliance capability. They are plans, not shipped artifacts — no fintech control catalog, SSP templates, or OSCAL artifacts from those phases exist in this tree yet. Read them as goals, not as a description of finished work.
+
+## Honesty labels
+
+Every claim in this registry carries a status so the README cannot over-claim:
+
+- **`[shipped]`** — the reference card exists under `catalogs/` and the metadata indexes it. You can read it today.
+- **`[indexed, planned]`** — the framework matters enough to track, but the card is not curated yet. It appears in `metadata/catalog-index.json` as a *planned* entry so tooling sees the intent, without pretending the card exists.
+- **`[illustrative]`** — analyst narrative (e.g. a coverage percentage in the compliance map). It is an estimate for planning, not a regulator-verified figure.
+
+There is no fabricated catalog content in this registry. Where a framework has no official OSCAL publication, the card says so plainly rather than inventing one.
+
 ## Repository Structure
 
-```
+```text
 oscal-catalog-registry/
 ├── README.md                          (this file)
 ├── CONTRIBUTING.md                    (how to add/update catalogs)
 ├── catalogs/
 │   ├── NIST/
-│   │   ├── SP-800-53-rev5.2.0.md      (official NIST security controls)
-│   │   ├── SP-800-171-rev3.md         (CUI requirements)
-│   │   ├── SP-800-172-rev3.md         (enhanced CUI)
-│   │   ├── CSF-2.0.md                 (cybersecurity framework)
-│   │   ├── AI-RMF.md                  (AI risk management framework)
-│   │   └── SP-800-218-v1.1.md         (secure software development)
+│   │   ├── SP-800-53-rev5.2.0.md      [shipped] official NIST controls
+│   │   ├── SP-800-171-rev3.md         [shipped] CUI requirements
+│   │   ├── SP-800-172-rev3.md         [shipped] enhanced CUI
+│   │   ├── CSF-2.0.md                 [shipped] cybersecurity framework
+│   │   ├── AI-RMF.md                  [shipped] AI risk management
+│   │   └── SP-800-218-v1.1.md         [shipped] secure software dev
 │   ├── AU-NZ/
-│   │   ├── IRAP-Essential8.md         (ASD Essential Eight Mitigations)
-│   │   ├── NIST-to-AU-ISM.md          (NIST 800-53 ↔ Australian Info Security Manual)
-│   │   ├── NZ-ISM.md                  (New Zealand Information Security Manual)
-│   │   ├── PCI-DSS-v4.0.1-AU.md       (PCI DSS + local AU/NZ considerations)
-│   │   └── GLBA-AU-Equivalents.md     (US GLBA ↔ AU Privacy Act equivalence)
+│   │   ├── Australian-ISM.md          [shipped] Australian Info Security Manual
+│   │   ├── NIST-to-AU-ISM.md          [shipped] NIST ↔ ISM cross-reference
+│   │   ├── Essential-Eight.md         [shipped] ASD top-8 mitigations
+│   │   ├── NZ-ISM.md                  [shipped] NZ Information Security Manual
+│   │   ├── PCI-DSS-v4.0.1-AU.md       [shipped] PCI DSS + AU/NZ context
+│   │   └── GLBA-AU-Equivalents.md     [shipped] GLBA ↔ AU Privacy equivalence
 │   ├── Fintech/
-│   │   ├── GLBA-Safeguards-Rule.md    (US GLBA CFR 314)
-│   │   ├── PCI-DSS-v4.0.1.md          (Payment Card Industry)
-│   │   └── ISO-27001-2022.md          (ISO controls - vendor mapping)
+│   │   ├── GLBA-Safeguards-Rule.md    [shipped] US GLBA CFR 314
+│   │   ├── PCI-DSS-v4.0.1.md          [shipped] payment card industry
+│   │   └── ISO-27001-2022.md          [shipped] ISO controls - vendor mapping
 │   ├── Government/
-│   │   ├── FedRAMP-Baselines.md       (US Federal Risk & Authorization Management)
-│   │   └── AU-Cyber-Strategy.md       (Australian Cyber Security Centre guidance)
+│   │   ├── FedRAMP-Baselines.md       [shipped] US Federal Risk & Authorization
+│   │   └── AU-Cyber-Strategy.md       [indexed, planned]
 │   └── Community/
-│       ├── Grundschutz-Plus-Plus.md   (BSI German security controls)
-│       └── CIS-Controls.md            (Center for Internet Security)
-├── profiles/                           (OSCAL profiles - for future expansion)
-│   └── README.md                      (placeholder; defines profiles when added)
-├── components/                         (OSCAL components - for future expansion)
-│   └── README.md                      (placeholder; defines components when added)
-├── assessments/                        (OSCAL assessment plans/results - future)
-│   └── README.md                      (placeholder)
+│       ├── Grundschutz-Plus-Plus.md   [shipped] BSI German controls
+│       └── CIS-Controls.md            [shipped] Center for Internet Security
+├── profiles/                           [planned] OSCAL profiles (tailored control sets)
+├── components/                         [planned] OSCAL component definitions
+├── assessments/                        [planned] OSCAL assessment plans/results
 ├── metadata/
-│   ├── catalog-index.json             (machine-readable index of all catalogs)
-│   ├── au-nz-compliance-map.json      (AU/NZ regulatory → catalog mappings)
-│   └── sources.json                   (definitive source URLs + verification dates)
+│   ├── catalog-index.json             machine-readable index (shipped vs planned)
+│   ├── au-nz-compliance-map.json      AU/NZ regulatory → catalog mappings [illustrative]
+│   └── sources.json                   source URLs + verification dates
 └── scripts/
-    ├── validate-catalogs.py           (schema validation)
-    ├── sync-nist-catalogs.py          (pulls latest NIST OSCAL weekly)
-    └── generate-index.py              (builds catalog-index.json from markdown files)
+    ├── validate-catalogs.py           consistency gate: index ↔ files ↔ sources
+    └── generate-index.py              rebuild catalog-index.json from the cards
 ```
 
 ## Catalogs Included
 
-### NIST Official (Tier 1)
-- **SP 800-53 Rev 5.2.0** — Comprehensive security controls (1000+), 20 families. Latest 2026-12-10.
-- **SP 800-171 Rev 3** — CUI (Controlled Unclassified Information) requirements, 97 controls, 17 families. May 2024.
-- **SP 800-172 Rev 3** — Enhanced CUI (eCUI), higher assurance. May 2026.
-- **NIST CSF 2.0** — Cybersecurity Framework (6 Functions, 22 Categories, 106 Subcategories).
-- **AI Risk Management Framework** — Govern, Map, Measure, Manage functions for AI systems.
-- **SP 800-218 v1.1** — Secure Software Development Framework (SSDF), 42+ tasks, 4 groups, 19 practices.
+### NIST Official (Tier 1) — `[shipped]`
 
-### AU/NZ Specific (Tier 2 — AU/NZ Regulatory Relevance)
+- **SP 800-53 Rev 5.2.0** — comprehensive security controls (1,000+), 20 families.
+- **SP 800-171 Rev 3** — CUI requirements, 97 controls, 17 families.
+- **SP 800-172 Rev 3** — enhanced CUI (eCUI), higher assurance.
+- **NIST CSF 2.0** — 6 Functions, 22 Categories, 106 Subcategories.
+- **NIST AI RMF** — Govern, Map, Measure, Manage functions for AI systems.
+- **SP 800-218 v1.1 (SSDF)** — secure software development, 42+ tasks, 4 groups.
 
-#### Australian Information Security Manual (ISM)
-- **NIST 800-53 ↔ AU ISM Mapping** — Cross-reference between US federal controls and AU government security requirements.
-- **ASD Essential Eight Mitigations** — Australian Cyber Security Centre's top 8 mitigations (endpoint, email, web, OS patching, encryption, MFA, logging, incident response).
-- **ACSC Guidance** — ACSC Cyber Security Centre recommendations aligned to control families.
+### AU/NZ Specific (Tier 2) — `[shipped]`
 
-#### New Zealand ISM
-- **NZ ISM Alignment** — New Zealand Government's information security standard mapping.
-- **NZ Privacy Act 2020** — Aligns to NIST controls relevant to privacy/personal data protection.
+- **Australian Information Security Manual** — the ASD baseline; mandatory for AU government.
+- **NIST 800-53 ↔ AU ISM mapping** — cross-reference between NIST and ISM.
+- **ASD Essential Eight** — ACSC's top 8 mitigations.
+- **NZ Information Security Manual** — NZ government baseline.
+- **PCI DSS v4.0.1 (AU/NZ context)** — payment card standard with local notes.
+- **GLBA ↔ AU Privacy** — equivalence for AU/NZ fintech serving US customers.
 
-#### Fintech (AU/NZ Specific)
-- **PCI DSS v4.0.1 (AU/NZ Considerations)** — Payment Card Industry standards; local bank/fintech adoption.
-- **GLBA Equivalent (AU Privacy Act)** — US GLBA ↔ Australian Privacy Act / NZ Privacy Act equivalence.
-- **NYDFS 23 NYCRR 500 (AU/NZ Applicability)** — Applies to AU/NZ fintech firms serving NY customers.
+### Fintech — `[shipped]`
 
-#### Government & Critical Infrastructure
-- **AU Cyber Security Strategy** — Alignment to Australian Government cyber security priorities.
-- **NZ Government Security & Privacy Principles** — Government data classification and security requirements.
+- **PCI DSS v4.0.1** — payment card industry, 12 requirements.
+- **GLBA Safeguards Rule** — US CFR 314.
+- **ISO/IEC 27001:2022** — ISMS, vendor mapping to NIST.
 
-### Community & International (Tier 3)
-- **Grundschutz++ (BSI)** — German security controls (1,000+ measures), published in OSCAL September 2025.
-- **CIS Controls** — Center for Internet Security top 20 controls, applicable globally.
+### Government & Critical Infrastructure
 
----
+- **FedRAMP Baselines** — `[shipped]`.
+- **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
+
+### Community & International — `[shipped]`
+
+- **Grundschutz++ (BSI)** — German controls, published in OSCAL.
+- **CIS Controls** — Center for Internet Security top 20.
 
 ## Catalog Format
 
-Each markdown file follows this structure:
+Each `[shipped]` card under `catalogs/` follows the template in
+`CONTRIBUTING.md`. Every card states its **OSCAL Status** honestly:
 
-```markdown
-# [Catalog Name]
+- **Official OSCAL** — the authority ships an OSCAL publication (NIST, FedRAMP).
+- **Vendor/community mapping** — no official OSCAL; a mapping exists, labelled as such.
+- **Not yet OSCAL** — no official or maintained OSCAL (ISO, PCI DSS, GLBA today).
 
-**Version:** [version number]
-**Published:** [YYYY-MM-DD]
-**Authority:** [official source / vendor-sourced / community]
-**OSCAL Status:** [official OSCAL | vendor mappings | not yet OSCAL]
-**AU/NZ Relevance:** [High | Medium | Low | Not Applicable]
-
-## Overview
-[2-3 sentences: what is this catalog, who uses it, why it matters]
-
-## Source
-- **Official URL:** [link]
-- **OSCAL XML:** [GitHub link or repo link]
-- **OSCAL JSON:** [GitHub link]
-- **Last Verified:** [YYYY-MM-DD]
-
-## Coverage
-- **Control Families:** [number and list]
-- **Total Controls:** [number]
-- **Key Domains:** [list of domains/families covered]
-
-## AU/NZ Applicability
-
-### Australia
-- **Regulatory:** [ASD ISM, Privacy Act, Telco Act, etc.]
-- **Industry Relevance:** [which AU industries/sectors use this?]
-- **Compliance Context:** [how do AU orgs use this catalog?]
-
-### New Zealand
-- **Regulatory:** [NZ ISM, Privacy Act 2020, NZ Government Standards, etc.]
-- **Industry Relevance:** [which NZ industries/sectors use this?]
-- **Compliance Context:** [how do NZ orgs use this catalog?]
-
-## Cross-References
-- [Links to other related catalogs in this registry]
-- [Mapping to other frameworks if applicable]
-
-## Notes
-[Any special considerations, caveats, or implementation guidance specific to AU/NZ]
-```
-
----
+A card that says a framework has no OSCAL publication is stating that as a
+fact about the source — it is not an invitation to guess at one.
 
 ## Usage
 
 ### For Compliance Implementers (AU/NZ Organizations)
 
-1. **Find your regulatory requirement** in `metadata/au-nz-compliance-map.json`
-2. **Look up the matching catalog** in `catalogs/AU-NZ/` or the mapping file
-3. **Reference the OSCAL source** (XML/JSON) for machine-readable control definitions
-4. **Cross-reference to NIST** (if needed) for broader context
+1. Find your regulatory requirement in `metadata/au-nz-compliance-map.json`.
+2. Look up the matching card in `catalogs/`.
+3. Follow the OSCAL source link (where an official OSCAL publication exists) for machine-readable control definitions.
 
 ### For Tool Builders
-- Use `metadata/catalog-index.json` to programmatically discover catalogs
-- Pull OSCAL XML/JSON from official GitHub sources
-- Validate against OSCAL schema using scripts in `scripts/`
+
+- Use `metadata/catalog-index.json` to discover catalogs and their source URLs. The index marks each entry `shipped` (card exists) or `planned` (intent only) — do not treat a `planned` entry as a readable catalog.
+- Pull OSCAL XML/JSON from the **official** sources listed in each card.
+- Validate index↔file↔source consistency with `python scripts/validate-catalogs.py` (offline).
 
 ### For Auditors & Assessors
-- Use cross-reference mappings to link audit findings to multiple frameworks simultaneously
-- Reference AU/NZ applicability notes to contextualize controls for local audits
 
----
+- Use the AU/NZ applicability notes to contextualise controls for local audits.
+- The compliance map's coverage figures are `[illustrative]` analyst estimates — planning input, never a regulator-verified mapping.
 
 ## Maintenance & Updates
 
-### Weekly NIST Catalog Sync
-```bash
-python scripts/sync-nist-catalogs.py
-```
-Automatically pulls latest NIST OSCAL catalogs from GitHub and updates markdown files.
+### Index regeneration
+
+`python scripts/generate-index.py` rebuilds `metadata/catalog-index.json`
+from the `[shipped]` cards under `catalogs/`, so the index and the tree cannot
+silently drift apart. It is deterministic: identical inputs produce identical
+output.
+
+### Consistency gate
+
+`python scripts/validate-catalogs.py` is an offline consistency check. It
+verifies that every index entry marked `shipped` has a real card, that each
+card's source URL is present and well-formed, and that the index marks nothing
+`shipped` that does not exist. Exit code is non-zero on any breach.
+
+### Validation against live sources
+
+The registry is a **reference database of links and framing, not a mirror**.
+OSCAL artifacts are fetched by a consumer from the official sources the cards
+point to; the registry does not clone or re-host catalogs. Link accessibility
+is checked manually, not over the network in CI, so an offline run is never a
+false failure and CI never depends on an external site staying up.
 
 ### Quarterly AU/NZ Compliance Review
-- Check for new AU/NZ regulatory guidance
-- Update fintech framework mappings
-- Verify all OSCAL sources are still current
 
-### Validation
-```bash
-python scripts/validate-catalogs.py
-```
-Ensures all OSCAL XML/JSON references are valid and accessible.
-
----
+- Check for new AU/NZ regulatory guidance.
+- Update fintech framework mappings.
+- Verify all OSCAL sources are still current.
 
 ## Confidence & Authority Levels
 
@@ -182,45 +167,22 @@ Ensures all OSCAL XML/JSON references are valid and accessible.
 | **Tier 2 (Vendor-Sourced)** | Security vendors, compliance platforms | Vendor-created mappings | Medium; reference-only disclaimers |
 | **Tier 3 (Community)** | Open-source, international standards bodies | Community OSCAL publications | Medium; monitoring for official adoption |
 
----
-
 ## Disclaimers
 
-- **Fintech Mappings:** Vendor-sourced GLBA/PCI/ISO mappings are for reference only. Verify all fintech control mappings with your auditor before implementation. No liability.
-- **AU/NZ Applicability:** This registry maps international standards to AU/NZ contexts. Consult with local compliance experts and regulatory bodies (ASD, NZIST, Privacy Commissioner) to confirm applicability.
-- **Not Compliance Advice:** This is a curated reference database. Use it to inform compliance decisions, not as a substitute for professional compliance guidance.
-
----
+- **Fintech Mappings:** vendor-sourced GLBA/PCI/ISO mappings are for reference only. Verify all fintech control mappings with your auditor before implementation.
+- **AU/NZ Applicability:** this registry maps international standards to AU/NZ contexts. Consult local compliance experts and regulatory bodies (ASD, NZIST, Privacy Commissioner) to confirm applicability.
+- **Not Compliance Advice:** this is a curated reference database. It informs compliance decisions; it is not a substitute for professional compliance guidance.
+- **Plans are not products:** the `PHASE-1*` and strategy documents describe intended work. Until the referenced artifacts land in `catalogs/` or `profiles/`, treat them as goals.
 
 ## Contributing
 
-See `CONTRIBUTING.md` for how to:
-- Add new catalogs
-- Update existing entries
-- Propose AU/NZ regulatory mappings
-- Submit OSCAL artifact types (profiles, components, etc.)
-
----
-
-## Future Expansion
-
-This registry is designed to grow:
-
-- **Profiles:** OSCAL profiles (tailored control selections for specific use cases: fintech, healthcare, government)
-- **Components:** OSCAL component definitions (how tools/platforms implement controls)
-- **Assessment Plans & Results:** OSCAL assessment artifacts (how to measure/verify controls)
-- **System Security Plans (SSPs):** OSCAL SSPs (how organizations document their control implementations)
-- **Automation:** GitHub Actions to auto-sync NIST/CISA catalogs, validate OSCAL schema, generate reports
-
----
+See `CONTRIBUTING.md` for how to add new catalogs, update existing entries, propose AU/NZ regulatory mappings, and submit OSCAL artifact types.
 
 ## Questions?
 
-- **For catalog accuracy:** See `metadata/sources.json` for verification dates and source URLs
-- **For AU/NZ applicability:** Consult the AU/NZ regulatory mapping in `metadata/au-nz-compliance-map.json`
-- **For OSCAL technical details:** See official docs at [NIST OSCAL Project](https://pages.nist.gov/OSCAL/)
-
----
+- **For catalog accuracy:** see `metadata/sources.json` for source URLs and verification dates.
+- **For AU/NZ applicability:** consult the compliance map and each card's notes.
+- **For OSCAL technical details:** see the [NIST OSCAL Project](https://pages.nist.gov/OSCAL/).
 
 **Last Updated:** 2026-12-10
 **Maintainer:** David Mitchell (Mantel Group)

@@ -74,7 +74,7 @@
       "name": "Australian ISM Mapping to NIST 800-53",
       "officialSource": {
         "url": "https://www.asd.gov.au/information-security-manual",
-        "organization": "Australian Signals Directorate (ASD) — Australian Cyber Security Centre (ACSC)",
+        "organization": "Australian Signals Directorate (ASD) \u2014 Australian Cyber Security Centre (ACSC)",
         "verificationMethod": "ASD official website",
         "lastVerified": "2026-12-10"
       },
@@ -172,8 +172,8 @@
     }
   ],
   "verificationNotes": {
-    "oscalXmlJsonLinks": "All OSCAL source links point to official GitHub repositories (usnistgov, GSA, CIS, NTT DATA) or to official NIST/CISA sites. Links are verified weekly via CI/CD pipeline.",
-    "staleness": "Sources dated before 2025-12-10 (12 months before current verification date 2026-12-10) are marked [STALE?] in catalog entries. Quarterly reviews update verification dates.",
+    "policy": "Links are validated manually when a card or source is updated. The CI consistency gate (scripts/validate-catalogs.py) checks index<->file<->source-link well-formedness offline; it does NOT fetch URLs over the network, so CI never depends on an external site and an offline run is never a false failure.",
+    "staleness": "Sources dated before 2025-12-10 are treated as needing a manual re-verification on the next card edit. Quarterly reviews refresh verification dates.",
     "futureGaps": "ISO 27001, PCI DSS, and GLBA do not yet have official OSCAL catalogs. This registry tracks vendor mappings until official catalogs are published."
   }
 }

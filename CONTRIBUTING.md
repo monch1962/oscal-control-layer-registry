@@ -60,10 +60,16 @@ This repository is a curated, vendor-neutral registry of NIST OSCAL catalogs and
    ```
 
 3. **Update metadata:**
-   - Add entry to `metadata/catalog-index.json` with catalog ID, version, source, AU/NZ relevance
-   - If the catalog maps to regulatory requirements, add entry to `metadata/au-nz-compliance-map.json`
+   - Add an entry to `metadata/catalog-index.json` with catalog ID, version, source, AU/NZ relevance, and `status` — `shipped` (a card file exists today) or `planned` (intent only; no file). Do not mark an entry `shipped` unless the markdown card is actually in the tree.
+   - If the catalog maps to regulatory requirements, add an entry to `metadata/au-nz-compliance-map.json`, marking any coverage percentage as `[illustrative]` (a planning estimate, never a regulator-verified figure).
 
-4. **Submit a pull request** with:
+4. **Keep it honest (mandatory):**
+   - A catalog entry is a **reference card** describing the framework and linking to official sources. It never asserts an OSCAL publication exists for a framework whose authority has not published one.
+   - State the real `OSCAL Status` (official OSCAL / vendor mapping / not yet OSCAL) for the source — do not fabricate a control list or an OSCAL form for a framework that lacks one.
+   - Cite the official URL; do not hand-write a control inventory from memory.
+   - After adding the card, run `python scripts/validate-catalogs.py` and `python scripts/generate-index.py` so the files, index and source links stay consistent.
+
+5. **Submit a pull request** with:
    - Description of the catalog (what is it, why it matters)
    - Links to official sources (verified, not dead links)
    - AU/NZ applicability assessment

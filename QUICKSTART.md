@@ -87,7 +87,11 @@
 
 ### I want to add AU/NZ catalogs to my compliance platform
 
-1. **Download OSCAL catalogs:**
+1. **Get the reference cards and index:**
+   - Cards (with official source URLs + honest OSCAL status): `catalogs/`
+   - Machine-readable index (marks shipped vs planned): `metadata/catalog-index.json`
+
+2. **Download official OSCAL catalogs from the authority (the registry is links/framing, not a mirror):**
    ```bash
    # NIST catalogs (official OSCAL)
    git clone https://github.com/usnistgov/oscal-content
@@ -99,15 +103,14 @@
    cd fedramp-automation/dist/content/rev5/baselines
    ```
 
-2. **For AU ISM:**
-   - No official OSCAL catalog
-   - Use vendor mappings (GovReady-Q, RegScale) or create custom mapping
-   - See: `metadata/au-nz-compliance-map.json` for reference
+3. **For AU ISM:**
+   - No official OSCAL catalog from ASD
+   - Use this registry's `catalogs/AU-NZ/NIST-to-AU-ISM.md` cross-reference (vendor/analyst-maintained, labelled as such — not regulator-endorsed)
+   - Be aware the source for AU-framework OSCAL itself does not exist yet
 
-3. **Use the catalog index:**
-   - File: `metadata/catalog-index.json`
-   - Machine-readable metadata for all catalogs
-   - Pull OSCAL source URLs programmatically
+4. **Validate internal consistency (offline):**
+   - `python scripts/validate-catalogs.py`
+   - Checks index ↔ files ↔ source links agree; exit non-zero on breach
 
 ---
 
@@ -135,23 +138,31 @@
 
 ## Directory Structure
 
+The status of each entry (shipped vs planned) is the source of truth; see
+`README.md` for the full labelled tree.
+
 ```
 oscal-catalog-registry/
 ├── catalogs/
-│   ├── NIST/                  ← NIST official catalogs
-│   ├── AU-NZ/                 ← Australian & NZ frameworks
-│   ├── Fintech/               ← PCI DSS, GLBA, etc.
-│   ├── Government/            ← FedRAMP, ACSC guidance
-│   └── Community/             ← CIS, Grundschutz++
+│   ├── NIST/                  ← NIST official catalogs [shipped]
+│   ├── AU-NZ/                 ← Australian & NZ frameworks [shipped]
+│   ├── Fintech/               ← PCI DSS, GLBA, ISO [shipped]
+│   ├── Government/            ← FedRAMP [shipped]; AU-Cyber-Strategy [planned]
+│   └── Community/             ← CIS, Grundschutz++ [shipped]
 ├── metadata/
-│   ├── catalog-index.json     ← Machine-readable index (use this for tool integration)
-│   ├── au-nz-compliance-map.json  ← Regulatory → catalog mapping (use for compliance planning)
-│   └── sources.json           ← Verification sources (use for validation)
+│   ├── catalog-index.json     ← Machine-readable index (marks each entry shipped vs planned)
+│   ├── au-nz-compliance-map.json  ← Regulatory → catalog mapping [illustrative]
+│   └── sources.json           ← Source URLs (for validation)
 ├── profiles/                  ← Future: tailored control sets
 ├── components/                ← Future: tool implementations
 ├── assessments/               ← Future: assessment plans/results
+├── scripts/                   ← validate-catalogs.py + generate-index.py (offline)
 └── README.md                  ← Full documentation
 ```
+
+> **Reading the index honestly:** an entry marked `planned` in
+> `catalog-index.json` is intent, not content. Only `[shipped]` cards under
+> `catalogs/` are readable today.
 
 ---
 
@@ -171,7 +182,7 @@ oscal-catalog-registry/
 ## Common Questions
 
 **Q: Where is the official ISM OSCAL catalog?**
-A: ASD has not published an official OSCAL catalog. Vendor mappings (GovReady-Q, RegScale) provide reference implementations.
+A: ASD has not published an official OSCAL catalog. The `Australian-ISM.md` card is a reference card describing the ISM and linking to ASD; it does not fabricate an OSCAL form. Vendor mappings (GovReady-Q, RegScale) are maintained by those vendors, not by this registry or by ASD.
 
 **Q: Can I use NIST 800-53 alone for Australian compliance?**
 A: NIST 800-53 is excellent for detailed guidance, but Australian Government agencies must use **ISM** (which is mandatory). Use NIST 800-53 as a supplement for detailed control implementation.
@@ -180,13 +191,13 @@ A: NIST 800-53 is excellent for detailed guidance, but Australian Government age
 A: Use `metadata/catalog-index.json` for programmatic access to all catalogs and sources. Download OSCAL XML/JSON from official GitHub repos (links provided).
 
 **Q: Is this registry maintained?**
-A: Yes. Catalogs are verified quarterly. AU/NZ mappings updated whenever regulations change. See `lastUpdated` and `verifiedDate` fields.
+A: The reference cards are on a quarterly review cadence; the `[shipped]` status in the index reflects what actually exists today, and `scripts/validate-catalogs.py` keeps the files, index and source links consistent on every run. AU/NZ mappings are reviewed whenever regulations change.
 
 **Q: Can I contribute new catalogs?**
-A: Yes! See `CONTRIBUTING.md` for submission guidelines.
+A: Yes — new *reference cards* (not fabricated OSCAL catalogs). See `CONTRIBUTING.md` for submission guidelines. Cards follow the honesty rules: state the real OSCAL status of the source, cite the official URL, and never invent a control list for a framework that has no OSCAL publication.
 
 ---
 
 **Last Updated:** 2026-12-10
-**Repository:** https://github.com/[user]/oscal-catalog-registry
+**Repository:** https://github.com/monch1962/oscal-catalog-registry
 **License:** CC0 (public domain)

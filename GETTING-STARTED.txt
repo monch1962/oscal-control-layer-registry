@@ -9,22 +9,26 @@ Main Documentation: README.md
 Quick Start Guide:  QUICKSTART.md
 Contributing:       CONTRIBUTING.md
 
-📁 DIRECTORY STRUCTURE
+📁 DIRECTORY STRUCTURE (see README.md for the [shipped] / [planned] labels)
 
 catalogs/
-├── NIST/                   NIST official catalogs (OSCAL format)
-│   ├── SP-800-53-rev5.2.0.md
-│   ├── SP-800-171-rev3.md
-│   ├── CSF-2.0.md
-│   └── AI-RMF.md
+├── NIST/                   NIST official catalogs (reference cards)
+│   ├── SP-800-53-rev5.2.0.md   [shipped]
+│   ├── SP-800-171-rev3.md      [shipped]
+│   ├── SP-800-172-rev3.md      [shipped]
+│   ├── CSF-2.0.md              [shipped]
+│   ├── AI-RMF.md               [shipped]
+│   └── SP-800-218-v1.1.md      [shipped]
 ├── AU-NZ/                  Australian & New Zealand frameworks
-│   ├── Australian-ISM.md   (CRITICAL for AU Government)
-│   ├── NZ-ISM.md           (For NZ Government)
-│   ├── PCI-DSS-v4.0.1-AU.md
-│   └── GLBA-AU-Equivalents.md
-├── Fintech/                Payment & financial frameworks
-├── Government/             Government & regulatory frameworks
-└── Community/              International standards (Grundschutz++, CIS)
+│   ├── Australian-ISM.md   [shipped] (CRITICAL for AU Government)
+│   ├── NIST-to-AU-ISM.md   [shipped] (NIST ↔ ISM cross-reference)
+│   ├── Essential-Eight.md  [shipped] (ASD top-8 mitigations)
+│   ├── NZ-ISM.md           [shipped] (For NZ Government)
+│   ├── PCI-DSS-v4.0.1-AU.md      [shipped]
+│   └── GLBA-AU-Equivalents.md    [shipped]
+├── Fintech/                Payment & financial frameworks [shipped]
+├── Government/             Government & regulatory frameworks (FedRAMP shipped; AU-Cyber-Strategy planned)
+└── Community/              International standards (Grundschutz++, CIS) [shipped]
 
 metadata/
 ├── catalog-index.json             Machine-readable metadata (tool integration)
@@ -170,13 +174,13 @@ REPOSITORY STATUS
 ================================================================================
 
 Initialized:   2026-12-10
-Commits:       2 (initial structure + metadata)
-Catalogs:      12 (8 NIST/international + 4 AU/NZ)
-Size:          292K
+Commits:       11
+Catalogs:      18 shipped + 1 planned (see README.md for the list)
+Size:          ~300K
 License:       CC0 (public domain reference database)
 Maintainer:    David Mitchell (Mantel Group)
 
 Ready for:     Reference, tool integration, compliance planning
-Waiting for:   Phase 2 (CSV + validator automation)
+Waiting for:   Mantel Phase 2 (fintech control catalog + SSP templates)
 
 ================================================================================
