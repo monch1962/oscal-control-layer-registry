@@ -1,12 +1,12 @@
-# OSCAL Catalog Registry
+# OSCAL Control Layer Registry
 
-A curated, vendor-neutral registry of NIST OSCAL catalogs and related frameworks, with emphasis on Australia and New Zealand compliance contexts. Designed to evolve beyond catalogs to include other OSCAL artifact types (profiles, components, assessment plans, SSPs).
+A curated, vendor-neutral registry of NIST OSCAL catalogs and the regulator/AU/NZ frameworks mapped onto them — the "control layer" of an OSCAL-based compliance spine — with emphasis on Australia and New Zealand compliance contexts. Designed to evolve beyond catalogs to include other OSCAL artifact types (profiles, components, assessment plans, SSPs).
 
 ## What is here
 
 Two distinct halves live in this repository, and it is worth telling them apart before you read further:
 
-1. **The catalog registry (this README).** Reference cards for security frameworks, and structured metadata (`metadata/`) a tool can consume. This is the public, vendor-neutral part.
+1. **The control-layer registry (this README).** Reference cards for security frameworks and the OSCAL catalogs that model them, and structured metadata (`metadata/`) a tool can consume. This is the public, vendor-neutral part.
 2. **The Mantel product-planning documents** (`PHASE-1*`, `SIX-HATS-SYNTHESIS-RECOMMENDATION.md`, `TEAM-STRUCTURE-BUILD-STRATEGY.md`, `CATALOG-CURATION-STRATEGY.md`, `DELIVERABLES-INDEX.md`). These are internal working plans for building a fintech compliance capability. They are plans, not shipped artifacts — no fintech control catalog, SSP templates, or OSCAL artifacts from those phases exist in this tree yet. Read them as goals, not as a description of finished work.
 
 ## Honesty labels
@@ -22,7 +22,7 @@ There is no fabricated catalog content in this registry. Where a framework has n
 ## Repository Structure
 
 ```text
-oscal-catalog-registry/
+oscal-control-layer-registry/
 ├── README.md                          (this file)
 ├── CONTRIBUTING.md                    (how to add/update catalogs)
 ├── catalogs/
@@ -47,6 +47,8 @@ oscal-catalog-registry/
 │   ├── Government/
 │   │   ├── FedRAMP-Baselines.md       [shipped] US Federal Risk & Authorization
 │   │   ├── AESCSF.md                  [shipped] AU energy sector (community OSCAL)
+│   │   ├── CIRMP.md                   [shipped] AU CIRMP Rules (analyst OSCAL)
+│   │   ├── SOCI-Act.md                [shipped] AU SOCI Act (analyst OSCAL)
 │   │   └── AU-Cyber-Strategy.md       [indexed, planned]
 │   └── Community/
 │       ├── Grundschutz-Plus-Plus.md   [shipped] BSI German controls
@@ -54,6 +56,11 @@ oscal-catalog-registry/
 ├── profiles/                           [planned] OSCAL profiles (tailored control sets)
 ├── components/                         [planned] OSCAL component definitions
 ├── assessments/                        [planned] OSCAL assessment plans/results
+├── oscal/
+│   ├── cirmp-rules.catalog.json       [shipped] vendored CIRMP OSCAL catalog
+│   ├── soci-act.catalog.json          [shipped] vendored SOCI OSCAL catalog
+│   ├── VERSION-VERIFICATION.md        Federal Register verification record
+│   └── README.md                      provenance of the vendored catalogs
 ├── metadata/
 │   ├── catalog-index.json             machine-readable index (shipped vs planned)
 │   ├── au-nz-compliance-map.json      AU/NZ regulatory → catalog mappings [illustrative]
@@ -92,6 +99,8 @@ oscal-catalog-registry/
 ### Government & Critical Infrastructure
 
 - **FedRAMP Baselines** — `[shipped]`.
+- **CIRMP Rules 2023** — `[shipped]` — SOCI Act risk-management program obligations, with an analyst-maintained unofficial OSCAL catalogue.
+- **SOCI Act 2018** — `[shipped]` — critical-infrastructure security obligations, with an analyst-maintained unofficial OSCAL catalogue.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
 
 ### Community & International — `[shipped]`
@@ -149,11 +158,14 @@ card's source URL is present and well-formed, and that the index marks nothing
 
 ### Validation against live sources
 
-The registry is a **reference database of links and framing, not a mirror**.
-OSCAL artifacts are fetched by a consumer from the official sources the cards
-point to; the registry does not clone or re-host catalogs. Link accessibility
-is checked manually, not over the network in CI, so an offline run is never a
-false failure and CI never depends on an external site staying up.
+The registry is primarily a **reference database of links and framing**, and
+does not clone official catalogs (NIST, FedRAMP, etc.) — consumers fetch those
+from the sources the cards point to, and link accessibility is checked
+manually, not over the network in CI, so an offline run is never a false
+failure. The exception is the two **analyst-maintained, unofficial** AU catalogs
+(CIRMP and SOCI Act), which are **vendored in `oscal/`** because no regulator
+publishes them — pulling them in is what makes them usable at all. Link
+accessibility otherwise remains a manual, offline CI-friendly check.
 
 ### Quarterly AU/NZ Compliance Review
 

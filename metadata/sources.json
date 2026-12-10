@@ -196,14 +196,19 @@
         "verificationMethod": "ACSC / Home Affairs website",
         "lastVerified": "2026-12-10"
       },
-      "oscalSource": null,
+      "oscalSource": {
+        "url": "./oscal/cirmp-rules.catalog.json",
+        "format": "JSON (analyst-maintained OSCAL catalog, unofficial) — vendored in this repository",
+        "verificationMethod": "Curated from the compiled instrument (pinned compilation id F2026C00562), verified against the Federal Register 2026-12-10 (see oscal/VERSION-VERIFICATION.md)",
+        "lastVerified": "2026-12-10"
+      },
       "machineReadableArtifact": {
         "url": "https://github.com/CloudSecurityAlliance-DataSets/dataset-public-laws-regulations-standards/tree/main/regulation/homeaffairs.gov.au/cirmp-rules",
         "format": "Markdown / JSON / CSV (regulation text, NOT OSCAL)",
         "verificationMethod": "Cloud Security Alliance public regulations dataset (community-hosted text of the CIRMP Rules 2023)",
         "lastVerified": "2026-12-10"
       },
-      "note": "No official or community OSCAL catalog is published for CIRMP at this time. The SOCI Act requires responsible entities to maintain a written risk-management program; that obligation is defined by the CIRMP Rules (LIN 23/006), but no machine-readable OSCAL form of it exists. The closest machine-readable artifact is the CIRMP Rules text (Markdown/JSON/CSV) in the CSA regulations dataset - regulation text, not OSCAL, and not regulator-endorsed as a catalog."
+      "note": "No REGULATOR-published OSCAL catalog exists for CIRMP. This repository VENDORS an analyst-maintained, unofficial OSCAL catalogue at oscal/cirmp-rules.catalog.json (pinned compilation id F2026C00562, verified against the Federal Register 2026-12-10) for planning and cross-walk use — not as the legal basis for an assurance sign-off without counsel review. The CSA regulations dataset remains the closest community-hosted regulation text."
     },
     {
       "catalogId": "soci-act",
@@ -214,19 +219,24 @@
         "verificationMethod": "Federal Register of Legislation",
         "lastVerified": "2026-12-10"
       },
-      "oscalSource": null,
+      "oscalSource": {
+        "url": "./oscal/soci-act.catalog.json",
+        "format": "JSON (analyst-maintained OSCAL catalog, unofficial) — vendored in this repository",
+        "verificationMethod": "Curated from the compiled instrument (pinned compilation id C2026C00213), verified against the Federal Register 2026-12-10 (see oscal/VERSION-VERIFICATION.md)",
+        "lastVerified": "2026-12-10"
+      },
       "machineReadableArtifact": {
         "url": "https://github.com/CloudSecurityAlliance-DataSets/dataset-public-laws-regulations-standards/tree/main/regulation/homeaffairs.gov.au/soci-act",
         "format": "Markdown / JSON / CSV (statute text, NOT OSCAL)",
         "verificationMethod": "Cloud Security Alliance public regulations dataset (community-hosted statute text)",
         "lastVerified": "2026-12-10"
       },
-      "note": "No official or community OSCAL catalog is published for the SOCI Act at this time. The Act defines the critical-infrastructure regulatory framework of which CIRMP is a part, but it is legislation, not a controls catalog, so no OSCAL form exists. The closest machine-readable artifact is the statute text (Markdown/JSON/CSV) in the CSA regulations dataset, which is regulation text, not OSCAL."
+      "note": "No REGULATOR-published OSCAL catalog exists for the SOCI Act. This repository VENDORS an analyst-maintained, unofficial OSCAL catalogue at oscal/soci-act.catalog.json (pinned compilation id C2026C00213, verified against the Federal Register 2026-12-10) for planning and cross-walk use — not as the legal basis for an assurance sign-off without counsel review. The CSA regulations dataset remains the closest community-hosted statute text."
     }
   ],
   "verificationNotes": {
     "policy": "Links are validated manually when a card or source is updated. The CI consistency gate (scripts/validate-catalogs.py) checks index<->file<->source-link well-formedness offline; it does NOT fetch URLs over the network, so CI never depends on an external site and an offline run is never a false failure.",
     "staleness": "Sources dated before 2025-12-10 are treated as needing a manual re-verification on the next card edit. Quarterly reviews refresh verification dates.",
-    "futureGaps": "ISO 27001, PCI DSS, and GLBA do not yet have official OSCAL catalogs. This registry tracks vendor mappings until official catalogs are published. CIRMP and the SOCI Act currently have no official or community OSCAL catalog - their obligations live in legislation/regulation text (tracked as non-OSCAL artifacts), not in any OSCAL form."
+    "futureGaps": "ISO 27001, PCI DSS, and GLBA do not yet have official OSCAL catalogs. This registry tracks vendor mappings until official catalogs are published. CIRMP and the SOCI Act have analyst-maintained (unofficial) OSCAL catalogues since 2026-12-10 (monch1962/oscal-cirmp-soci) — no regulator-published OSCAL exists; obligations remain grounded in legislation/regulation text."
   }
 }
