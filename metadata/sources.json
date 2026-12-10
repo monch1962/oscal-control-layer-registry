@@ -74,7 +74,7 @@
       "name": "Australian ISM Mapping to NIST 800-53",
       "officialSource": {
         "url": "https://www.asd.gov.au/information-security-manual",
-        "organization": "Australian Signals Directorate (ASD) \u2014 Australian Cyber Security Centre (ACSC)",
+        "organization": "Australian Signals Directorate (ASD) — Australian Cyber Security Centre (ACSC)",
         "verificationMethod": "ASD official website",
         "lastVerified": "2026-12-10"
       },
@@ -169,6 +169,23 @@
         "verificationMethod": "GitHub NTT DATA official repo",
         "lastVerified": "2026-12-10"
       }
+    },
+    {
+      "catalogId": "AESCSF",
+      "name": "Australian Energy Sector Cyber Security Framework",
+      "officialSource": {
+        "url": "https://aemo.com.au/initiatives/major-programs/cyber-security/aescsf-framework-and-resources",
+        "organization": "Australian Energy Market Operator (AEMO), with ACSC and CISC",
+        "verificationMethod": "AEMO official website",
+        "lastVerified": "2026-12-10"
+      },
+      "oscalSource": {
+        "url": "https://github.com/badenh/aescsf-oscal",
+        "format": "JSON, XML, YAML (catalog + per-MIL/Security-Profile profiles + resolved profile catalogs)",
+        "verificationMethod": "Community-generated (unofficial) - AEMO publishes no OSCAL; this catalog is converted from the AEMO AESCSF v2 Core workbook",
+        "lastVerified": "2026-12-10"
+      },
+      "note": "No official OSCAL from AEMO. The linked OSCAL catalog and profiles are community-authored (badenh/aescsf-oscal) and unofficial - verify against the AEMO workbook before relying on them."
     }
   ],
   "verificationNotes": {

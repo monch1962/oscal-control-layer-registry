@@ -46,6 +46,7 @@ oscal-catalog-registry/
 │   │   └── ISO-27001-2022.md          [shipped] ISO controls - vendor mapping
 │   ├── Government/
 │   │   ├── FedRAMP-Baselines.md       [shipped] US Federal Risk & Authorization
+│   │   ├── AESCSF.md                  [shipped] AU energy sector (community OSCAL)
 │   │   └── AU-Cyber-Strategy.md       [indexed, planned]
 │   └── Community/
 │       ├── Grundschutz-Plus-Plus.md   [shipped] BSI German controls
