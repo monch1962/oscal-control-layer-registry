@@ -38,7 +38,7 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 
 ---
 
-## PHASE 1.1 SCOPE: SOC 2 & CIRMP (Once Clarified)
+## PHASE 1.1 SCOPE: SOC 2, CIRMP & AESCSF (CIRMP clarified ✅)
 
 ### **SOC 2 Trust Principles (AICPA)**
 
@@ -343,7 +343,7 @@ Evidence Type 3: Access Review Audit
 - [ ] **Release Notes (v1.1.0)**
   - What's new: "Added 50 SOC 2 controls (AICPA Trust Services Criteria) + 50 evidence templates"
   - Breaking changes: None (backward compatible with v1.0.0)
-  - Known limitations: (if any, e.g., "CIRMP controls pending clarification")
+  - Known limitations: (if any, e.g., "AESCSF applicability limited to energy-sector fintech")
 
 - [ ] **v1.1.0 GA Release**
   - Git tag: `v1.1.0` (final release)
@@ -395,8 +395,8 @@ Evidence Type 3: Access Review Audit
 ## NEXT STEPS
 
 **Before Phase 1 GA (Week 12):**
-1. [ ] Confirm Phase 1.1 scope (this document)
-2. [ ] Clarify CIRMP: What is it? Should it be in Phase 1.1?
+1. [x] Confirm Phase 1.1 scope (this document)
+2. [x] Clarify CIRMP: confirmed as Critical Infrastructure Risk Management Program (Australia's SOCI Act) and in Phase 1.1 scope — see Decision Record
 3. [ ] Get governance board buy-in on Phase 1.1 timeline (Weeks 13–16)
 
 **After Phase 1 GA (Week 13):**
@@ -405,11 +405,8 @@ Evidence Type 3: Access Review Audit
 3. [ ] Begin SOC 2 source analysis + mapping (Consultant #1)
 4. [ ] Execute Week 13–16 roadmap as planned
 
-**Definition Needed:**
-- **CIRMP:** Please clarify definition + relevance to fintech + official source (URL)
-  - Is it AU/NZ specific?
-  - Should it be in Phase 1.1 scope?
-  - What's the size (20 controls? 50 controls?)
+**CLARIFIED ✅:**
+- **CIRMP:** Critical Infrastructure Risk Management Program (Australia's Security of Critical Infrastructure Act). AU/NZ-specific to Australia; confirmed in Phase 1.1 scope; ~25–30 controls mapped to NIST 800-53 (CA, RA, IR, CP, CM). Full definition + fintech relevance in the "CIRMP" section above.
 
 ---
 

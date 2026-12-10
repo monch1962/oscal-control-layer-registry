@@ -15,7 +15,7 @@
 
 ### **Phase 1.1 is NEW**
 - **Timeline:** Weeks 13–16 (4 weeks post-GA launch, parallel to Phase 2 planning)
-- **Scope:** Add ~50 SOC 2 controls (AICPA Trust Services Criteria) + CIRMP (pending clarification)
+- **Scope:** Add ~50 SOC 2 controls (AICPA Trust Services Criteria) + ~25–30 CIRMP controls (clarified: SOCI Act program) + ~20–25 AESCSF controls
 - **Release:** v1.1.0 release (non-breaking addition to fintech catalog)
 - **Cost:** $500–1K (mostly labor already budgeted)
 - **Team:** 1 FTE Consultant #1 + 0.5 FTE Consultant #2
@@ -74,7 +74,7 @@
 **Phase 1.1 Scope:**
 - ~50 SOC 2 controls (AICPA Trust Services Criteria, service organization controls)
 - ~25–30 CIRMP controls (Australia's Critical Infrastructure Risk Management Program, SOCI Act)
-- ~20–25 AESCSF controls (Australian Essential Eight Cyber Security Framework, baseline security)
+- ~20–25 AESCSF controls (Australian Energy Sector Cyber Security Framework, energy operational resilience)
 - **Total Phase 1.1 Controls:** ~95–105 (mapped to NIST 800-53 families)
 
 **Official Sources:**
@@ -136,8 +136,7 @@ Hit **ALL 5** to declare Phase 1.1 SUCCESS:
 **Before Phase 1 Kickoff (This Week):**
 1. [ ] Confirm Phase 1 approval (you just did ✅)
 2. [ ] Add Phase 1.1 roadmap to execution planning (you just did ✅)
-3. **NEW:** Clarify CIRMP definition (before Week 13 Phase 1.1 kickoff)
-   - Email to David: "What is CIRMP? Should it be in Phase 1.1?"
+3. ✅ **CIRMP clarified** (Definition: Critical Infrastructure Risk Management Program under Australia's SOCI Act — see "CRITICAL DEPENDENCY" above); no further clarification outstanding before Week 13
 
 **After Phase 1 GA (Week 13):**
 1. [ ] Consultant #1 kicks off Phase 1.1 work (source analysis, mapping)
@@ -150,4 +149,4 @@ Hit **ALL 5** to declare Phase 1.1 SUCCESS:
 **Decision Date:** 2026-12-10  
 **Status:** ✅ **APPROVED** — Option B (defer SOC 2 to v1.1.0 release)  
 **Next Meeting:** Phase 1 Week 1 Kickoff (TBD date/time)  
-**Question for David:** What is CIRMP? (definition needed before Week 13)
+**Question for David:** RESOLVED ✅ — CIRMP was clarified and confirmed for Phase 1.1 scope (see "CRITICAL DEPENDENCY" above).

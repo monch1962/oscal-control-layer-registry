@@ -241,7 +241,7 @@ Git history (expected by Week 12):
 
 **Phase 1.1 Execution:**
 1. **Week 13:** Download AICPA SOC 2 Trust Services Criteria; map to NIST 800-53
-2. **Week 13:** Clarify CIRMP definition (pending your input); map if applicable
+2. **Week 13:** CIRMP clarified (SOCI Act program); download + map to NIST 800-53
 3. **Week 14:** Create 50 SOC 2 control YAML definitions + fintech guidance
 4. **Week 14:** Design evidence templates (logs, policies, audit reports)
 5. **Week 15:** Governance board bi-weekly review + approval of all controls
