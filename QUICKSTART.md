@@ -1,0 +1,192 @@
+# Quick Start Guide — OSCAL Catalog Registry
+
+## For AU/NZ Compliance Implementers
+
+### I need to implement compliance for my Australian Government Agency
+
+1. **Start with Australian ISM:**
+   - Read: `catalogs/AU-NZ/Australian-ISM.md`
+   - Required: All ISM controls (mandatory)
+   - Priority: ASD Essential Eight (top 8 mitigations)
+
+2. **Map to NIST for detailed guidance:**
+   - Read: `catalogs/NIST/SP-800-53-rev5.2.0.md`
+   - Use: Check `metadata/au-nz-compliance-map.json` for direct ISM ↔ NIST 800-53 mapping
+
+3. **Tools:**
+   - GovReady-Q (supports AU ISM + NIST 800-53)
+   - RegScale (AU ISM module)
+   - ServiceNow Governance Risk Compliance (GRC module)
+
+---
+
+### I need to implement compliance for my Australian fintech firm
+
+1. **Start with PCI DSS (if handling card payments):**
+   - Read: `catalogs/Fintech/PCI-DSS-v4.0.1.md`
+   - Required: All 12 PCI DSS requirements
+
+2. **Add GLBA Safeguards (if US customers):**
+   - Read: `catalogs/Fintech/GLBA-Safeguards-Rule.md`
+   - Required: If processing US financial data
+   - Cross-ref: GLBA ≈ Australian Privacy Act in many aspects
+
+3. **Add NYDFS (if New York customers):**
+   - Use: `metadata/au-nz-compliance-map.json` → "NYDFS 23 NYCRR 500"
+   - Maps to: NIST CSF 2.0 (most AU/NZ fintech use this reference)
+
+4. **Add local requirements:**
+   - Australian Privacy Act (personal data)
+   - Australian ISM (if Australian Government customers)
+
+5. **Recommended overall framework:**
+   - NIST CSF 2.0 (master framework)
+   - PCI DSS (payment-specific)
+   - GLBA (US regulatory)
+   - Australian Privacy Act (AU law)
+   - ISM (optional, for AU gov contracts)
+
+6. **Tools:**
+   - Vanta (automated compliance platform; supports PCI, SOC 2, ISO 27001)
+   - Drata (compliance automation)
+   - RegScale (AU ISM + compliance mapping)
+
+---
+
+### I need to implement compliance for my New Zealand Government Agency
+
+1. **Start with New Zealand ISM:**
+   - Read: `catalogs/AU-NZ/NZ-ISM.md` (placeholder; see ism.govt.nz for official)
+   - Required: NZ ISM controls
+   - Equivalent: Largely aligns with NIST 800-53
+
+2. **If serving AU customers or parent:**
+   - Cross-ref: Australian ISM (see `catalogs/AU-NZ/Australian-ISM.md`)
+
+3. **Tools:**
+   - GovReady-Q
+   - ServiceNow GRC
+
+---
+
+### I need to compare frameworks (e.g., ISO 27001 vs NIST vs PCI DSS)
+
+1. **Use the compliance mapping:**
+   - File: `metadata/au-nz-compliance-map.json`
+   - Look up your regulatory requirement
+   - See which catalogs map to it and coverage percentage
+
+2. **Example:** "I need PCI DSS compliance + ISO 27001 certification"
+   - Check: `au-nz-compliance-map.json` → "ISO/IEC 27001:2022"
+   - Mapping shows: PCI DSS (100%) + ISO 27001 (90%) + NIST CSF 2.0 (85%)
+   - Result: Implement ISO 27001 as base, then add PCI DSS payment-specific controls
+
+---
+
+## For Compliance Tool Builders
+
+### I want to add AU/NZ catalogs to my compliance platform
+
+1. **Download OSCAL catalogs:**
+   ```bash
+   # NIST catalogs (official OSCAL)
+   git clone https://github.com/usnistgov/oscal-content
+   cd oscal-content/nist.gov/SP800-53/rev5/json
+   # Use NIST_SP-800-53_rev5_catalog.json
+
+   # FedRAMP baselines
+   git clone https://github.com/GSA/fedramp-automation
+   cd fedramp-automation/dist/content/rev5/baselines
+   ```
+
+2. **For AU ISM:**
+   - No official OSCAL catalog
+   - Use vendor mappings (GovReady-Q, RegScale) or create custom mapping
+   - See: `metadata/au-nz-compliance-map.json` for reference
+
+3. **Use the catalog index:**
+   - File: `metadata/catalog-index.json`
+   - Machine-readable metadata for all catalogs
+   - Pull OSCAL source URLs programmatically
+
+---
+
+## For Auditors & Assessors
+
+### I'm assessing an AU organization against multiple frameworks
+
+1. **Check the compliance mapping:**
+   - File: `metadata/au-nz-compliance-map.json`
+   - Find the organization's regulatory requirements
+   - See which catalogs/frameworks apply
+
+2. **Map audit findings to multiple frameworks simultaneously:**
+   - Example: "Network segmentation" audit finding
+   - Check: Does it apply to ISM? NIST 800-53? PCI DSS? ISO 27001?
+   - File: `catalogs/NIST/SP-800-53-rev5.2.0.md` (SC family controls)
+   - Use cross-references to cite same finding against multiple frameworks
+
+3. **Recommended approach:**
+   - Audit against NIST 800-53 (most comprehensive)
+   - Map findings to other frameworks (ISM, PCI DSS, ISO 27001) as needed
+   - Provide organization with unified finding matrix
+
+---
+
+## Directory Structure
+
+```
+oscal-catalog-registry/
+├── catalogs/
+│   ├── NIST/                  ← NIST official catalogs
+│   ├── AU-NZ/                 ← Australian & NZ frameworks
+│   ├── Fintech/               ← PCI DSS, GLBA, etc.
+│   ├── Government/            ← FedRAMP, ACSC guidance
+│   └── Community/             ← CIS, Grundschutz++
+├── metadata/
+│   ├── catalog-index.json     ← Machine-readable index (use this for tool integration)
+│   ├── au-nz-compliance-map.json  ← Regulatory → catalog mapping (use for compliance planning)
+│   └── sources.json           ← Verification sources (use for validation)
+├── profiles/                  ← Future: tailored control sets
+├── components/                ← Future: tool implementations
+├── assessments/               ← Future: assessment plans/results
+└── README.md                  ← Full documentation
+```
+
+---
+
+## Key Files to Read First
+
+| Use Case | Read This First |
+|----------|---|
+| AU Government compliance | `catalogs/AU-NZ/Australian-ISM.md` |
+| AU Fintech compliance | `metadata/au-nz-compliance-map.json` (lookup "PCI DSS") |
+| NZ Government compliance | `catalogs/AU-NZ/NZ-ISM.md` |
+| Multi-framework mapping | `metadata/au-nz-compliance-map.json` |
+| Tool integration | `metadata/catalog-index.json` |
+| Catalog accuracy check | `metadata/sources.json` |
+
+---
+
+## Common Questions
+
+**Q: Where is the official ISM OSCAL catalog?**
+A: ASD has not published an official OSCAL catalog. Vendor mappings (GovReady-Q, RegScale) provide reference implementations.
+
+**Q: Can I use NIST 800-53 alone for Australian compliance?**
+A: NIST 800-53 is excellent for detailed guidance, but Australian Government agencies must use **ISM** (which is mandatory). Use NIST 800-53 as a supplement for detailed control implementation.
+
+**Q: How do I integrate this registry into my compliance tool?**
+A: Use `metadata/catalog-index.json` for programmatic access to all catalogs and sources. Download OSCAL XML/JSON from official GitHub repos (links provided).
+
+**Q: Is this registry maintained?**
+A: Yes. Catalogs are verified quarterly. AU/NZ mappings updated whenever regulations change. See `lastUpdated` and `verifiedDate` fields.
+
+**Q: Can I contribute new catalogs?**
+A: Yes! See `CONTRIBUTING.md` for submission guidelines.
+
+---
+
+**Last Updated:** 2026-12-10
+**Repository:** https://github.com/[user]/oscal-catalog-registry
+**License:** CC0 (public domain)
