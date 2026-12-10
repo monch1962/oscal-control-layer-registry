@@ -61,12 +61,15 @@ oscal-control-layer-registry/
 │   ├── soci-act.catalog.json          [shipped] vendored SOCI OSCAL catalog
 │   ├── VERSION-VERIFICATION.md        Federal Register verification record
 │   └── README.md                      provenance of the vendored catalogs
+├── schemas/
+│   └── oscal_catalog_schema.json      pinned NIST OSCAL catalog schema (v1.2.3)
 ├── metadata/
 │   ├── catalog-index.json             machine-readable index (shipped vs planned)
 │   ├── au-nz-compliance-map.json      AU/NZ regulatory → catalog mappings [illustrative]
 │   └── sources.json                   source URLs + verification dates
 └── scripts/
     ├── validate-catalogs.py           consistency gate: index ↔ files ↔ sources
+    ├── validate-oscal.py              schema gate: vendored catalogs valid per NIST v1.2.3
     └── generate-index.py              rebuild catalog-index.json from the cards
 ```
 
@@ -155,6 +158,21 @@ output.
 verifies that every index entry marked `shipped` has a real card, that each
 card's source URL is present and well-formed, and that the index marks nothing
 `shipped` that does not exist. Exit code is non-zero on any breach.
+
+### Vendored-catalog schema gate
+
+`python scripts/validate-oscal.py` validates every vendored catalog under
+`oscal/` against the **pinned NIST OSCAL catalog schema v1.2.3** stored in
+`schemas/`. It is the machine-readable-content counterpart to the consistency
+gate: the docs stay consistent, and the content stays structurally valid. It
+uses the `regex` module (installed with `jsonschema`) because NIST's schemas
+use `\p{...}` unicode-property patterns that Python's stdlib `re` rejects on
+3.11+. Run it before committing any change to `oscal/`:
+
+```bash
+pip install jsonschema regex
+python scripts/validate-oscal.py
+```
 
 ### Validation against live sources
 
