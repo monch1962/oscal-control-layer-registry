@@ -1,5 +1,5 @@
 # SIX THINKING HATS SYNTHESIS & RECOMMENDATION
-## Mantel Group OSCAL Catalog Registry Evolution: Final Decision Framework
+## Mantel Group OSCAL Control Layer Registry Evolution: Final Decision Framework
 
 **Session:** 2026-12-10 | **Duration:** 5 hours (Blue, White, Green, Yellow, Black, Red hats)  
 **Participants:** Hermes Agent (facilitator + hats), Mantel leadership (decision-maker)  
@@ -40,7 +40,7 @@
 ## SIX HATS FINDINGS: CONSOLIDATED ANALYSIS
 
 ### **BLUE HAT (Framing) ✓**
-- **Question Refined:** Evolve oscal-catalog-registry from taxonomy reference → Mantel's internal IP engine + compliance delivery platform + market differentiator
+- **Question Refined:** Evolve oscal-control-layer-registry from taxonomy reference → Mantel's internal IP engine + compliance delivery platform + market differentiator
 - **Scope Locked:** Repository architecture, curation strategy, workflows, delivery model, positioning, 12-month roadmap IN; schema/regulatory details, sales plans, vendor evaluation OUT
 - **Evaluation Criteria Confirmed:**
   - Adoption: 80%+ consultant usage in 12mo
@@ -297,7 +297,7 @@
 **TO:** Mantel Group Leadership  
 **FROM:** Hermes Agent (Six Thinking Hats Facilitator)  
 **DATE:** 2026-12-10  
-**RE:** OSCAL Catalog Registry Evolution — Recommended Path & Approval Request
+**RE:** OSCAL Control Layer Registry Evolution — Recommended Path & Approval Request
 
 ### **RECOMMENDATION: Phased Fintech-First Platform (Option 6 → Option 2)**
 

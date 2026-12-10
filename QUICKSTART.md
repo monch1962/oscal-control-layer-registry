@@ -1,4 +1,4 @@
-# Quick Start Guide — OSCAL Catalog Registry
+# Quick Start Guide — OSCAL Control Layer Registry
 
 ## For AU/NZ Compliance Implementers
 
@@ -142,7 +142,7 @@ The status of each entry (shipped vs planned) is the source of truth; see
 `README.md` for the full labelled tree.
 
 ```
-oscal-catalog-registry/
+oscal-control-layer-registry/
 ├── catalogs/
 │   ├── NIST/                  ← NIST official catalogs [shipped]
 │   ├── AU-NZ/                 ← Australian & NZ frameworks [shipped]
@@ -200,5 +200,5 @@ A: Yes — new *reference cards* (not fabricated OSCAL catalogs). See `CONTRIBUT
 ---
 
 **Last Updated:** 2026-12-10
-**Repository:** https://github.com/monch1962/oscal-catalog-registry
+**Repository:** https://github.com/monch1962/oscal-control-layer-registry
 **License:** CC0 (public domain)

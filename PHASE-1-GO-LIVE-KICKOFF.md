@@ -82,7 +82,7 @@
 
 **Owner:** Consultant #1 (or engineering support)  
 **Task:** 
-- [ ] Enable GitHub repo (or create if not done): `github.com/mantel/oscal-catalog-registry`
+- [ ] Enable GitHub repo (or create if not done): `github.com/mantel/oscal-control-layer-registry`
 - [ ] Add team access (Consultant #1, #2, Python dev, manager)
 - [ ] Set up branch protection (main branch requires PR review)
 - [ ] Install CI/CD validation (oscal-cli, markdown-link-check, markdownlint)

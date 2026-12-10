@@ -65,7 +65,7 @@
 **Deliverables:**
 - [ ] **GitHub Repo Structure** (Phase 1 artifacts)
   ```
-  oscal-catalog-registry/
+  oscal-control-layer-registry/
   ├── catalogs/
   │   └── fintech-controls-v1.0/
   │       ├── controls.yaml (AML, fraud, KYC, wire transfers)

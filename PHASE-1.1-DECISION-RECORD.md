@@ -87,7 +87,7 @@
 ## REPO STRUCTURE (UPDATED)
 
 ```
-oscal-catalog-registry/
+oscal-control-layer-registry/
 ├── PHASE-1-ROADMAP.md (Weeks 1–12, fintech MVP, v1.0.0)
 ├── PHASE-1.1-ROADMAP.md (Weeks 13–16, SOC 2 + CIRMP, v1.1.0) ← NEW
 ├── PHASE-1-GO-LIVE-KICKOFF.md (operational plan, Week 1)

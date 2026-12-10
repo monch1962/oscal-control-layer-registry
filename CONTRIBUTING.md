@@ -1,4 +1,4 @@
-# Contributing to oscal-catalog-registry
+# Contributing to oscal-control-layer-registry
 
 This repository is a curated, vendor-neutral registry of NIST OSCAL catalogs and frameworks relevant to Australia and New Zealand compliance contexts. We welcome contributions that:
 
