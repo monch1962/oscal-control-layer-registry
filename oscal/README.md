@@ -9,6 +9,8 @@ framework); this is the machine-readable content those cards point to.
 |---|---|---|
 | `cirmp-rules.catalog.json` | CIRMP Rules 2023 (LIN 23/006) obligations | analyst-maintained, unofficial |
 | `soci-act.catalog.json` | SOCI Act 2018 cyber / risk-management obligations | analyst-maintained, unofficial |
+| `aescsf-v2.catalog.json` | AESCSF v2 (AEMO energy-sector framework) — imported by the energy-supplier profiles | community-generated, unofficial (badenh/aescsf-oscal) |
+| `aescsf-cirmp-crosswalk.py` | Analyst crosswalk CIRMP cyber obligation → AESCSF v2 controls | analyst-maintained, unofficial |
 | `VERSION-VERIFICATION.md` | Record the vendored text was verified against the Federal Register (2026-12-10) | — |
 
 ## Provenance (why these are unofficial)

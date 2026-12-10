@@ -15,7 +15,7 @@ AESCSF is the cyber security maturity and assessment framework for the Australia
 ## Source
 
 - **Official URL:** https://aemo.com.au/initiatives/major-programs/cyber-security/aescsf-framework-and-resources
-- **OSCAL (community, unofficial):** https://github.com/badenh/aescsf-oscal
+- **OSCAL (vendored in this repository):** https://github.com/monch1962/oscal-control-layer-registry/blob/main/oscal/aescsf-v2.catalog.json
 - **Last Verified:** 2026-12-10
 
 ## Coverage
@@ -44,7 +44,7 @@ AEMO publishes AESCSF as documentation (PDF) and the criteria as an Excel workbo
 
 ## Notes
 
-AEMO does not publish an official OSCAL version of AESCSF. The OSCAL catalog and profiles linked here are **community-generated and unofficial** (badenh/aescsf-oscal), built from AEMO's published v2 Core workbook — treat them as community-maintained, not regulator-endorsed. Verify outputs against the authoritative AEMO workbook before relying on them.
+AEMO does not publish an official OSCAL version of AESCSF. The OSCAL catalogue at `oscal/aescsf-v2.catalog.json` is **vendored in this repository** from the community-generated, unofficial conversion (badenh/aescsf-oscal), built from AEMO's published v2 Core workbook. The **energy-supplier composite profiles** (`profiles/energy-sp-1.profile.json`, `profiles/energy-sp-2.profile.json`) import the CIRMP catalogue alongside this AESCSF catalogue to model what an Australian electricity supplier must satisfy under SOCI + CIRMP + AESCSF together. Treat the catalogue and profiles as community/analyst-maintained, not regulator-endorsed; verify outputs against the authoritative AEMO workbook before relying on them.
 
 ---
 

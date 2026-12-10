@@ -15,7 +15,7 @@
       "cardPath": "catalogs/Government/AESCSF.md",
       "source": {
         "officialUrl": "https://aemo.com.au/initiatives/major-programs/cyber-security/aescsf-framework-and-resources",
-        "oscalUrl": "https://github.com/badenh/aescsf-oscal"
+        "oscalUrl": "https://github.com/monch1962/oscal-control-layer-registry/blob/main/oscal/aescsf-v2.catalog.json"
       },
       "auNzRelevance": {
         "australia": "low",
