@@ -59,27 +59,28 @@
 
 ## CRITICAL DEPENDENCY: CIRMP CLARIFICATION
 
-**Before Week 13 Kickoff, Need Definition:**
+**CLARIFIED:** ✅ CIRMP = Critical Infrastructure Risk Management Program (Australia's SOCI Act)
 
-1. **What is CIRMP?**
-   - AU/NZ compliance framework?
-   - Specific to service organizations, fintech, or broader?
-   - Different from SOC 2 or complementary?
+**What is CIRMP?**
+- Australia's Security of Critical Infrastructure (SOCI) Act mandates that "responsible entities" managing critical infrastructure assets must adopt, maintain, and comply with a written risk management program
+- Applies to critical infrastructure protection, risk assessment, incident response, and resilience
+- Fintech companies involved in payment systems, settlement networks, banking platforms are "responsible entities" under SOCI Act
 
-2. **Official Source?**
-   - Where to download?
-   - Version / publication date?
-   - License (can Mantel publish mappings)?
+**Fintech Relevance:**
+- **High relevance** to Mantel's fintech customer base (many are critical infrastructure providers)
+- Complementary to Phase 1 fintech controls (CPS-234, PCI, AML/CFT)
+- Risk management component (RA, CP, IR, CM families in NIST 800-53)
 
-3. **Scope Estimate?**
-   - How many controls (~20? ~50?)?
-   - Overlap with SOC 2 (redundant or complementary)?
+**Phase 1.1 Scope:**
+- ~25–30 CIRMP control definitions (risk assessment, mitigation, incident response, resilience)
+- Fintech-specific guidance (how payment processors, neobanks, fintech platforms implement CIRMP)
+- Evidence templates (risk registers, incident logs, resilience test results, audit trails)
+- **Total Phase 1.1 Controls:** ~75 (50 SOC 2 + 25 CIRMP)
 
-4. **Fintech Relevance?**
-   - Required for Mantel's fintech customer base?
-   - Required for AU/NZ service org compliance?
-
-**Once clarified:** Consultant #1 will add CIRMP mapping to Phase 1.1 scope (Week 13 work)
+**Official Sources:**
+- Australian Cyber Security Centre (ACSC): https://www.cyber.gov.au/
+- SOCI Act documentation + CIRMP framework guidance
+- Map to NIST 800-53 families (CA, RA, IR, CP, CM)
 
 ---
 

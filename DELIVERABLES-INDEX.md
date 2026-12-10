@@ -296,14 +296,6 @@ Git history (expected by Week 12):
    - Secure written commitment for Weeks 7–8 participation
    - Expected: Pilot customer list confirmed
 
-7. [ ] **CLARIFY CIRMP DEFINITION** (For David)
-   - What is CIRMP? (AU/NZ framework? Other compliance standard?)
-   - Official source / URL?
-   - Relevance to fintech + service organizations?
-   - Scope estimate (# of controls)?
-   - Should it be in Phase 1.1 scope?
-   - Expected: Definition + scope guidance provided to Consultant #1
-
 ---
 
 ## DOCUMENT USAGE QUICK-START

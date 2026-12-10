@@ -56,15 +56,25 @@ Phase 2 (Weeks 17+): Component Library (Option 2) OR Workflow Integration (Optio
 
 **Total Phase 1.1 Controls:** ~50 SOC 2 controls (mapped to NIST 800-53)
 
-### **CIRMP (Pending Clarification)**
+### **CIRMP (Critical Infrastructure Risk Management Program)**
 
-[Once David clarifies what CIRMP is, we'll add scope here.]
+**CIRMP Definition:** Australia's Critical Infrastructure Risk Management Program under the Security of Critical Infrastructure Act (SOCI Act). Responsible entities managing critical infrastructure assets must adopt, maintain, and comply with a written risk management program.
 
-Placeholder: If CIRMP is a specific AU/NZ service organization framework, we'll:
-1. Research official CIRMP documentation
-2. Map CIRMP requirements to NIST 800-53 (like Phase 1 fintech controls)
-3. Add ~20–30 CIRMP controls to v1.1.0 release
-4. Document governance + approval process (bi-weekly governance board)
+**Applicability to Fintech:**
+- Fintech companies involved in critical infrastructure (payment systems, settlement networks, banking platforms) are "responsible entities" under SOCI Act
+- CIRMP applies to critical infrastructure protection, risk assessment, incident response, and resilience
+- Complementary to fintech compliance controls (CPS-234, PCI, AML/CFT)
+
+**Phase 1.1 Scope:**
+1. Download official CIRMP framework (from CISA or Australian Cyber Security Centre)
+2. Map CIRMP risk management components to NIST 800-53 families (CA, RA, IR, CP, CM)
+3. Create ~25–30 CIRMP control definitions (risk assessment, mitigation, incident response, resilience)
+4. Add fintech-specific guidance (how payment processors, neobanks, fintech platforms implement CIRMP)
+5. Design evidence templates (risk registers, incident logs, resilience test results)
+6. Governance board approval (bi-weekly review)
+7. Merge into v1.1.0 release alongside SOC 2
+
+**Total Phase 1.1 Controls:** ~75 controls (50 SOC 2 + 25 CIRMP)
 
 ---
 
@@ -95,64 +105,76 @@ Placeholder: If CIRMP is a specific AU/NZ service organization framework, we'll:
 
 ---
 
-### **Week 13: CIRMP Research (Once Clarified)**
+### **Week 13: CIRMP Research & Framework Analysis**
 
 **Owner:** Consultant #1  
-**Task:** Clarify & scope CIRMP; download sources
+**Task:** Download & validate official CIRMP framework
 
-- [ ] **What is CIRMP?**
-  - Research: AU/NZ compliance framework?
-  - Official source: Where to download?
-  - Relationship to other frameworks (CPS-234, ISM)?
-  - Applicability to fintech (or broader service orgs)?
+- [ ] **Download CIRMP Framework**
+  - Official source: Australian Cyber Security Centre (ACSC) https://www.cyber.gov.au/
+  - Document: Security of Critical Infrastructure (SOCI) Act + CIRMP guidance
+  - Confirm: Version, publication date, applicability to fintech
 
-- [ ] **Map CIRMP → NIST 800-53** (if applicable)
-  - Similar to SOC 2 mapping above
-  - Create CSV: CIRMP Control / NIST 800-53 Family / Mapping Rationale
+- [ ] **Map CIRMP → NIST 800-53**
+  - Create CSV: CIRMP Control / Category / NIST 800-53 Family / Mapping Rationale
+  - Focus on NIST families: CA (security assessment), RA (risk assessment), IR (incident response), CP (contingency planning), CM (configuration management)
+  - Document: Gaps between CIRMP and NIST (CIRMP not in NIST, or vice versa)
+  - Example mapping: "CIRMP Risk Assessment" → NIST RA-02, RA-03, RA-05
 
-**Deliverable:** CIRMP Scope Assessment + Mapping Matrix (if applicable)
+- [ ] **Assess Fintech Applicability**
+  - For each CIRMP control: Feasible for payment processors, neobanks, fintech platforms?
+  - Mark: APPLICABLE (all 3 fintech types), PARTIAL (1–2 types), NOT APPLICABLE
+  - Rationale: Why is this CIRMP control relevant to fintech (beyond generic critical infrastructure)?
+
+**Deliverable:** CIRMP Mapping Matrix (CSV, 25–30 controls × 7 columns)
 
 ---
 
-### **Week 14: SOC 2 Control Narratives & Fintech Guidance**
+### **Week 14: SOC 2 & CIRMP Control Narratives & Fintech Guidance**
 
 **Owner:** Consultant #1 + Consultant #2 (pair work)  
-**Task:** Create SOC 2 control definitions (similar to Phase 1 fintech controls)
+**Task:** Create SOC 2 + CIRMP control definitions (similar to Phase 1 fintech controls)
 
-For each of 50 SOC 2 controls, create YAML definition:
+**SOC 2 Controls (25 controls, by trust principle):**
+For each of 50 SOC 2 controls, create YAML definition (see example below for SOC 2-CC-01)
+
+**CIRMP Controls (25–30 controls, by risk management component):**
+For each of 25–30 CIRMP controls, create YAML definition:
 
 ```yaml
-control_id: SOC2-CC-01
-title: "Logical and Physical Access"
-source: "AICPA SOC 2 Trust Services Criteria, CC6.1"
-nist_mapping: "AC-02, AC-03, AC-04, PE-02, PE-03"
+control_id: CIRMP-RA-01
+title: "Critical Infrastructure Risk Assessment"
+source: "Australian SOCI Act, CIRMP Guidance"
+nist_mapping: "RA-02, RA-03, RA-05"
 narrative: |
-  Service organizations implement logical and physical access controls 
-  to prevent unauthorized access to systems, facilities, and data.
+  Responsible entities must conduct comprehensive risk assessments of 
+  critical infrastructure assets, identifying threats, vulnerabilities, 
+  and mitigation strategies.
   
-  For fintech: Access controls are critical for payment processing, 
-  customer data protection, and fraud prevention.
+  For fintech: Risk assessment is critical for payment systems, 
+  settlement networks, banking platforms identified as critical infrastructure.
 
 fintech_implementation: |
-  Payment Processor: Use multi-factor authentication (MFA) for all 
-  production access; implement role-based access control (RBAC) for 
-  API keys and payment gateway controls.
+  Payment Processor: Annual risk assessment of payment processing pipeline 
+  (data ingestion → validation → routing → settlement). Include threat model 
+  (fraud, cyber-attack, outage), vulnerability scan, impact analysis.
   
-  Neobank: Implement privilege access management (PAM) for banking 
-  system administrators; require MFA + hardware token for critical 
-  operations (fund transfers, account closures).
+  Neobank: Risk assessment of core banking system, identity platform, 
+  fund transfer network. Include business continuity risk, data breach risk, 
+  operational resilience.
   
-  Fintech Platform: MFA for customer support staff accessing customer 
-  data; API key rotation quarterly; encrypted VPN for all remote access.
+  Fintech Platform: Risk assessment of lending/BNPL platform, borrower data, 
+  credit decisioning system. Include algorithmic risk, credit risk, fraud risk.
 
 evidence_types:
-  - MFA configuration logs (failed/successful MFA attempts)
-  - Access control policy (signed by compliance officer)
-  - Quarterly access review (user entitlements audit)
-  - Disaster recovery testing (data center failover test results)
+  - Risk assessment report (annual, signed by CISO/compliance officer)
+  - Risk register (threats, vulnerabilities, mitigations, owner, status)
+  - Threat model documentation (attack trees, vectors, impact)
+  - Vulnerability scan results (penetration test, security audit)
+  - Risk mitigation evidence (controls in place, testing results)
 ```
 
-**Deliverable:** 50 SOC 2 Control YAML definitions + Evidence templates
+**Deliverable:** 50 SOC 2 Control YAML definitions + 25–30 CIRMP Control YAML definitions + Evidence templates
 
 ---
 
