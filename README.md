@@ -52,9 +52,10 @@ oscal-control-layer-registry/
 │   │   │   ├── CIRMP.md               [shipped] AU CIRMP Rules (analyst OSCAL)
 │   │   │   ├── SOCI-Act.md            [shipped] AU SOCI Act (analyst OSCAL)
 │   │   │   └── AU-Cyber-Strategy.md   [indexed, planned]
-│   │   └── Community/
-│   │       ├── Grundschutz-Plus-Plus.md [shipped] BSI German controls
-│   │       └── CIS-Controls.md        [shipped] Center for Internet Security
+│   └── Community/
+│       ├── Grundschutz-Plus-Plus.md [shipped] BSI German controls
+│       ├── CIS-Controls.md        [shipped] Center for Internet Security
+│       └── Kubernetes-CIS-Hardening.md [shipped] CIS Kubernetes Benchmark v2.0.0 (unofficial OSCAL rendering)
 │   └── profiles/                      reference cards for OSCAL *profiles*
 │       └── Energy-Supplier-Profiles.md  [shipped] AU electricity-supplier composite OSCAL profiles
 ├── components/                         [planned] OSCAL component definitions
@@ -157,6 +158,7 @@ them in `catalog-index.json` as `type: profile`. Full provenance in
 
 ### Community & International — `[shipped]`
 
+- **CIS Kubernetes Benchmark v2.0.0** — the full 131-control hardening catalogue rendered as OSCAL (`oscal/kubernetes-hardening.catalog.oscal.json`), generated deterministically from kube-bench's cis-2.0 encoding.
 - **Grundschutz++ (BSI)** — German controls, published in OSCAL.
 - **CIS Controls** — Center for Internet Security top 20.
 
