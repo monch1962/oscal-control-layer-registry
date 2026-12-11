@@ -1,33 +1,93 @@
-# OSCAL Profiles
+# Vendored OSCAL profiles
 
-This directory will contain OSCAL profiles — tailored selections of controls from catalogs.
+This directory vendors the **actual OSCAL profiles** curated by this registry —
+the machine-readable content, not links. They are the "tailoring" layer of the
+control-layer registry: a catalogue lists every obligation, a **profile**
+decides which obligations a baseline actually brings into scope and how it
+adapts them.
 
-## What is an OSCAL Profile?
+## What is here
 
-An OSCAL profile is a **tailored subset of controls** from a catalog, often organized for a specific use case, industry, or risk level.
+| File | Models | Selects |
+|---|---|---|
+| `energy-sp-1.profile.oscal.json` | Composite baseline for an **Australian electricity supplier** (SOCI + CIRMP + AESCSF v2 SP1) — s.4(1) CIRMP asset | CIRMP baseline (6) + AESCSF v2 SP1 (123) |
+| `energy-sp-2.profile.oscal.json` | **Enhanced** composite (SOCI + CIRMP + AESCSF v2 SP2) — s.4A(1) / SoNS asset | CIRMP enhanced (13) + AESCSF v2 SP2 (275) |
+| `resolved/energy-sp-1.resolved-catalog.oscal.json` | The flat control set **re-exported as a valid OSCAL Catalog** (a resolved profile is canonically a resolved-profile Catalog) | 129 controls / 44 groups |
+| `resolved/energy-sp-2.resolved-catalog.oscal.json` | Same, for the enhanced composite | 288 controls / 53 groups |
 
-**Examples:**
-- FedRAMP baselines (Low, Moderate, High, Tailored for LI-SaaS) are profiles of NIST SP 800-53
-- PCI DSS is a profile of NIST 800-53 (payment card-specific subset)
-- AU Essential Eight is a profile of ISM + 800-53 (top mitigations)
+The `.profile.oscal.json` files are **NIST-valid OSCAL Profiles**; the
+`resolved/` files are **NIST-valid OSCAL Catalogs** — both are schema-gated by
+the CI (see Validation). A reference card at `cards/profiles/Energy-Supplier-Profiles.md`
+describes the profile set and surfaces it in `catalog-index.json` as
+`type: profile`.
 
-## Planned Profiles for This Registry
+## Why electricity suppliers
 
-- **Fintech Baseline (AU/NZ):** Selected controls for fintech firms complying with PCI DSS + GLBA + NYDFS + local privacy laws
-- **Government Baseline (AU):** ISM-aligned profile for AU government agencies
-- **Government Baseline (NZ):** NZ ISM profile for NZ government agencies
-- **Defense Contractor Baseline:** SP 800-171 + Essential Eight for AU/NZ defense contractors
-- **Cloud Service Provider Baseline:** FedRAMP-aligned profile for AU/NZ cloud services
+An Australian electricity supplier is bound by **three** instruments at once:
+the SOCI Act, the CIRMP Rules, and AESCSF (AEMO's energy-sector framework).
+These composite profiles show how that composes on the OSCAL model:
 
-## Contributing Profiles
+- they **import** the CIRMP catalogue (`oscal/cirmp-rules.catalog.oscal.json`)
+  for the all-hazards / cyber / personnel / supply-chain / physical obligations, and
+- they **import** the community AESCSF v2 catalogue
+  (`oscal/aescsf-v2.catalog.oscal.json`, vendored from badenh/aescsf-oscal) for
+  the cyber-security overlay, and
+- their `alter` directives attach the **analyst crosswalk**
+  (`oscal/aescsf-cirmp-crosswalk.py`) to each CIRMP cyber obligation — e.g.
+  CIRMP-S8B credential-compromise / phishing-resistant MFA → `access-1h`,
+  `access-1i`, `access-ap4`.
 
-To propose a profile:
-1. Document the use case (industry, risk level, regulatory requirements)
-2. List the selected controls from the parent catalog
-3. Explain the tailoring rationale
-4. Submit a pull request to `profiles/`
+Every AESCSF control id referenced is verified to exist in the vendored
+catalogue by the CI gate (`scripts/validate-profiles.py`).
 
----
+## Provenance / honesty
 
-**Status:** Currently a placeholder. First profile expected Q1 2027.
+- **Unofficial and analyst-maintained.** No Australian government body (ASD,
+  ACSC, Home Affairs, AEMO) has reviewed, published or endorsed these profiles
+  or the crosswalk. `status: unofficial` / `maintainer: analyst-maintained` is
+  set on every profile's metadata.
+- **Not legal advice.** The profiles select and tailor catalogue controls; they
+  never assert that any system *satisfies* them. The underlying CIRMP/SOCI
+  catalogues carry their own provenance use-gate (see `oscal/README.md`).
+- **AESCSF catalogue is community-generated.** `oscal/aescsf-v2.catalog.oscal.json`
+  is a community conversion of AEMO's v2 Core workbook (badenh/aescsf-oscal),
+  not an AEMO publication.
+- **The crosswalk is analyst judgement, not a regulator claim.** It maps each
+  CIRMP cyber obligation to AESCSF controls that *contribute to / overlap with*
+  the obligation — never a fabricated "satisfies". Every AESCSF id is checked
+  against the vendored catalogue.
+
+## Filename convention
+
+A NIST-valid OSCAL document ends in `.oscal.json`, with the artifact type as
+the segment immediately before it: `.profile.oscal.json` for a profile,
+`.resolved-catalog.oscal.json` for a resolved-profile Catalog. A bare `*.json`
+in this tree is *not* OSCAL and should not be relied on as such.
+
+## Layout note (href remap)
+
+These profiles were authored in the `oscal-cirmp-soci` upstream, whose layout
+uses `../catalog/…`, `../source/aescsf/…` and `../data/…`. Here they are
+remapped to resolve against this repo's `oscal/` layout (so import hrefs and
+the crosswalk `rlinks` resolve). If you regenerate a profile, re-apply the
+remap or regenerate in this layout.
+
+## Regenerating the resolved catalogs
+
+`scripts/build-resolved-catalogs.py` turns the flat, consumable control set
+(the sensor-facing export) into a NIST-valid resolved-profile Catalog;
+`scripts/validate-oscal.py` then checks the result against the pinned schema.
+Both are deterministic — re-derive, don't hand-edit.
+
+## Validation
+
+```bash
+pip install jsonschema regex
+python scripts/validate-oscal.py     # catalogues + resolved catalogs
+python scripts/validate-profiles.py  # profiles
+```
+
+Both gates are wired into `registry-ci.yml`.
+
+**Status:** shipped — two energy-supplier composite profiles (2026-12).
 **Last Updated:** 2026-12-10

@@ -15,7 +15,7 @@ The Security of Critical Infrastructure Act 2018 (SOCI Act) is the Australian le
 ## Source
 
 - **Official URL:** https://www.legislation.gov.au/Details/C2026C00213
-- **OSCAL (vendored in this repository):** https://github.com/monch1962/oscal-control-layer-registry/blob/main/oscal/soci-act.catalog.json
+- **OSCAL (vendored in this repository):** https://github.com/monch1962/oscal-control-layer-registry/blob/main/oscal/soci-act.catalog.oscal.json
 - **Last Verified:** 2026-12-10
 
 ## Coverage
@@ -40,7 +40,7 @@ The catalogue covers the SOCI Act's cyber-security and risk-management obligatio
 
 ## Notes
 
-No regulator publishes an OSCAL form of the SOCI Act. The OSCAL catalogue is **vendored in this repository** at `oscal/soci-act.catalog.json` — an analyst-maintained, unofficial derivation converted from the compiled Act (pinned compilation id C2026C00213, verified against the Federal Register on 2026-12-10; see `oscal/VERSION-VERIFICATION.md`) and paraphrasing obligations in plain language. It is suitable for planning and cross-walk use, not as the legal basis for an assurance sign-off without counsel review. Verify every obligation against the compiled instrument before relying on it.
+No regulator publishes an OSCAL form of the SOCI Act. The OSCAL catalogue is **vendored in this repository** at `oscal/soci-act.catalog.oscal.json` — an analyst-maintained, unofficial derivation converted from the compiled Act (pinned compilation id C2026C00213, verified against the Federal Register on 2026-12-10; see `oscal/VERSION-VERIFICATION.md`) and paraphrasing obligations in plain language. It is suitable for planning and cross-walk use, not as the legal basis for an assurance sign-off without counsel review. Verify every obligation against the compiled instrument before relying on it.
 
 ---
 

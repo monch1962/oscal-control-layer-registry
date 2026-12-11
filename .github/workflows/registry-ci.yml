@@ -2,10 +2,12 @@ name: registry-ci
 
 # Offline consistency gates: the catalog index must match the shipped cards,
 # every shipped card must be internally consistent, and every vendored OSCAL
-# catalog under oscal/ must be valid per the pinned NIST schema. The schema
-# and catalogs are vendored in the repo; only the two Python packages
-# (jsonschema, regex) the schema validator needs are fetched from PyPI, so the
-# gates themselves are otherwise offline and cannot produce a false failure.
+# document (.catalog.oscal.json under oscal/, .resolved-catalog.oscal.json under
+# profiles/resolved/, .profile.oscal.json under profiles/) must be valid per the
+# pinned NIST schema. Schema and content are vendored in the repo; only the two
+# Python packages (jsonschema, regex) the schema validator needs are fetched
+# from PyPI, so the gates themselves are otherwise offline and cannot produce a
+# false failure.
 
 on:
   push:

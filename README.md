@@ -26,45 +26,49 @@ oscal-control-layer-registry/
 ├── README.md                          (this file)
 ├── CONTRIBUTING.md                    (how to add/update catalogs)
 ├── cards/
-│   ├── NIST/
-│   │   ├── SP-800-53-rev5.2.0.md      [shipped] official NIST controls
-│   │   ├── SP-800-171-rev3.md         [shipped] CUI requirements
-│   │   ├── SP-800-172-rev3.md         [shipped] enhanced CUI
-│   │   ├── CSF-2.0.md                 [shipped] cybersecurity framework
-│   │   ├── AI-RMF.md                  [shipped] AI risk management
-│   │   └── SP-800-218-v1.1.md         [shipped] secure software dev
-│   ├── AU-NZ/
-│   │   ├── Australian-ISM.md          [shipped] Australian Info Security Manual
-│   │   ├── NIST-to-AU-ISM.md          [shipped] NIST ↔ ISM cross-reference
-│   │   ├── Essential-Eight.md         [shipped] ASD top-8 mitigations
-│   │   ├── NZ-ISM.md                  [shipped] NZ Information Security Manual
-│   │   ├── PCI-DSS-v4.0.1-AU.md       [shipped] PCI DSS + AU/NZ context
-│   │   └── GLBA-AU-Equivalents.md     [shipped] GLBA ↔ AU Privacy equivalence
-│   ├── Fintech/
-│   │   ├── GLBA-Safeguards-Rule.md    [shipped] US GLBA CFR 314
-│   │   ├── PCI-DSS-v4.0.1.md          [shipped] payment card industry
-│   │   └── ISO-27001-2022.md          [shipped] ISO controls - vendor mapping
-│   ├── Government/
-│   │   ├── FedRAMP-Baselines.md       [shipped] US Federal Risk & Authorization
-│   │   ├── AESCSF.md                  [shipped] AU energy sector (community OSCAL)
-│   │   ├── CIRMP.md                   [shipped] AU CIRMP Rules (analyst OSCAL)
-│   │   ├── SOCI-Act.md                [shipped] AU SOCI Act (analyst OSCAL)
-│   │   ├── Energy-Supplier-Profiles.md [shipped] AU electricity-supplier composite OSCAL profiles
-│   │   └── AU-Cyber-Strategy.md       [indexed, planned]
-│   └── Community/
-│       ├── Grundschutz-Plus-Plus.md   [shipped] BSI German controls
-│       └── CIS-Controls.md            [shipped] Center for Internet Security
+│   ├── catalogs/                      reference cards for OSCAL *catalogues*, by sector
+│   │   ├── NIST/
+│   │   │   ├── SP-800-53-rev5.2.0.md  [shipped] official NIST controls
+│   │   │   ├── SP-800-171-rev3.md     [shipped] CUI requirements
+│   │   │   ├── SP-800-172-rev3.md     [shipped] enhanced CUI
+│   │   │   ├── CSF-2.0.md             [shipped] cybersecurity framework
+│   │   │   ├── AI-RMF.md              [shipped] AI risk management
+│   │   │   └── SP-800-218-v1.1.md     [shipped] secure software dev
+│   │   ├── AU-NZ/
+│   │   │   ├── Australian-ISM.md      [shipped] Australian Info Security Manual
+│   │   │   ├── NIST-to-AU-ISM.md      [shipped] NIST ↔ ISM cross-reference
+│   │   │   ├── Essential-Eight.md     [shipped] ASD top-8 mitigations
+│   │   │   ├── NZ-ISM.md              [shipped] NZ Information Security Manual
+│   │   │   ├── PCI-DSS-v4.0.1-AU.md   [shipped] PCI DSS + AU/NZ context
+│   │   │   └── GLBA-AU-Equivalents.md [shipped] GLBA ↔ AU Privacy equivalence
+│   │   ├── Fintech/
+│   │   │   ├── GLBA-Safeguards-Rule.md [shipped] US GLBA CFR 314
+│   │   │   ├── PCI-DSS-v4.0.1.md      [shipped] payment card industry
+│   │   │   └── ISO-27001-2022.md      [shipped] ISO controls - vendor mapping
+│   │   ├── Government/
+│   │   │   ├── FedRAMP-Baselines.md   [shipped] US Federal Risk & Authorization
+│   │   │   ├── AESCSF.md              [shipped] AU energy sector (community OSCAL)
+│   │   │   ├── CIRMP.md               [shipped] AU CIRMP Rules (analyst OSCAL)
+│   │   │   ├── SOCI-Act.md            [shipped] AU SOCI Act (analyst OSCAL)
+│   │   │   └── AU-Cyber-Strategy.md   [indexed, planned]
+│   │   └── Community/
+│   │       ├── Grundschutz-Plus-Plus.md [shipped] BSI German controls
+│   │       └── CIS-Controls.md        [shipped] Center for Internet Security
+│   └── profiles/                      reference cards for OSCAL *profiles*
+│       └── Energy-Supplier-Profiles.md  [shipped] AU electricity-supplier composite OSCAL profiles
 ├── components/                         [planned] OSCAL component definitions
 ├── assessments/                        [planned] OSCAL assessment plans/results
 ├── profiles/
-│   ├── energy-sp-1.profile.json       [shipped] composite electricity-supplier baseline (CIRMP + AESCSF SP1)
-│   ├── energy-sp-2.profile.json       [shipped] enhanced composite (CIRMP + AESCSF SP2)
-│   ├── resolved/                       flat, resolved control sets (the consumable form)
-│   └── README.md                      provenance of the vendored profiles
+│   ├── energy-sp-1.profile.oscal.json          [shipped] composite electricity-supplier baseline (CIRMP + AESCSF SP1)
+│   ├── energy-sp-2.profile.oscal.json          [shipped] enhanced composite (CIRMP + AESCSF SP2)
+│   ├── resolved/
+│   │   ├── energy-sp-1.resolved-catalog.oscal.json  [shipped] resolved-profile Catalog (SP1)
+│   │   └── energy-sp-2.resolved-catalog.oscal.json  [shipped] resolved-profile Catalog (SP2)
+│   └── README.md                        provenance of the vendored profiles
 ├── oscal/
-│   ├── cirmp-rules.catalog.json       [shipped] vendored CIRMP OSCAL catalog
-│   ├── soci-act.catalog.json          [shipped] vendored SOCI OSCAL catalog
-│   ├── aescsf-v2.catalog.json          [shipped] vendored AESCSF v2 catalog (community)
+│   ├── cirmp-rules.catalog.oscal.json       [shipped] vendored CIRMP OSCAL catalog
+│   ├── soci-act.catalog.oscal.json          [shipped] vendored SOCI OSCAL catalog
+│   ├── aescsf-v2.catalog.oscal.json          [shipped] vendored AESCSF v2 catalog (community)
 │   ├── aescsf-cirmp-crosswalk.py       analyst crosswalk for the composite profiles
 │   ├── VERSION-VERIFICATION.md        Federal Register verification record
 │   └── README.md                      provenance of the vendored catalogs
@@ -111,7 +115,7 @@ oscal-control-layer-registry/
 - **FedRAMP Baselines** — `[shipped]`.
 - **CIRMP Rules 2023** — `[shipped]` — SOCI Act risk-management program obligations, with an analyst-maintained unofficial OSCAL catalogue.
 - **SOCI Act 2018** — `[shipped]` — critical-infrastructure security obligations, with an analyst-maintained unofficial OSCAL catalogue.
-- **AESCSF v2** — `[shipped]` — AEMO energy-sector framework, community OSCAL catalogue vendored at `oscal/aescsf-v2.catalog.json`.
+- **AESCSF v2** — `[shipped]` — AEMO energy-sector framework, community OSCAL catalogue vendored at `oscal/aescsf-v2.catalog.oscal.json`.
 - **Energy-Supplier Profiles** — `[shipped]` — the composite OSCAL profiles modeling an Australian electricity supplier under SOCI + CIRMP + AESCSF; indexed as `type: profile`.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
 
@@ -122,14 +126,14 @@ baseline brings into scope. The registry's first profiles are the **energy-
 supplier composite baselines** — the worked example of an Australian electricity
 supplier bound by SOCI + CIRMP + AESCSF at once:
 
-- `profiles/energy-sp-1.profile.json` — CIRMP baseline (6) + AESCSF v2 SP1 (123) — s.4(1) asset.
-- `profiles/energy-sp-2.profile.json` — CIRMP enhanced (13) + AESCSF v2 SP2 (275) — s.4A(1) / SoNS asset.
-- `profiles/resolved/` — flat, resolved control sets for GRC consumption.
+- `profiles/energy-sp-1.profile.oscal.json` — CIRMP baseline (6) + AESCSF v2 SP1 (123) — s.4(1) asset.
+- `profiles/energy-sp-2.profile.oscal.json` — CIRMP enhanced (13) + AESCSF v2 SP2 (275) — s.4A(1) / SoNS asset.
+- `profiles/resolved/energy-sp-1.resolved-catalog.oscal.json` / `energy-sp-2.resolved-catalog.oscal.json` — the flat control sets re-exported as **valid OSCAL Catalogs** (a resolved profile is canonically a resolved-profile Catalog). Validated by `validate-oscal.py`.
 
 Profiles are vendored in-repo (not linked), `alter` directives attach the
 analyst CIRMP→AESCSF crosswalk (`oscal/aescsf-cirmp-crosswalk.py`), and both
 are unofficial / analyst-maintained. A reference card
-(`cards/Government/Energy-Supplier-Profiles.md`) describes them and surfaces
+(`cards/profiles/Energy-Supplier-Profiles.md`) describes them and surfaces
 them in `catalog-index.json` as `type: profile`. Full provenance in
 `profiles/README.md`.
 
@@ -188,8 +192,9 @@ card's source URL is present and well-formed, and that the index marks nothing
 
 ### Vendored-catalog and profile schema gates
 
-`python scripts/validate-oscal.py` validates every vendored catalog under
-`oscal/` against the **pinned NIST OSCAL catalog schema v1.2.3** stored in
+`python scripts/validate-oscal.py` validates every vendored `.catalog.oscal.json`
+under `oscal/` and every `.resolved-catalog.oscal.json` under `profiles/resolved/`
+against the **pinned NIST OSCAL catalog schema v1.2.3** stored in
 `schemas/`; `python scripts/validate-profiles.py` does the same for the
 profiles under `profiles/` (NIST **profile** schema) **and** verifies that
 every import href resolves to a real catalogue, every selected control id
@@ -237,7 +242,7 @@ Link accessibility otherwise remains a manual, offline CI-friendly check.
 - **Fintech Mappings:** vendor-sourced GLBA/PCI/ISO mappings are for reference only. Verify all fintech control mappings with your auditor before implementation.
 - **AU/NZ Applicability:** this registry maps international standards to AU/NZ contexts. Consult local compliance experts and regulatory bodies (ASD, NZIST, Privacy Commissioner) to confirm applicability.
 - **Not Compliance Advice:** this is a curated reference database. It informs compliance decisions; it is not a substitute for professional compliance guidance.
-- **Plans are not products:** the `PHASE-1*` and strategy documents describe intended work. Until the referenced artifacts land in `catalogs/` or `profiles/`, treat them as goals.
+- **Plans are not products:** the `PHASE-1*` and strategy documents describe intended work. Until the referenced artifacts land in `cards/` or `profiles/`, treat them as goals.
 
 ## Contributing
 

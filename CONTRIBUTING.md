@@ -12,17 +12,22 @@ This repository is a curated, vendor-neutral registry of NIST OSCAL catalogs and
 
 ### Adding a New Catalog
 
-1. **Create a markdown file (the reference card)** in the appropriate directory of `cards/`:
-   - `cards/NIST/` for official NIST catalogs
-   - `cards/AU-NZ/` for Australian/NZ frameworks
-   - `cards/Fintech/` for fintech-specific frameworks
-   - `cards/Government/` for government/regulatory frameworks (and profile/card sets)
-   - `cards/Community/` for community or international standards
+1. **Create a markdown file (the reference card)** under the correct
+   `cards/<artifact>/` directory, with the sector nested inside:
+   - `cards/catalogs/NIST/` for official NIST catalogs
+   - `cards/catalogs/AU-NZ/` for Australian/NZ frameworks
+   - `cards/catalogs/Fintech/` for fintech-specific frameworks
+   - `cards/catalogs/Government/` for government/regulatory frameworks
+   - `cards/catalogs/Community/` for community or international standards
+   - `cards/profiles/` for OSCAL profile cards (add a sector subdir if the set
+     groups that way, e.g. `cards/profiles/Government/`); future artifact types
+     (components, control-mappings, …) get their own top-level card dir.
    - `cards/` is the home for **every** reference card, whatever artifact it
-     describes (catalogue, profile, component, …). OSCAL *content* lives in its
-     own typed dir (`oscal/`, `profiles/`); the describing card lives here, so
-     all cards stay in one browseable root. Give the card a `**Type:**` field
-     (`catalog`, `profile`, …) so the index distinguishes it (default `catalog`).
+     describes (catalogue, profile, component, …), split by artifact type first,
+     then sector. OSCAL *content* lives in its own typed dir (`oscal/`,
+     `profiles/`); the describing card lives here. Give the card a `**Type:**`
+     field (`catalog`, `profile`, …) so the index distinguishes it (default
+     `catalog`).
 
 2. **Follow the template:**
    ```markdown
@@ -69,13 +74,19 @@ This repository is a curated, vendor-neutral registry of NIST OSCAL catalogs and
    - Add an entry to `metadata/catalog-index.json` with catalog ID, version, source, AU/NZ relevance, and `status` — `shipped` (a card file exists today) or `planned` (intent only; no file). Do not mark an entry `shipped` unless the markdown card is actually in the tree.
    - If the catalog maps to regulatory requirements, add an entry to `metadata/au-nz-compliance-map.json`, marking any coverage percentage as `[illustrative]` (a planning estimate, never a regulator-verified figure).
 
-4. **Keep it honest (mandatory):**
+4. **Filename convention for OSCAL content (standards, going forward):**
+   - A NIST-valid OSCAL document ends in `.oscal.json` with the artifact type as
+     the segment immediately before it: `.catalog.oscal.json`, `.profile.oscal.json`,
+     `.resolved-catalog.oscal.json`. A bare `*.json` is not OSCAL. Name any new
+     vendored OSCAL content this way so the CI schema gates pick it up.
+
+5. **Keep it honest (mandatory):**
    - A reference card describes the framework/artifact and links to official sources. It never asserts an OSCAL publication exists for a framework whose authority has not published one.
    - State the real `OSCAL Status` (official OSCAL / vendor mapping / not yet OSCAL) for the source — do not fabricate a control list or an OSCAL form for a framework that lacks one.
    - Cite the official URL; do not hand-write a control inventory from memory.
    - After adding the card, run `python scripts/generate-index.py`, `python scripts/validate-catalogs.py`, and (if you vendored OSCAL content) `python scripts/validate-oscal.py` and `python scripts/validate-profiles.py` so the files, index and source links stay consistent.
 
-5. **Submit a pull request** with:
+6. **Submit a pull request** with:
    - Description of the catalog (what is it, why it matters)
    - Links to official sources (verified, not dead links)
    - AU/NZ applicability assessment

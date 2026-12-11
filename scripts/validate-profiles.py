@@ -6,7 +6,7 @@ integrity against the catalogues they import.
 Companion to validate-oscal.py (which gates the vendored *catalogues*). This
 gates the *profiles*. It fails (exit 1) on any of:
   1. No NIST profile schema at schemas/oscal_profile_schema.json.
-  2. A *.profile.json under profiles/ is not structurally valid OSCAL Profile
+  2. A *.profile.oscal.json under profiles/ is not structurally valid OSCAL Profile
      JSON per the pinned schema.
   3. An import href does not resolve to a real catalogue file in this repo.
   4. A with-ids control selected by an import does not exist in that catalogue.
@@ -80,10 +80,10 @@ def main() -> int:
     profiles = sorted(
         os.path.join(PROFILES_DIR, fn)
         for fn in os.listdir(PROFILES_DIR)
-        if fn.endswith(".profile.json")
+        if fn.endswith(".profile.oscal.json")
     )
     if not profiles:
-        print("validate-profiles: FAILED — no *.profile.json found under", PROFILES_DIR)
+        print("validate-profiles: FAILED — no *.profile.oscal.json found under", PROFILES_DIR)
         return 1
 
     failed = False
