@@ -104,6 +104,26 @@
       }
     },
     {
+      "id": "Australian-Privacy-Act",
+      "name": "Privacy Act 1988 — Schedule 1 Australian Privacy Principles",
+      "type": "catalog — official-text-based, analyst-curated (verbatim statutory text)",
+      "version": "Privacy Act 1988 (Cth), Schedule 1 APPs — consolidated compilation **C2026C00227**, Compilation No. 104, compilation date **4 June 2026** — OSCAL catalogue v1.0.0",
+      "published": "APPs commenced 12 Mar 2014; catalog rendered 11 Dec 2026",
+      "authority": "Office of the Australian Information Commissioner (OAIC) / Federal Register of Legislation",
+      "oscalStatus": "Analyst-maintained OSCAL rendering (not an OAIC/FRL publication). Statements are the **verbatim text of Schedule 1** — Australian legislation is not subject to copyright (s.182A Copyright Act 1968), so this catalog carries the exact statutory wording.",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Government/Australian-Privacy-Act.md",
+      "source": {
+        "officialUrl": "https://www.legislation.gov.au/C2004A03712/latest",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": null,
+        "notes": ""
+      }
+    },
+    {
       "id": "CIRMP",
       "name": "CIRMP Rules 2023",
       "type": "catalog",

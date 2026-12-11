@@ -349,6 +349,29 @@
       "note": "No official OSCAL catalog from PCI Council. Vendor mappings to NIST 800-53 available from SecurityMetrics, Coalfire, and others."
     },
     {
+      "catalogId": "privacy-act-1988-apps",
+      "name": "Privacy Act 1988 (Cth), Schedule 1 — Australian Privacy Principles (APPs)",
+      "officialSource": {
+        "url": "https://www.legislation.gov.au/C2004A03712/latest",
+        "organization": "Federal Register of Legislation / OAIC",
+        "verificationMethod": "Consolidated compilation C2026C00227, Compilation No. 104, compilation date 4 June 2026 (APPs commenced 12 Mar 2014)",
+        "lastVerified": "2026-12-11"
+      },
+      "oscalSource": {
+        "url": "./oscal/privacy-act.catalog.oscal.json",
+        "format": "JSON (official-text-based, analyst-curated OSCAL catalog of the statutory APPs) — vendored in this repository",
+        "verificationMethod": "Generator parses the pinned FRL XHTML + appends APP 1.7-1.9 (POLA Act 2024, commenced 10 Dec 2026); 65 controls; validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-11"
+      },
+      "machineReadableArtifact": {
+        "url": "https://www.legislation.gov.au/C2026C00227",
+        "format": "XHTML/PDF (FRL consolidated compilation)",
+        "verificationMethod": "Statutory text reproduced VERBATIM (s.182A Copyright Act 1968 — legislation not subject to copyright). Base = compilation C2026C00227 (4 Jun 2026); APP 1.7-1.9 appended from POLA Act 2024. Tranche-2 draft NOT reflected.",
+        "lastVerified": "2026-12-11"
+      },
+      "note": "Official-text-based analyst-curated OSCAL rendering of the 13 Australian Privacy Principles. Statements are the VERBATIM statutory text, pinned to FRL compilation C2026C00227 (Compilation No. 104, 4 Jun 2026) + the commenced APP 1.7-1.9 ADM additions. Version-strict: re-verify on any new compilation/enactment (tranche-2 reform is draft-only). Not legal advice."
+    },
+    {
       "catalogId": "soci-act",
       "name": "Security of Critical Infrastructure Act 2018 (SOCI Act)",
       "officialSource": {

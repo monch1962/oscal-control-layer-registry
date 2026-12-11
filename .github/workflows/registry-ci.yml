@@ -41,6 +41,8 @@ jobs:
         run: python scripts/generate-apra-hardening-catalogs.py cps-234 --check
       - name: APRA CPS 230 catalog is not stale
         run: python scripts/generate-apra-hardening-catalogs.py cps-230 --check
+      - name: Privacy Act APPs catalog is not stale
+        run: python scripts/generate-privacy-act-catalog.py --check
       - name: Vendored catalogs valid per NIST OSCAL schema v1.2.3
         run: python scripts/validate-oscal.py
       - name: Vendored profiles valid per NIST schema + imports/id/alters resolve

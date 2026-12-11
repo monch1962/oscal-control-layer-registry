@@ -1,0 +1,2420 @@
+{
+  "catalog": {
+    "uuid": "e029365a-f79c-4f9a-8d7b-a8533db39b1a",
+    "metadata": {
+      "title": "Privacy Act 1988, Schedule 1 — Australian Privacy Principles (verbatim statutory text; official-text-based, analyst-curated OSCAL catalogue)",
+      "published": "2014-03-12T00:00:00Z",
+      "last-modified": "2026-12-11T00:00:00Z",
+      "version": "1.0.0",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "status",
+          "value": "unofficial"
+        },
+        {
+          "name": "maintainer",
+          "value": "analyst-maintained"
+        },
+        {
+          "name": "source",
+          "value": "official-text"
+        },
+        {
+          "name": "legislation-id",
+          "value": "C2026C00227"
+        },
+        {
+          "name": "compilation-no",
+          "value": "104"
+        },
+        {
+          "name": "compilation-date",
+          "value": "2026-06-04"
+        },
+        {
+          "name": "copyright-note",
+          "value": "Australian legislation is not subject to copyright (s.182A Copyright Act 1968). Statements are the VERBATIM text of Schedule 1 as in force 4 June 2026, plus APP 1.7-1.9 commenced 10 Dec 2026."
+        },
+        {
+          "name": "reform-delta",
+          "value": "Version-strict: pinned to consolidated compilation C2026C00227 (4 Jun 2026) + the commenced APP 1.7-1.9 ADM additions. Tranche-2 reform (Privacy Amendment (Personal Data Protection) Bill 2026) is only an exposure draft (not law) and is NOT reflected. Review on any new compilation/enactment."
+        },
+        {
+          "name": "verified-at",
+          "value": "2026-12-11"
+        },
+        {
+          "name": "provenance",
+          "value": "Official-text-based analyst-curated OSCAL catalogue of Privacy Act 1988 Schedule 1 APPs. Statements reproduce the statutory text verbatim from https://www.legislation.gov.au/C2004A03712/latest (Compilation No. 104, compilation date 4 Jun 2026); APP 1.7-1.9 appended from the POLA Act 2024 (commenced 10 Dec 2026). For the authoritative in-force text always consult the FRL 'latest' compilation."
+        },
+        {
+          "name": "benchmark-sources-hash",
+          "value": "182b49a60166e7df39a5987e19232f7eef608b32d0aa543a10cd59e93a67708b"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://www.legislation.gov.au/C2004A03712/latest",
+          "rel": "source"
+        },
+        {
+          "href": "https://www.legislation.gov.au/C2026C00227",
+          "rel": "canonical"
+        },
+        {
+          "href": "https://www.oaic.gov.au/privacy/australian-privacy-principles",
+          "rel": "guidance"
+        },
+        {
+          "href": "https://pages.nist.gov/OSCAL/resources/schemas/#oscal-catalog",
+          "rel": "schema"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "part-1",
+        "title": "Part 1—Consideration of personal information privacy",
+        "groups": [
+          {
+            "id": "app-g-1",
+            "title": "Australian Privacy Principle 1 — open and transparent management of personal information",
+            "controls": [
+              {
+                "id": "app-1-1",
+                "class": "obligation",
+                "title": "APP 1.1",
+                "parts": [
+                  {
+                    "id": "app-1-1-statement",
+                    "name": "statement",
+                    "prose": "The object of this principle is to ensure that APP entities manage personal information in an open and transparent way."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 1.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-1-2",
+                "class": "obligation",
+                "title": "APP 1.2",
+                "parts": [
+                  {
+                    "id": "app-1-2-statement",
+                    "name": "statement",
+                    "prose": "An APP entity must take such steps as are reasonable in the circumstances to implement practices, procedures and systems relating to the entity’s functions or activities that:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 1.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-1-3",
+                "class": "obligation",
+                "title": "APP 1.3",
+                "parts": [
+                  {
+                    "id": "app-1-3-statement",
+                    "name": "statement",
+                    "prose": "An APP entity must have a clearly expressed and up‑to‑date policy (the APP privacy policy) about the management of personal information by the entity."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 1.3"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-1-4",
+                "class": "obligation",
+                "title": "APP 1.4",
+                "parts": [
+                  {
+                    "id": "app-1-4-statement",
+                    "name": "statement",
+                    "prose": "Without limiting subclause 1.3, the APP privacy policy of the APP entity must contain the following information:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 1.4"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-1-5",
+                "class": "obligation",
+                "title": "APP 1.5",
+                "parts": [
+                  {
+                    "id": "app-1-5-statement",
+                    "name": "statement",
+                    "prose": "An APP entity must take such steps as are reasonable in the circumstances to make its APP privacy policy available:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 1.5"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-1-6",
+                "class": "obligation",
+                "title": "APP 1.6",
+                "parts": [
+                  {
+                    "id": "app-1-6-statement",
+                    "name": "statement",
+                    "prose": "If a person or body requests a copy of the APP privacy policy of an APP entity in a particular form, the entity must take such steps as are reasonable in the circumstances to give the person or body a copy in that form."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 1.6"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-1-7",
+                "class": "obligation",
+                "title": "APP 1.7",
+                "parts": [
+                  {
+                    "id": "app-1-7-statement",
+                    "name": "statement",
+                    "prose": "An APP entity must include the information mentioned in subclause 1.8 in its APP privacy policy if the conditions in this subclause are met. The conditions are met if: (a) the APP entity has arranged for a computer program to make, or do a thing that is substantially and directly related to making, a decision about an individual; (b) the decision could reasonably be expected to significantly affect the rights or interests of an individual; and (c) personal information about the individual is used in the operation of the computer program to make the decision or do the thing that is substantially and directly related to making the decision."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 1.7"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "POLA Act 2024 (C2024A00128), effective 10 Dec 2026"
+                  }
+                ]
+              },
+              {
+                "id": "app-1-8",
+                "class": "obligation",
+                "title": "APP 1.8",
+                "parts": [
+                  {
+                    "id": "app-1-8-statement",
+                    "name": "statement",
+                    "prose": "For the purposes of subclause 1.7, the information that a computer program makes, or does a thing that is substantially and directly related to making, a decision, and the kinds of decisions made solely by the operation of the computer program, are matters that the APP entity must include in its APP privacy policy. Without limiting this, the APP privacy policy must include: (a) the kinds of personal information used in the operation of such a computer program; and (b) the kinds of decisions made solely by the operation of such a computer program; and (c) the kinds of decisions for which a thing, that is substantially and directly related to making the decision, is done by the operation of such a computer program."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 1.8"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "POLA Act 2024 (C2024A00128), effective 10 Dec 2026"
+                  }
+                ]
+              },
+              {
+                "id": "app-1-9",
+                "class": "obligation",
+                "title": "APP 1.9",
+                "parts": [
+                  {
+                    "id": "app-1-9-statement",
+                    "name": "statement",
+                    "prose": "For the purposes of this principle: making a decision includes refusing or failing to make a decision; and doing a thing includes refusing or failing to do a thing; and a decision may affect the rights or interests of an individual, whether the rights or interests of the individual are adversely or beneficially affected."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 1.9"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "POLA Act 2024 (C2024A00128), effective 10 Dec 2026"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "app-g-2",
+            "title": "Australian Privacy Principle 2 — anonymity and pseudonymity",
+            "controls": [
+              {
+                "id": "app-2-1",
+                "class": "obligation",
+                "title": "APP 2.1",
+                "parts": [
+                  {
+                    "id": "app-2-1-statement",
+                    "name": "statement",
+                    "prose": "Individuals must have the option of not identifying themselves, or of using a pseudonym, when dealing with an APP entity in relation to a particular matter."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 2.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-2-2",
+                "class": "obligation",
+                "title": "APP 2.2",
+                "parts": [
+                  {
+                    "id": "app-2-2-statement",
+                    "name": "statement",
+                    "prose": "Subclause 2.1 does not apply if, in relation to that matter:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 2.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "Part 2—Collection of personal information",
+        "groups": [
+          {
+            "id": "app-g-3",
+            "title": "Australian Privacy Principle 3 — collection of solicited personal information",
+            "controls": [
+              {
+                "id": "app-3-1",
+                "class": "obligation",
+                "title": "APP 3.1",
+                "parts": [
+                  {
+                    "id": "app-3-1-statement",
+                    "name": "statement",
+                    "prose": "If an APP entity is an agency, the entity must not collect personal information (other than sensitive information) unless the information is reasonably necessary for, or directly related to, one or more of the entity’s functions or activities."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 3.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-3-2",
+                "class": "obligation",
+                "title": "APP 3.2",
+                "parts": [
+                  {
+                    "id": "app-3-2-statement",
+                    "name": "statement",
+                    "prose": "If an APP entity is an organisation, the entity must not collect personal information (other than sensitive information) unless the information is reasonably necessary for one or more of the entity’s functions or activities."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 3.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-3-3",
+                "class": "obligation",
+                "title": "APP 3.3",
+                "parts": [
+                  {
+                    "id": "app-3-3-statement",
+                    "name": "statement",
+                    "prose": "An APP entity must not collect sensitive information about an individual unless:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 3.3"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-3-4",
+                "class": "obligation",
+                "title": "APP 3.4",
+                "parts": [
+                  {
+                    "id": "app-3-4-statement",
+                    "name": "statement",
+                    "prose": "This subclause applies in relation to sensitive information about an individual if:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 3.4"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-3-5",
+                "class": "obligation",
+                "title": "APP 3.5",
+                "parts": [
+                  {
+                    "id": "app-3-5-statement",
+                    "name": "statement",
+                    "prose": "An APP entity must collect personal information only by lawful and fair means."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 3.5"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-3-6",
+                "class": "obligation",
+                "title": "APP 3.6",
+                "parts": [
+                  {
+                    "id": "app-3-6-statement",
+                    "name": "statement",
+                    "prose": "An APP entity must collect personal information about an individual only from the individual unless:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 3.6"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-3-7",
+                "class": "obligation",
+                "title": "APP 3.7",
+                "parts": [
+                  {
+                    "id": "app-3-7-statement",
+                    "name": "statement",
+                    "prose": "This principle applies to the collection of personal information that is solicited by an APP entity."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 3.7"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "app-g-4",
+            "title": "Australian Privacy Principle 4 — dealing with unsolicited personal information",
+            "controls": [
+              {
+                "id": "app-4-1",
+                "class": "obligation",
+                "title": "APP 4.1",
+                "parts": [
+                  {
+                    "id": "app-4-1-statement",
+                    "name": "statement",
+                    "prose": "If:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 4.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-4-2",
+                "class": "obligation",
+                "title": "APP 4.2",
+                "parts": [
+                  {
+                    "id": "app-4-2-statement",
+                    "name": "statement",
+                    "prose": "The APP entity may use or disclose the personal information for the purposes of making the determination under subclause 4.1."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 4.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-4-3",
+                "class": "obligation",
+                "title": "APP 4.3",
+                "parts": [
+                  {
+                    "id": "app-4-3-statement",
+                    "name": "statement",
+                    "prose": "If:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 4.3"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-4-4",
+                "class": "obligation",
+                "title": "APP 4.4",
+                "parts": [
+                  {
+                    "id": "app-4-4-statement",
+                    "name": "statement",
+                    "prose": "If subclause 4.3 does not apply in relation to the personal information, Australian Privacy Principles 5 to 13 apply in relation to the information as if the entity had collected the information under Australian Privacy Principle 3."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 4.4"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "app-g-5",
+            "title": "Australian Privacy Principle 5 — notification of the collection of personal information",
+            "controls": [
+              {
+                "id": "app-5-1",
+                "class": "obligation",
+                "title": "APP 5.1",
+                "parts": [
+                  {
+                    "id": "app-5-1-statement",
+                    "name": "statement",
+                    "prose": "At or before the time or, if that is not practicable, as soon as practicable after, an APP entity collects personal information about an individual, the entity must take such steps (if any) as are reasonable in the circumstances:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 5.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-5-2",
+                "class": "obligation",
+                "title": "APP 5.2",
+                "parts": [
+                  {
+                    "id": "app-5-2-statement",
+                    "name": "statement",
+                    "prose": "The matters for the purposes of subclause 5.1 are as follows:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 5.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "part-3",
+        "title": "Part 3—Dealing with personal information",
+        "groups": [
+          {
+            "id": "app-g-6",
+            "title": "Australian Privacy Principle 6 — use or disclosure of personal information",
+            "controls": [
+              {
+                "id": "app-6-1",
+                "class": "obligation",
+                "title": "APP 6.1",
+                "parts": [
+                  {
+                    "id": "app-6-1-statement",
+                    "name": "statement",
+                    "prose": "If an APP entity holds personal information about an individual that was collected for a particular purpose (the primary purpose), the entity must not use or disclose the information for another purpose (the secondary purpose) unless:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 6.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-6-2",
+                "class": "obligation",
+                "title": "APP 6.2",
+                "parts": [
+                  {
+                    "id": "app-6-2-statement",
+                    "name": "statement",
+                    "prose": "This subclause applies in relation to the use or disclosure of personal information about an individual if:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 6.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-6-3",
+                "class": "obligation",
+                "title": "APP 6.3",
+                "parts": [
+                  {
+                    "id": "app-6-3-statement",
+                    "name": "statement",
+                    "prose": "This subclause applies in relation to the disclosure of personal information about an individual by an APP entity that is an agency if:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 6.3"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-6-4",
+                "class": "obligation",
+                "title": "APP 6.4",
+                "parts": [
+                  {
+                    "id": "app-6-4-statement",
+                    "name": "statement",
+                    "prose": "If:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 6.4"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-6-5",
+                "class": "obligation",
+                "title": "APP 6.5",
+                "parts": [
+                  {
+                    "id": "app-6-5-statement",
+                    "name": "statement",
+                    "prose": "If an APP entity uses or discloses personal information in accordance with paragraph 6.2(e), the entity must make a written note of the use or disclosure."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 6.5"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-6-6",
+                "class": "obligation",
+                "title": "APP 6.6",
+                "parts": [
+                  {
+                    "id": "app-6-6-statement",
+                    "name": "statement",
+                    "prose": "If:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 6.6"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-6-7",
+                "class": "obligation",
+                "title": "APP 6.7",
+                "parts": [
+                  {
+                    "id": "app-6-7-statement",
+                    "name": "statement",
+                    "prose": "This principle does not apply to the use or disclosure by an organisation of:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 6.7"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "app-g-7",
+            "title": "Australian Privacy Principle 7 — direct marketing",
+            "controls": [
+              {
+                "id": "app-7-1",
+                "class": "obligation",
+                "title": "APP 7.1",
+                "parts": [
+                  {
+                    "id": "app-7-1-statement",
+                    "name": "statement",
+                    "prose": "If an organisation holds personal information about an individual, the organisation must not use or disclose the information for the purpose of direct marketing."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 7.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-7-2",
+                "class": "obligation",
+                "title": "APP 7.2",
+                "parts": [
+                  {
+                    "id": "app-7-2-statement",
+                    "name": "statement",
+                    "prose": "Despite subclause 7.1, an organisation may use or disclose personal information (other than sensitive information) about an individual for the purpose of direct marketing if:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 7.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-7-3",
+                "class": "obligation",
+                "title": "APP 7.3",
+                "parts": [
+                  {
+                    "id": "app-7-3-statement",
+                    "name": "statement",
+                    "prose": "Despite subclause 7.1, an organisation may use or disclose personal information (other than sensitive information) about an individual for the purpose of direct marketing if:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 7.3"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-7-4",
+                "class": "obligation",
+                "title": "APP 7.4",
+                "parts": [
+                  {
+                    "id": "app-7-4-statement",
+                    "name": "statement",
+                    "prose": "Despite subclause 7.1, an organisation may use or disclose sensitive information about an individual for the purpose of direct marketing if the individual has consented to the use or disclosure of the information for that purpose."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 7.4"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-7-5",
+                "class": "obligation",
+                "title": "APP 7.5",
+                "parts": [
+                  {
+                    "id": "app-7-5-statement",
+                    "name": "statement",
+                    "prose": "Despite subclause 7.1, an organisation may use or disclose personal information for the purpose of direct marketing if:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 7.5"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-7-6",
+                "class": "obligation",
+                "title": "APP 7.6",
+                "parts": [
+                  {
+                    "id": "app-7-6-statement",
+                    "name": "statement",
+                    "prose": "If an organisation (the first organisation) uses or discloses personal information about an individual:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 7.6"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-7-7",
+                "class": "obligation",
+                "title": "APP 7.7",
+                "parts": [
+                  {
+                    "id": "app-7-7-statement",
+                    "name": "statement",
+                    "prose": "If an individual makes a request under subclause 7.6, the first organisation must not charge the individual for the making of, or to give effect to, the request and:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 7.7"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-7-8",
+                "class": "obligation",
+                "title": "APP 7.8",
+                "parts": [
+                  {
+                    "id": "app-7-8-statement",
+                    "name": "statement",
+                    "prose": "This principle does not apply to the extent that any of the following apply:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 7.8"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "app-g-8",
+            "title": "Australian Privacy Principle 8 — cross‑border disclosure of personal information",
+            "controls": [
+              {
+                "id": "app-8-1",
+                "class": "obligation",
+                "title": "APP 8.1",
+                "parts": [
+                  {
+                    "id": "app-8-1-statement",
+                    "name": "statement",
+                    "prose": "Before an APP entity discloses personal information about an individual to a person (the overseas recipient):"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 8.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-8-2",
+                "class": "obligation",
+                "title": "APP 8.2",
+                "parts": [
+                  {
+                    "id": "app-8-2-statement",
+                    "name": "statement",
+                    "prose": "Subclause 8.1 does not apply to the disclosure of personal information about an individual by an APP entity to the overseas recipient if:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 8.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-8-3",
+                "class": "obligation",
+                "title": "APP 8.3",
+                "parts": [
+                  {
+                    "id": "app-8-3-statement",
+                    "name": "statement",
+                    "prose": "This subclause applies in relation to the disclosure of personal information (the relevant personal information) about an individual by an APP entity to an overseas recipient if:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 8.3"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "app-g-9",
+            "title": "Australian Privacy Principle 9 — adoption, use or disclosure of government related identifiers",
+            "controls": [
+              {
+                "id": "app-9-1",
+                "class": "obligation",
+                "title": "APP 9.1",
+                "parts": [
+                  {
+                    "id": "app-9-1-statement",
+                    "name": "statement",
+                    "prose": "An organisation must not adopt a government related identifier of an individual as its own identifier of the individual unless:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 9.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-9-2",
+                "class": "obligation",
+                "title": "APP 9.2",
+                "parts": [
+                  {
+                    "id": "app-9-2-statement",
+                    "name": "statement",
+                    "prose": "An organisation must not use or disclose a government related identifier of an individual unless:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 9.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-9-3",
+                "class": "obligation",
+                "title": "APP 9.3",
+                "parts": [
+                  {
+                    "id": "app-9-3-statement",
+                    "name": "statement",
+                    "prose": "This subclause applies in relation to the adoption, use or disclosure by an organisation of a government related identifier of an individual if:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 9.3"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "part-4",
+        "title": "Part 4—Integrity of personal information",
+        "groups": [
+          {
+            "id": "app-g-10",
+            "title": "Australian Privacy Principle 10 — quality of personal information",
+            "controls": [
+              {
+                "id": "app-10-1",
+                "class": "obligation",
+                "title": "APP 10.1",
+                "parts": [
+                  {
+                    "id": "app-10-1-statement",
+                    "name": "statement",
+                    "prose": "An APP entity must take such steps (if any) as are reasonable in the circumstances to ensure that the personal information that the entity collects is accurate, up‑to‑date and complete."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 10.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-10-2",
+                "class": "obligation",
+                "title": "APP 10.2",
+                "parts": [
+                  {
+                    "id": "app-10-2-statement",
+                    "name": "statement",
+                    "prose": "An APP entity must take such steps (if any) as are reasonable in the circumstances to ensure that the personal information that the entity uses or discloses is, having regard to the purpose of the use or disclosure, accurate, up‑to‑date, complete and relevant."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 10.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "app-g-11",
+            "title": "Australian Privacy Principle 11 — security of personal information",
+            "controls": [
+              {
+                "id": "app-11-1",
+                "class": "obligation",
+                "title": "APP 11.1",
+                "parts": [
+                  {
+                    "id": "app-11-1-statement",
+                    "name": "statement",
+                    "prose": "If an APP entity holds personal information, the entity must take such steps as are reasonable in the circumstances to protect the information:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 11.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-11-2",
+                "class": "obligation",
+                "title": "APP 11.2",
+                "parts": [
+                  {
+                    "id": "app-11-2-statement",
+                    "name": "statement",
+                    "prose": "If:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 11.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-11-3",
+                "class": "obligation",
+                "title": "APP 11.3",
+                "parts": [
+                  {
+                    "id": "app-11-3-statement",
+                    "name": "statement",
+                    "prose": "For the purposes of subclauses 11.1 and 11.2, without limiting those subclauses or any other provision of this Act, such steps include technical and organisational measures."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 11.3"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "part-5",
+        "title": "Part 5—Access to, and correction of, personal information",
+        "groups": [
+          {
+            "id": "app-g-12",
+            "title": "Australian Privacy Principle 12 — access to personal information",
+            "controls": [
+              {
+                "id": "app-12-1",
+                "class": "obligation",
+                "title": "APP 12.1",
+                "parts": [
+                  {
+                    "id": "app-12-1-statement",
+                    "name": "statement",
+                    "prose": "If an APP entity holds personal information about an individual, the entity must, on request by the individual, give the individual access to the information."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 12.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-12-2",
+                "class": "obligation",
+                "title": "APP 12.2",
+                "parts": [
+                  {
+                    "id": "app-12-2-statement",
+                    "name": "statement",
+                    "prose": "If:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 12.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-12-3",
+                "class": "obligation",
+                "title": "APP 12.3",
+                "parts": [
+                  {
+                    "id": "app-12-3-statement",
+                    "name": "statement",
+                    "prose": "If the APP entity is an organisation then, despite subclause 12.1, the entity is not required to give the individual access to the personal information to the extent that:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 12.3"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-12-4",
+                "class": "obligation",
+                "title": "APP 12.4",
+                "parts": [
+                  {
+                    "id": "app-12-4-statement",
+                    "name": "statement",
+                    "prose": "The APP entity must:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 12.4"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-12-5",
+                "class": "obligation",
+                "title": "APP 12.5",
+                "parts": [
+                  {
+                    "id": "app-12-5-statement",
+                    "name": "statement",
+                    "prose": "If the APP entity refuses:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 12.5"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-12-6",
+                "class": "obligation",
+                "title": "APP 12.6",
+                "parts": [
+                  {
+                    "id": "app-12-6-statement",
+                    "name": "statement",
+                    "prose": "Without limiting subclause 12.5, access may be given through the use of a mutually agreed intermediary."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 12.6"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-12-7",
+                "class": "obligation",
+                "title": "APP 12.7",
+                "parts": [
+                  {
+                    "id": "app-12-7-statement",
+                    "name": "statement",
+                    "prose": "If the APP entity is an agency, the entity must not charge the individual for the making of the request or for giving access to the personal information."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 12.7"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-12-8",
+                "class": "obligation",
+                "title": "APP 12.8",
+                "parts": [
+                  {
+                    "id": "app-12-8-statement",
+                    "name": "statement",
+                    "prose": "If:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 12.8"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-12-9",
+                "class": "obligation",
+                "title": "APP 12.9",
+                "parts": [
+                  {
+                    "id": "app-12-9-statement",
+                    "name": "statement",
+                    "prose": "If the APP entity refuses to give access to the personal information because of subclause 12.2 or 12.3, or to give access in the manner requested by the individual, the entity must give the individual a written notice that sets out:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 12.9"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-12-10",
+                "class": "obligation",
+                "title": "APP 12.10",
+                "parts": [
+                  {
+                    "id": "app-12-10-statement",
+                    "name": "statement",
+                    "prose": "If the APP entity refuses to give access to the personal information because of paragraph 12.3(j), the reasons for the refusal may include an explanation for the commercially sensitive decision."
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 12.10"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "app-g-13",
+            "title": "Australian Privacy Principle 13 — correction of personal information",
+            "controls": [
+              {
+                "id": "app-13-1",
+                "class": "obligation",
+                "title": "APP 13.1",
+                "parts": [
+                  {
+                    "id": "app-13-1-statement",
+                    "name": "statement",
+                    "prose": "If:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 13.1"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-13-2",
+                "class": "obligation",
+                "title": "APP 13.2",
+                "parts": [
+                  {
+                    "id": "app-13-2-statement",
+                    "name": "statement",
+                    "prose": "If:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 13.2"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-13-3",
+                "class": "obligation",
+                "title": "APP 13.3",
+                "parts": [
+                  {
+                    "id": "app-13-3-statement",
+                    "name": "statement",
+                    "prose": "If the APP entity refuses to correct the personal information as requested by the individual, the entity must give the individual a written notice that sets out:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 13.3"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-13-4",
+                "class": "obligation",
+                "title": "APP 13.4",
+                "parts": [
+                  {
+                    "id": "app-13-4-statement",
+                    "name": "statement",
+                    "prose": "If:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 13.4"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              },
+              {
+                "id": "app-13-5",
+                "class": "obligation",
+                "title": "APP 13.5",
+                "parts": [
+                  {
+                    "id": "app-13-5-statement",
+                    "name": "statement",
+                    "prose": "If a request is made under subclause 13.1 or 13.4, the APP entity:"
+                  }
+                ],
+                "props": [
+                  {
+                    "name": "status",
+                    "value": "unofficial"
+                  },
+                  {
+                    "name": "source",
+                    "value": "official-text"
+                  },
+                  {
+                    "name": "maintainer",
+                    "value": "analyst-maintained"
+                  },
+                  {
+                    "name": "statutory-citation",
+                    "value": "Privacy Act 1988 (Cth), Schedule 1, clause 13.5"
+                  },
+                  {
+                    "name": "commenced-by",
+                    "value": "Privacy Amendment (Enhancing Privacy Protection) Act 2012, effective 12 Mar 2014"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "e029365a-f79c-4f9a-8d7b-a8533db39b11",
+          "title": "Privacy Act 1988 — consolidated compilation (FRL)",
+          "rlinks": [
+            {
+              "href": "https://www.legislation.gov.au/C2004A03712/latest",
+              "media-type": "text/html"
+            }
+          ]
+        },
+        {
+          "uuid": "e029365a-f79c-4f9a-8d7b-a8533db39b12",
+          "title": "OAIC — Australian Privacy Principles (guidance)",
+          "rlinks": [
+            {
+              "href": "https://www.oaic.gov.au/privacy/australian-privacy-principles",
+              "media-type": "text/html"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
