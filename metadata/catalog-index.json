@@ -324,6 +324,26 @@
       }
     },
     {
+      "id": "Google-Cloud-CIS-Hardening",
+      "name": "Google Cloud Platform — CIS GCP Foundations Benchmark (OSCAL)",
+      "type": "catalog — unofficial, analyst-maintained rendering (machine-vendored source, prowler apache-2.0)",
+      "version": "CIS Google Cloud Platform Foundations Benchmark **v5.0.1** — OSCAL catalogue v1.0.0",
+      "published": "benchmark released 2025; catalog rendered 11 Dec 2026",
+      "authority": "Center for Internet Security (CIS)",
+      "oscalStatus": "[Analyst-maintained OSCAL rendering (official OSCAL status — see Notes)]",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/Google-Cloud-CIS-Hardening.md",
+      "source": {
+        "officialUrl": "https://www.cisecurity.org/benchmark/google_cloud_computing_platform (CIS WorkBench / SecureSuite — paid",
+        "oscalUrl": "https://github.com/prowler-cloud/prowler/blob/5.54.0/prowler/compliance/gcp/cis_5.0_gcp.json (source data); generated catalog at `oscal/gcp-hardening.catalog.oscal.json` (vendored + hashed"
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": null,
+        "notes": ""
+      }
+    },
+    {
       "id": "Grundschutz-Plus-Plus",
       "name": "BSI Grundschutz / Grundschutz++",
       "type": "catalog",
@@ -400,6 +420,26 @@
       "auNzRelevance": {
         "australia": "medium",
         "newZealand": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "id": "Microsoft-Azure-CIS-Hardening",
+      "name": "Microsoft Azure — CIS Azure Foundations Benchmark (OSCAL)",
+      "type": "catalog — unofficial, analyst-maintained rendering (machine-vendored source, prowler apache-2.0)",
+      "version": "CIS Microsoft Azure Foundations Benchmark **v6.0.0** — OSCAL catalogue v1.0.0",
+      "published": "benchmark released 2025; catalog rendered 11 Dec 2026",
+      "authority": "Center for Internet Security (CIS)",
+      "oscalStatus": "[Analyst-maintained OSCAL rendering (official OSCAL status — see Notes)]",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/Microsoft-Azure-CIS-Hardening.md",
+      "source": {
+        "officialUrl": "https://www.cisecurity.org/benchmark/azure (CIS WorkBench / SecureSuite — paid",
+        "oscalUrl": "https://github.com/prowler-cloud/prowler/blob/5.54.0/prowler/compliance/azure/cis_6.0_azure.json (source data); generated catalog at `oscal/azure-hardening.catalog.oscal.json` (vendored + hashed"
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": null,
         "notes": ""
       }
     },

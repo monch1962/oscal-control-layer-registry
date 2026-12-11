@@ -198,13 +198,14 @@ def build() -> str:
             title = sub if sub else (controls.get(nid, {}).get("title") or f"Section {nid}")
         out = {"id": f"cis-{nid}", "title": title}
         if kids and leaves:
-            # OSCAL forbids a group holding both controls and subgroups; hoist
-            # the leaf controls into their own subgroup.
-            out["groups"] = [to_oscal_group(k, depth + 1) for k in kids] + [
-                {"id": f"cis-{k}", "title": controls[k]["title"] or k,
-                 "controls": [to_oscal_control(k)]}
-                for k in leaves
-            ]
+            # OSCAL forbids a group from holding both controls and subgroups;
+            # hoist the leaf controls into one sibling subgroup so their group
+            # ids do not collide with the controls they contain.
+            out["groups"] = [to_oscal_group(k, depth + 1) for k in kids] + [{
+                "id": f"{out['id']}-controls",
+                "title": f"{title} — controls",
+                "controls": [to_oscal_control(k) for k in leaves],
+            }]
         elif kids:
             out["groups"] = [to_oscal_group(k, depth + 1) for k in kids]
         elif leaves:

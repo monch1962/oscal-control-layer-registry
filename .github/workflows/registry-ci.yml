@@ -37,6 +37,10 @@ jobs:
         run: python scripts/generate-windows-server-hardening-catalog.py --check
       - name: CIS AWS Foundations hardening catalog is not stale
         run: python scripts/generate-cloud-hardening-catalog.py --check
+      - name: CIS GCP Foundations hardening catalog is not stale
+        run: python scripts/generate-cloud-hardening-gcp-azure-catalogs.py gcp --check
+      - name: CIS Azure Foundations hardening catalog is not stale
+        run: python scripts/generate-cloud-hardening-gcp-azure-catalogs.py azure --check
       - name: APRA CPS 234 catalog is not stale
         run: python scripts/generate-apra-hardening-catalogs.py cps-234 --check
       - name: APRA CPS 230 catalog is not stale
