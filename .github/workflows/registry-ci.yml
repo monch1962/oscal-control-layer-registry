@@ -24,11 +24,13 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install schema-validation deps
-        run: pip install --quiet jsonschema regex
+        run: pip install --quiet jsonschema regex pyyaml
       - name: Index is not stale
         run: python scripts/generate-index.py --check
       - name: Index, cards and sources are consistent
         run: python scripts/validate-catalogs.py
+      - name: CIS Kubernetes hardening catalog is not stale
+        run: python scripts/generate-k8s-hardening-catalog.py --check
       - name: Vendored catalogs valid per NIST OSCAL schema v1.2.3
         run: python scripts/validate-oscal.py
       - name: Vendored profiles valid per NIST schema + imports/id/alters resolve

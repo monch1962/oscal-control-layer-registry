@@ -162,6 +162,29 @@
       "note": "ISO does not publish official OSCAL catalogs. Vendor mappings to NIST 800-53 available."
     },
     {
+      "catalogId": "kubernetes-hardening",
+      "name": "CIS Kubernetes Benchmark v2.0.0 (Kubernetes hardening controls)",
+      "officialSource": {
+        "url": "https://www.cisecurity.org/benchmark/kubernetes",
+        "organization": "Center for Internet Security (CIS)",
+        "verificationMethod": "CIS Kubernetes Benchmark v2.0.0 (targets K8s v1.34/v1.35), published 2026-07-12",
+        "lastVerified": "2026-12-11"
+      },
+      "oscalSource": {
+        "url": "./oscal/kubernetes-hardening.catalog.oscal.json",
+        "format": "JSON (analyst-maintained OSCAL catalog, unofficial rendering of CIS v2.0.0) — vendored in this repository",
+        "verificationMethod": "Generated deterministically from kube-bench cis-2.0 config (aquasecurity/kube-bench, Apache-2.0) vendored at data/k8s-hardening/cis-2.0/ (SOURCES.sha256 pinned); validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-11"
+      },
+      "machineReadableArtifact": {
+        "url": "https://github.com/aquasecurity/kube-bench/tree/main/cfg/cis-2.0",
+        "format": "YAML (kube-bench cis-2.0 benchmark encoding)",
+        "verificationMethod": "Aqua Security kube-bench main branch; committed 2026-08-18",
+        "lastVerified": "2026-12-11"
+      },
+      "note": "CIS does not publish OSCAL for the Kubernetes benchmark (content is available via a CIS account); this repository VENDORS an analyst-maintained, unofficial OSCAL rendering of CIS Kubernetes Benchmark v2.0.0 (131 controls) generated from the kube-bench cis-2.0 encoding. Control text copyright CIS; audit/remediation labelling per kube-bench (Apache-2.0). For hardening planning and assessment scoping — does not certify compliance and is not CIS-reviewed; verify remediations against the current edition."
+    },
+    {
       "catalogId": "nist-800-171-rev3",
       "name": "NIST SP 800-171 Revision 3",
       "officialSource": {

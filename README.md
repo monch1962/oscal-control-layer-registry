@@ -54,7 +54,8 @@ oscal-control-layer-registry/
 │   │   │   └── AU-Cyber-Strategy.md   [indexed, planned]
 │   │   └── Community/
 │   │       ├── Grundschutz-Plus-Plus.md [shipped] BSI German controls
-│   │       └── CIS-Controls.md        [shipped] Center for Internet Security
+│   │       ├── CIS-Controls.md         [shipped] Center for Internet Security
+│   │       └── Kubernetes-CIS-Hardening.md [shipped] CIS Kubernetes Benchmark v2.0.0 (rendered OSCAL)
 │   └── profiles/                      reference cards for OSCAL *profiles*
 │       └── Energy-Supplier-Profiles.md  [shipped] AU electricity-supplier composite OSCAL profiles
 ├── components/                         [planned] OSCAL component definitions
@@ -67,12 +68,16 @@ oscal-control-layer-registry/
 │   │   └── energy-sp-2.resolved-catalog.oscal.json  [shipped] resolved-profile Catalog (SP2)
 │   └── README.md                        provenance of the vendored profiles
 ├── oscal/
+│   ├── e4eit.catalog.oscal.json            [shipped] vendored official ASD E4EIT catalog
+│   ├── kubernetes-hardening.catalog.oscal.json [shipped] CIS Kubernetes Benchmark v2.0.0 (rendered)
 │   ├── cirmp-rules.catalog.oscal.json       [shipped] vendored CIRMP OSCAL catalog
 │   ├── soci-act.catalog.oscal.json          [shipped] vendored SOCI OSCAL catalog
 │   ├── aescsf-v2.catalog.oscal.json          [shipped] vendored AESCSF v2 catalog (community)
 │   ├── aescsf-cirmp-crosswalk.py       analyst crosswalk for the composite profiles
 │   ├── VERSION-VERIFICATION.md        Federal Register verification record
 │   └── README.md                      provenance of the vendored catalogs
+├── data/
+│   └── k8s-hardening/cis-2.0/        vendored kube-bench cis-2.0 source for the CIS K8s catalog
 ├── schemas/
 │   └── oscal_catalog_schema.json      pinned NIST OSCAL catalog schema (v1.2.3)
 ├── metadata/
@@ -82,7 +87,8 @@ oscal-control-layer-registry/
 └── scripts/
     ├── validate-catalogs.py           consistency gate: index ↔ files ↔ sources
     ├── validate-oscal.py              schema gate: vendored catalogs valid per NIST v1.2.3
-    └── generate-index.py              rebuild catalog-index.json from the cards
+    ├── generate-index.py              rebuild catalog-index.json from the cards
+    └── generate-k8s-hardening-catalog.py  rebuild the CIS K8s catalog from vendored data
 ```
 
 ## Catalogs Included
@@ -157,6 +163,7 @@ them in `catalog-index.json` as `type: profile`. Full provenance in
 
 ### Community & International — `[shipped]`
 
+- **CIS Kubernetes Benchmark v2.0.0** — the full 131-control hardening catalogue rendered as OSCAL (`oscal/kubernetes-hardening.catalog.oscal.json`), generated deterministically from kube-bench's cis-2.0 encoding.
 - **Grundschutz++ (BSI)** — German controls, published in OSCAL.
 - **CIS Controls** — Center for Internet Security top 20.
 

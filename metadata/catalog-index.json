@@ -284,6 +284,26 @@
       }
     },
     {
+      "id": "Kubernetes-CIS-Hardening",
+      "name": "CIS Kubernetes Benchmark v2.0.0 — Kubernetes Hardening Controls",
+      "type": "catalog",
+      "version": "CIS Kubernetes Benchmark v2.0.0 (OSCAL catalog v1.0.0)",
+      "published": "12 July 2026 (CIS); rendered 11 Dec 2026",
+      "authority": "Center for Internet Security (CIS)",
+      "oscalStatus": "Vendor/community OSCAL rendering — this catalog is a derived, unofficial rendering of the CIS benchmark (CIS has not published OSCAL; see Notes).",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/Kubernetes-CIS-Hardening.md",
+      "source": {
+        "officialUrl": "https://www.cisecurity.org/benchmark/kubernetes",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "medium",
+        "newZealand": "medium",
+        "notes": ""
+      }
+    },
+    {
       "id": "NIST-to-AU-ISM",
       "name": "NIST 800-53 ↔ Australian ISM Cross-Reference",
       "type": "catalog",
