@@ -29,3 +29,5 @@ jobs:
         run: python scripts/validate-catalogs.py
       - name: Vendored catalogs valid per NIST OSCAL schema v1.2.3
         run: python scripts/validate-oscal.py
+      - name: Vendored profiles valid per NIST schema + imports/id/alters resolve
+        run: python scripts/validate-profiles.py

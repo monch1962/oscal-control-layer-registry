@@ -1,0 +1,209 @@
+{
+  "profile": {
+    "uuid": "52de3d08-8e20-5b41-a1c0-43ee37c192b6",
+    "metadata": {
+      "title": "Electricity supplier — CIRMP all-hazards + AESCSF Security Profile 1 (baseline, s.8(4) item 5) (unofficial, composite baseline)",
+      "published": "2026-12-10T00:00:00Z",
+      "last-modified": "2026-12-10T00:00:00Z",
+      "version": "2026-12",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "status",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "unofficial"
+        },
+        {
+          "name": "maintainer",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "analyst-maintained"
+        },
+        {
+          "name": "composition",
+          "value": "imports cirmp-rules all-hazards obligations + AESCSF v2 cyber overlay; AESCSF selected to discharge the CIRMP cyber obligation per s.8(4)/s.8A(3)"
+        }
+      ]
+    },
+    "imports": [
+      {
+        "href": "../oscal/cirmp-rules.catalog.json",
+        "include-controls": [
+          {
+            "with-ids": [
+              "CIRMP-S6",
+              "CIRMP-S7",
+              "CIRMP-S8",
+              "CIRMP-S9",
+              "CIRMP-S10",
+              "CIRMP-S11"
+            ]
+          }
+        ]
+      },
+      {
+        "href": "../oscal/aescsf-v2.catalog.json",
+        "include-controls": [
+          {
+            "with-ids": [
+              "access-1a",
+              "access-1b",
+              "access-1c",
+              "access-1d",
+              "access-1f",
+              "access-1g",
+              "access-1h",
+              "access-2a",
+              "access-2b",
+              "access-2c",
+              "access-2g",
+              "access-3a",
+              "access-3b",
+              "access-3c",
+              "access-3d",
+              "access-3e",
+              "access-3h",
+              "access-ap1",
+              "access-ap4",
+              "access-ap5",
+              "access-ap9",
+              "architecture-1a",
+              "architecture-2a",
+              "architecture-2b",
+              "architecture-2c",
+              "architecture-2f",
+              "architecture-2g",
+              "architecture-2j",
+              "architecture-3a",
+              "architecture-3b",
+              "architecture-5a",
+              "architecture-ap1",
+              "architecture-ap2",
+              "asset-1a",
+              "asset-1b",
+              "asset-2a",
+              "asset-2b",
+              "asset-3a",
+              "asset-3b",
+              "asset-4a",
+              "asset-4b",
+              "asset-4c",
+              "asset-4d",
+              "asset-4e",
+              "asset-4f",
+              "privacy-1a",
+              "privacy-1b",
+              "privacy-1c",
+              "privacy-1d",
+              "privacy-ap1",
+              "program-1a",
+              "program-1g",
+              "program-2a",
+              "response-1a",
+              "response-1b",
+              "response-1c",
+              "response-2a",
+              "response-2b",
+              "response-2f",
+              "response-2g",
+              "response-3a",
+              "response-3b",
+              "response-3c",
+              "response-3e",
+              "response-3f",
+              "response-3g",
+              "response-3h",
+              "response-4a",
+              "response-4b",
+              "response-4c",
+              "response-4e",
+              "response-4f",
+              "response-4j",
+              "response-4k",
+              "response-4l",
+              "response-4p",
+              "response-ap1",
+              "response-ap2",
+              "response-ap3",
+              "risk-1a",
+              "risk-1b",
+              "risk-1e",
+              "risk-2a",
+              "risk-2b",
+              "risk-2e",
+              "risk-2g",
+              "risk-3a",
+              "risk-4a",
+              "situation-1a",
+              "situation-1c",
+              "situation-2a",
+              "situation-2b",
+              "situation-2e",
+              "situation-3a",
+              "situation-ap2",
+              "situation-ap7",
+              "situation-ap8",
+              "third-parties-1a",
+              "third-parties-1b",
+              "third-parties-2a",
+              "third-parties-2b",
+              "third-parties-2e",
+              "threat-1a",
+              "threat-1b",
+              "threat-1c",
+              "threat-1d",
+              "threat-1h",
+              "threat-2a",
+              "threat-2b",
+              "threat-2c",
+              "threat-2d",
+              "threat-2h",
+              "threat-ap1",
+              "workforce-1a",
+              "workforce-1b",
+              "workforce-1e",
+              "workforce-2a",
+              "workforce-3a",
+              "workforce-3b",
+              "workforce-3d",
+              "workforce-4a",
+              "workforce-4b",
+              "workforce-4d"
+            ]
+          }
+        ]
+      }
+    ],
+    "modify": {
+      "alters": [
+        {
+          "control-id": "CIRMP-S8",
+          "adds": [
+            {
+              "position": "before",
+              "props": [
+                {
+                  "name": "aescsf-contributes-to",
+                  "ns": "https://cirmp-soci.example/energy/crosswalk",
+                  "value": "architecture-1g,architecture-3h,architecture-3k,risk-4c"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "0a0410ae-22a1-56d3-8d09-d2a748e763ef",
+          "title": "AESCSF<->CIRMP analyst crosswalk (source)",
+          "rlinks": [
+            {
+              "href": "../oscal/aescsf-cirmp-crosswalk.py"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

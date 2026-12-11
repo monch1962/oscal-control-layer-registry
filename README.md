@@ -53,12 +53,18 @@ oscal-control-layer-registry/
 │   └── Community/
 │       ├── Grundschutz-Plus-Plus.md   [shipped] BSI German controls
 │       └── CIS-Controls.md            [shipped] Center for Internet Security
-├── profiles/                           [planned] OSCAL profiles (tailored control sets)
 ├── components/                         [planned] OSCAL component definitions
 ├── assessments/                        [planned] OSCAL assessment plans/results
+├── profiles/
+│   ├── energy-sp-1.profile.json       [shipped] composite electricity-supplier baseline (CIRMP + AESCSF SP1)
+│   ├── energy-sp-2.profile.json       [shipped] enhanced composite (CIRMP + AESCSF SP2)
+│   ├── resolved/                       flat, resolved control sets (the consumable form)
+│   └── README.md                      provenance of the vendored profiles
 ├── oscal/
 │   ├── cirmp-rules.catalog.json       [shipped] vendored CIRMP OSCAL catalog
 │   ├── soci-act.catalog.json          [shipped] vendored SOCI OSCAL catalog
+│   ├── aescsf-v2.catalog.json          [shipped] vendored AESCSF v2 catalog (community)
+│   ├── aescsf-cirmp-crosswalk.py       analyst crosswalk for the composite profiles
 │   ├── VERSION-VERIFICATION.md        Federal Register verification record
 │   └── README.md                      provenance of the vendored catalogs
 ├── schemas/
@@ -104,7 +110,23 @@ oscal-control-layer-registry/
 - **FedRAMP Baselines** — `[shipped]`.
 - **CIRMP Rules 2023** — `[shipped]` — SOCI Act risk-management program obligations, with an analyst-maintained unofficial OSCAL catalogue.
 - **SOCI Act 2018** — `[shipped]` — critical-infrastructure security obligations, with an analyst-maintained unofficial OSCAL catalogue.
+- **AESCSF v2** — `[shipped]` — AEMO energy-sector framework, community OSCAL catalogue vendored at `oscal/aescsf-v2.catalog.json`.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
+
+### Profiles (tailoring the control layer)
+
+A catalogue lists every obligation; a **profile** decides which obligations a
+baseline brings into scope. The registry's first profiles are the **energy-
+supplier composite baselines** — the worked example of an Australian electricity
+supplier bound by SOCI + CIRMP + AESCSF at once:
+
+- `profiles/energy-sp-1.profile.json` — CIRMP baseline (6) + AESCSF v2 SP1 (123) — s.4(1) asset.
+- `profiles/energy-sp-2.profile.json` — CIRMP enhanced (13) + AESCSF v2 SP2 (275) — s.4A(1) / SoNS asset.
+- `profiles/resolved/` — flat, resolved control sets for GRC consumption.
+
+Profiles are vendored in-repo (not linked), `alter` directives attach the
+analyst CIRMP→AESCSF crosswalk (`oscal/aescsf-cirmp-crosswalk.py`), and both
+are unofficial / analyst-maintained. Full provenance in `profiles/README.md`.
 
 ### Community & International — `[shipped]`
 
@@ -159,19 +181,24 @@ verifies that every index entry marked `shipped` has a real card, that each
 card's source URL is present and well-formed, and that the index marks nothing
 `shipped` that does not exist. Exit code is non-zero on any breach.
 
-### Vendored-catalog schema gate
+### Vendored-catalog and profile schema gates
 
 `python scripts/validate-oscal.py` validates every vendored catalog under
 `oscal/` against the **pinned NIST OSCAL catalog schema v1.2.3** stored in
-`schemas/`. It is the machine-readable-content counterpart to the consistency
-gate: the docs stay consistent, and the content stays structurally valid. It
-uses the `regex` module (installed with `jsonschema`) because NIST's schemas
-use `\p{...}` unicode-property patterns that Python's stdlib `re` rejects on
-3.11+. Run it before committing any change to `oscal/`:
+`schemas/`; `python scripts/validate-profiles.py` does the same for the
+profiles under `profiles/` (NIST **profile** schema) **and** verifies that
+every import href resolves to a real catalogue, every selected control id
+exists in it, and every `alter` targets a selected control. These are the
+machine-readable-content counterpart to the consistency gate: the docs stay
+consistent, and the content stays structurally valid. Both use the `regex`
+module (installed with `jsonschema`) because NIST's schemas use `\p{...}`
+unicode-property patterns that Python's stdlib `re` rejects on 3.11+. Run them
+before committing any change to `oscal/` or `profiles/`:
 
 ```bash
 pip install jsonschema regex
 python scripts/validate-oscal.py
+python scripts/validate-profiles.py
 ```
 
 ### Validation against live sources
@@ -180,10 +207,11 @@ The registry is primarily a **reference database of links and framing**, and
 does not clone official catalogs (NIST, FedRAMP, etc.) — consumers fetch those
 from the sources the cards point to, and link accessibility is checked
 manually, not over the network in CI, so an offline run is never a false
-failure. The exception is the two **analyst-maintained, unofficial** AU catalogs
-(CIRMP and SOCI Act), which are **vendored in `oscal/`** because no regulator
-publishes them — pulling them in is what makes them usable at all. Link
-accessibility otherwise remains a manual, offline CI-friendly check.
+failure. The exception is the **analyst-maintained, unofficial** AU content that
+no regulator publishes — CIRMP and SOCI Act (vendored in `oscal/`), the AESCSF
+community catalogue and the energy-supplier composite **profiles** that compose
+them (`profiles/`) — because pulling those in is what makes them usable at all.
+Link accessibility otherwise remains a manual, offline CI-friendly check.
 
 ### Quarterly AU/NZ Compliance Review
 
