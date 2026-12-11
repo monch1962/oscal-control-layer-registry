@@ -44,6 +44,46 @@
       }
     },
     {
+      "id": "APRA-CPS-230",
+      "name": "APRA Prudential Standard CPS 230 Operational Risk Management",
+      "type": "catalog — analyst-maintained, unofficial",
+      "version": "CPS 230 Operational Risk Management (determination No. 1 of 2026, F2026L00475) — OSCAL catalogue v1.0.0",
+      "published": "commenced 1 Jul 2026 (registered 29 Apr 2026; remade from an earlier edition); rendered 11 Dec 2026",
+      "authority": "Australian Prudential Regulation Authority (APRA)",
+      "oscalStatus": "Analyst-maintained OSCAL rendering (APRA does not publish OSCAL); paraphrased, unofficial — see Notes.",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Government/APRA-CPS-230.md",
+      "source": {
+        "officialUrl": "https://www.apra.gov.au/standards/cps-230",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": null,
+        "notes": ""
+      }
+    },
+    {
+      "id": "APRA-CPS-234",
+      "name": "APRA Prudential Standard CPS 234 Information Security",
+      "type": "catalog — analyst-maintained, unofficial",
+      "version": "CPS 234 Information Security, determination No. 1 of 2018 (F2018L01745) — OSCAL catalogue v1.0.0",
+      "published": "commenced 1 Jul 2019 (registered 12 Dec 2018); rendered 11 Dec 2026",
+      "authority": "Australian Prudential Regulation Authority (APRA)",
+      "oscalStatus": "Analyst-maintained OSCAL rendering (APRA does not publish OSCAL); paraphrased, unofficial — see Notes.",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Government/APRA-CPS-234.md",
+      "source": {
+        "officialUrl": "https://www.apra.gov.au/standards/cps-234",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": null,
+        "notes": ""
+      }
+    },
+    {
       "id": "Australian-ISM",
       "name": "Australian Information Security Manual (ISM)",
       "type": "catalog",

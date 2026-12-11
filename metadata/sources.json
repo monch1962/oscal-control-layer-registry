@@ -20,6 +20,52 @@
       "note": "No official OSCAL from AEMO. The linked OSCAL catalog and profiles are community-authored (badenh/aescsf-oscal) and unofficial - verify against the AEMO workbook before relying on them."
     },
     {
+      "catalogId": "apra-cps-230",
+      "name": "APRA Prudential Standard CPS 230 Operational Risk Management (F2026L00475)",
+      "officialSource": {
+        "url": "https://www.apra.gov.au/standards/cps-230",
+        "organization": "Australian Prudential Regulation Authority",
+        "verificationMethod": "Prudential Standard CPS 230, determination No. 1 of 2026 (registered 2026-04-29, commenced 2026-07-01; remade, para numbers changed from the 2025 edition)",
+        "lastVerified": "2026-12-11"
+      },
+      "oscalSource": {
+        "url": "./oscal/cps-230.catalog.oscal.json",
+        "format": "JSON (analyst-maintained OSCAL catalog, unofficial paraphrase of CPS 230) — vendored in this repository",
+        "verificationMethod": "Analyst-authored paraphrase source at data/apra-hardening/cps-230/ (source.json + SOURCES.sha256 pinned); 51 controls; validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-11"
+      },
+      "machineReadableArtifact": {
+        "url": "https://www.legislation.gov.au/F2026L00475",
+        "format": "PDF (Prudential Standard; no machine-readable APRA encoding exists)",
+        "verificationMethod": "APRA publishes the standard as PDF only; statements are analyst paraphrases, not a reproduction of Crown-copyright text. Uses F2026L00475 paragraph numbering",
+        "lastVerified": "2026-12-11"
+      },
+      "note": "Analyst-maintained unofficial OSCAL rendering of APRA CPS 230 (Operational Risk Management). Statements paraphrase each paragraph’s intent in plain language for planning/scoping — NOT a reproduction of regulator text, does not certify compliance, not legal advice, not APRA-reviewed. Commonwealth/Crown copyright retained in metadata. Numbering matches the in-force 1 July 2026 edition."
+    },
+    {
+      "catalogId": "apra-cps-234",
+      "name": "APRA Prudential Standard CPS 234 Information Security (F2018L01745)",
+      "officialSource": {
+        "url": "https://www.apra.gov.au/standards/cps-234",
+        "organization": "Australian Prudential Regulation Authority",
+        "verificationMethod": "Prudential Standard CPS 234, determination No. 1 of 2018 (registered 2018-12-12, commenced 2019-07-01)",
+        "lastVerified": "2026-12-11"
+      },
+      "oscalSource": {
+        "url": "./oscal/cps-234.catalog.oscal.json",
+        "format": "JSON (analyst-maintained OSCAL catalog, unofficial paraphrase of CPS 234) — vendored in this repository",
+        "verificationMethod": "Analyst-authored paraphrase source at data/apra-hardening/cps-234/ (source.json + SOURCES.sha256 pinned authoritative PDF); 24 controls; validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-11"
+      },
+      "machineReadableArtifact": {
+        "url": "https://www.legislation.gov.au/F2018L01745",
+        "format": "PDF (Prudential Standard; no machine-readable APRA encoding exists)",
+        "verificationMethod": "APRA publishes the standard as PDF only; statements are analyst paraphrases, not a reproduction of Crown-copyright text",
+        "lastVerified": "2026-12-11"
+      },
+      "note": "Analyst-maintained unofficial OSCAL rendering of APRA CPS 234 (Information Security). Statements paraphrase each paragraph’s intent in plain language for planning/scoping — NOT a reproduction of regulator text, does not certify compliance, not legal advice, not APRA-reviewed. Commonwealth/Crown copyright retained in metadata."
+    },
+    {
       "catalogId": "au-essential-eight",
       "name": "ASD Essential Eight Mitigations",
       "officialSource": {

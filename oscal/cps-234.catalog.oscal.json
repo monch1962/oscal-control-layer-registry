@@ -1,0 +1,903 @@
+{
+  "catalog": {
+    "uuid": "1ef6927a-d55a-4413-8a2c-e5c7badca1ff",
+    "metadata": {
+      "title": "APRA Prudential Standard CPS 234 Information Security — analyst-maintained OSCAL catalogue",
+      "published": "2019-07-01T00:00:00Z",
+      "last-modified": "2026-12-11T00:00:00Z",
+      "version": "1.0.0",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "status",
+          "value": "unofficial"
+        },
+        {
+          "name": "maintainer",
+          "value": "analyst-maintained"
+        },
+        {
+          "name": "authority",
+          "value": "Australian Prudential Regulation Authority"
+        },
+        {
+          "name": "standard",
+          "value": "Prudential Standard CPS 234 Information Security"
+        },
+        {
+          "name": "legislation-id",
+          "value": "F2018L01745"
+        },
+        {
+          "name": "commenced",
+          "value": "2019-07-01T00:00:00Z"
+        },
+        {
+          "name": "verified-at",
+          "value": "2026-12-11"
+        },
+        {
+          "name": "benchmark-sources-hash",
+          "value": "117d933f7d38a9ac"
+        },
+        {
+          "name": "provenance",
+          "value": "Analyst-maintained, unofficial paraphrase catalogue of Prudential Standard CPS 234 Information Security (F2018L01745). Statements PARAPHRASE each paragraph's intent in plain language for planning/assessment scoping; they are NOT a reproduction of the Crown-copyright regulator text. Does not certify compliance, is not legal advice, and APRA has not reviewed it. For the authoritative obligation read https://www.apra.gov.au/standards/cps-234. Two-clock: 'commenced' is the standard's date, 'last-modified' is the render date."
+        },
+        {
+          "name": "licence",
+          "value": "Catalog content: CC0 (public domain), analyst-authored. Underlying prudential standard remains subject to Commonwealth (Crown) copyright / APRA terms of use; this catalog does not reproduce the standard's text."
+        }
+      ],
+      "links": [
+        {
+          "href": "https://www.apra.gov.au/standards/cps-234",
+          "rel": "source"
+        },
+        {
+          "href": "https://www.legislation.gov.au/F2018L01745",
+          "rel": "canonical"
+        },
+        {
+          "href": "https://pages.nist.gov/OSCAL/resources/schemas/#oscal-catalog",
+          "rel": "schema"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cps234-g-13",
+        "title": "Roles and responsibilities",
+        "controls": [
+          {
+            "id": "cps234-13",
+            "class": "obligation",
+            "title": "Board accountability for information security",
+            "parts": [
+              {
+                "id": "cps234-13-statement",
+                "name": "statement",
+                "prose": "The board of an APRA-regulated entity has ultimate accountability for the entity's information security and must ensure it is maintained at a level commensurate with the size and extent of threats to its information assets, supporting the entity's continued sound operation."
+              },
+              {
+                "id": "cps234-13-guidance",
+                "name": "guidance",
+                "prose": "For an RSE licensee the board means its board of directors or group of individual trustees; for a foreign ADI it means the senior officer outside Australia."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 13"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "13"
+              }
+            ]
+          },
+          {
+            "id": "cps234-14",
+            "class": "obligation",
+            "title": "Define information-security roles and responsibilities",
+            "parts": [
+              {
+                "id": "cps234-14-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must clearly define the information security-related roles and responsibilities of the board, senior management, governing bodies and individuals responsible for decision-making, approval, oversight, operations and other information security functions."
+              },
+              {
+                "id": "cps234-14-guidance",
+                "name": "guidance",
+                "prose": "Governing bodies and individuals includes committees, working groups and forums."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 14"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "14"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cps234-g-15",
+        "title": "Information security capability",
+        "controls": [
+          {
+            "id": "cps234-15",
+            "class": "obligation",
+            "title": "Maintain an information security capability",
+            "parts": [
+              {
+                "id": "cps234-15-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must maintain an information security capability proportionate to the size and extent of threats to its information assets, sufficient to support the entity's continued sound operation."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 15"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "15"
+              }
+            ]
+          },
+          {
+            "id": "cps234-16",
+            "class": "obligation",
+            "title": "Assess outsourced information-security capability",
+            "parts": [
+              {
+                "id": "cps234-16-statement",
+                "name": "statement",
+                "prose": "Where information assets are managed by a related party or third party, the APRA-regulated entity must assess that party's information security capability, scaled to the potential consequences of an information security incident affecting those assets."
+              },
+              {
+                "id": "cps234-16-guidance",
+                "name": "guidance",
+                "prose": "Applies to all information assets managed by related and third parties, not only outsourced material business activities."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 16"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "16"
+              }
+            ]
+          },
+          {
+            "id": "cps234-17",
+            "class": "obligation",
+            "title": "Keep information security capability current",
+            "parts": [
+              {
+                "id": "cps234-17-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must actively maintain its information security capability in response to changes in vulnerabilities and threats, including those arising from changes to its information assets or business environment."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 17"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "17"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cps234-g-18",
+        "title": "Policy framework",
+        "controls": [
+          {
+            "id": "cps234-18",
+            "class": "obligation",
+            "title": "Maintain an information security policy framework",
+            "parts": [
+              {
+                "id": "cps234-18-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must maintain an information security policy framework commensurate with its exposures to vulnerabilities and threats."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 18"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "18"
+              }
+            ]
+          },
+          {
+            "id": "cps234-19",
+            "class": "obligation",
+            "title": "Policy framework directs responsibility for information security",
+            "parts": [
+              {
+                "id": "cps234-19-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity's information security policy framework must provide direction on the responsibilities of all parties who have an obligation to maintain information security."
+              },
+              {
+                "id": "cps234-19-guidance",
+                "name": "guidance",
+                "prose": "Parties include governing bodies and individuals with defined responsibilities, plus staff, contractors, consultants, related parties, third parties and customers."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 19"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "19"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cps234-g-20",
+        "title": "Information asset identification and classification",
+        "controls": [
+          {
+            "id": "cps234-20",
+            "class": "obligation",
+            "title": "Classify information assets by criticality and sensitivity",
+            "parts": [
+              {
+                "id": "cps234-20-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must classify its information assets, including those managed by related parties and third parties, by criticality and sensitivity, reflecting the degree to which an information security incident affecting an asset could financially or non-financially affect the entity or the interests of depositors, policyholders, beneficiaries or other customers."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 20"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "20"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cps234-g-21",
+        "title": "Implementation of controls",
+        "controls": [
+          {
+            "id": "cps234-21",
+            "class": "obligation",
+            "title": "Implement information security controls",
+            "parts": [
+              {
+                "id": "cps234-21-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must have information security controls protecting its information assets, including those managed by related parties and third parties, implemented in a timely manner and commensurate with: the vulnerabilities and threats to the assets; their criticality and sensitivity; the stage they are at in their life-cycle; and the potential consequences of an information security incident."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 21"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "21"
+              }
+            ]
+          },
+          {
+            "id": "cps234-22",
+            "class": "obligation",
+            "title": "Evaluate design of third-party information security controls",
+            "parts": [
+              {
+                "id": "cps234-22-statement",
+                "name": "statement",
+                "prose": "Where information assets are managed by a related or third party, the APRA-regulated entity must evaluate the design of that party's information security controls protecting the entity's information assets."
+              },
+              {
+                "id": "cps234-22-guidance",
+                "name": "guidance",
+                "prose": "Applies to all such assets, not only outsourced material business activities."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 22"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "22"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cps234-g-23",
+        "title": "Incident management",
+        "controls": [
+          {
+            "id": "cps234-23",
+            "class": "obligation",
+            "title": "Detect and respond to information security incidents",
+            "parts": [
+              {
+                "id": "cps234-23-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must have robust mechanisms in place to detect and respond to information security incidents in a timely manner."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 23"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "23"
+              }
+            ]
+          },
+          {
+            "id": "cps234-24",
+            "class": "obligation",
+            "title": "Maintain information security incident response plans",
+            "parts": [
+              {
+                "id": "cps234-24-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must maintain plans to respond to information security incidents that it considers could plausibly occur (information security response plans)."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 24"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "24"
+              }
+            ]
+          },
+          {
+            "id": "cps234-25",
+            "class": "obligation",
+            "title": "Response plans cover detection to post-incident review",
+            "parts": [
+              {
+                "id": "cps234-25-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity's information security response plans must cover managing all relevant stages of an incident from detection to post-incident review, and escalation and reporting of incidents to the board and other bodies and individuals responsible for incident management and oversight, as appropriate."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 25"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "25"
+              }
+            ]
+          },
+          {
+            "id": "cps234-26",
+            "class": "obligation",
+            "title": "Review and test incident response plans annually",
+            "parts": [
+              {
+                "id": "cps234-26-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must annually review and test its information security response plans to ensure they remain effective and fit-for-purpose."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 26"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "26"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cps234-g-27",
+        "title": "Testing control effectiveness",
+        "controls": [
+          {
+            "id": "cps234-27",
+            "class": "obligation",
+            "title": "Systematic testing of information security controls",
+            "parts": [
+              {
+                "id": "cps234-27-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must test the effectiveness of its information security controls through a systematic testing program, with the nature and frequency of testing commensurate with: the rate at which vulnerabilities and threats change; the criticality and sensitivity of the information asset; the consequences of an information security incident; the risks of exposure to environments where the entity cannot enforce its information security policies; and the materiality and frequency of change to information assets."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 27"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "27"
+              }
+            ]
+          },
+          {
+            "id": "cps234-28",
+            "class": "obligation",
+            "title": "Assess adequacy of third-party control testing",
+            "parts": [
+              {
+                "id": "cps234-28-statement",
+                "name": "statement",
+                "prose": "Where information assets are managed by a related or third party and the entity relies on that party's control testing, the APRA-regulated entity must assess whether the nature and frequency of that testing is commensurate with the factors in paragraph 27."
+              },
+              {
+                "id": "cps234-28-guidance",
+                "name": "guidance",
+                "prose": "Applies to all such assets, not only outsourced material business activities."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 28"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "28"
+              }
+            ]
+          },
+          {
+            "id": "cps234-29",
+            "class": "obligation",
+            "title": "Escalate unremediable control deficiencies",
+            "parts": [
+              {
+                "id": "cps234-29-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must escalate and report to the board or senior management any testing results identifying information security control deficiencies that cannot be remediated in a timely manner."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 29"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "29"
+              }
+            ]
+          },
+          {
+            "id": "cps234-30",
+            "class": "obligation",
+            "title": "Testing by skilled, independent specialists",
+            "parts": [
+              {
+                "id": "cps234-30-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must ensure that testing is conducted by appropriately skilled and functionally independent specialists."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 30"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "30"
+              }
+            ]
+          },
+          {
+            "id": "cps234-31",
+            "class": "obligation",
+            "title": "Review testing program sufficiency",
+            "parts": [
+              {
+                "id": "cps234-31-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must review the sufficiency of its testing program at least annually, or when there is a material change to information assets or the business environment."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 31"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "31"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cps234-g-32",
+        "title": "Internal audit",
+        "controls": [
+          {
+            "id": "cps234-32",
+            "class": "obligation",
+            "title": "Internal audit covers information security controls",
+            "parts": [
+              {
+                "id": "cps234-32-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity's internal audit activities must include a review of the design and operating effectiveness of information security controls, including those maintained by related parties and third parties (information security control assurance)."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 32"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "32"
+              }
+            ]
+          },
+          {
+            "id": "cps234-33",
+            "class": "obligation",
+            "title": "Assurance by appropriately skilled personnel",
+            "parts": [
+              {
+                "id": "cps234-33-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must ensure information security control assurance is provided by personnel appropriately skilled in providing such assurance."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 33"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "33"
+              }
+            ]
+          },
+          {
+            "id": "cps234-34",
+            "class": "obligation",
+            "title": "Internal audit assesses third-party assurance",
+            "parts": [
+              {
+                "id": "cps234-34-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity's internal audit function must assess the information security control assurance provided by a related or third party where: an information security incident affecting the assets could materially affect the entity or its customers, financially or otherwise; and internal audit intends to rely on that assurance."
+              },
+              {
+                "id": "cps234-34-guidance",
+                "name": "guidance",
+                "prose": "Applies to all such assets, not only outsourced material business activities."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 34"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "34"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cps234-g-35",
+        "title": "APRA notification",
+        "controls": [
+          {
+            "id": "cps234-35",
+            "class": "obligation",
+            "title": "Notify APRA of material information security incidents within 72 hours",
+            "parts": [
+              {
+                "id": "cps234-35-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must notify APRA as soon as possible and no later than 72 hours after becoming aware of an information security incident that materially affected, or had the potential to materially affect, financially or otherwise, the entity or the interests of depositors, policyholders, beneficiaries or other customers; or that has been notified to other regulators in Australia or other jurisdictions."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 35"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "35"
+              }
+            ]
+          },
+          {
+            "id": "cps234-36",
+            "class": "obligation",
+            "title": "Notify APRA of material unremediable control weakness within 10 business days",
+            "parts": [
+              {
+                "id": "cps234-36-statement",
+                "name": "statement",
+                "prose": "An APRA-regulated entity must notify APRA as soon as possible and no later than 10 business days after becoming aware of a material information security control weakness that it expects it will not be able to remediate in a timely manner."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "citation",
+                "value": "Prudential Standard CPS 234 Information Security, para 36"
+              },
+              {
+                "name": "obligation-paragraph",
+                "value": "36"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "1ef6927a-d55a-4413-8a2c-e5c7badca1f1",
+          "title": "Prudential Standard CPS 234 Information Security (authoritative, APRA)",
+          "rlinks": [
+            {
+              "href": "https://www.apra.gov.au/standards/cps-234",
+              "media-type": "text/html"
+            }
+          ]
+        },
+        {
+          "uuid": "1ef6927a-d55a-4413-8a2c-e5c7badca1f2",
+          "title": "Prudential Standard CPS 234 Information Security — legislation.gov.au",
+          "rlinks": [
+            {
+              "href": "https://www.legislation.gov.au/F2018L01745",
+              "media-type": "text/html"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
