@@ -11,7 +11,7 @@ Contributing:       CONTRIBUTING.md
 
 📁 DIRECTORY STRUCTURE (see README.md for the [shipped] / [planned] labels)
 
-catalogs/
+cards/
 ├── NIST/                   NIST official catalogs (reference cards)
 │   ├── SP-800-53-rev5.2.0.md   [shipped]
 │   ├── SP-800-171-rev3.md      [shipped]
@@ -90,8 +90,8 @@ HOW TO USE THIS REPOSITORY
 ================================================================================
 
 SCENARIO 1: I need to implement ISM compliance for my AU Government Agency
-└─→ Start with: catalogs/AU-NZ/Australian-ISM.md
-    Then map to: catalogs/NIST/SP-800-53-rev5.2.0.md for detailed guidance
+└─→ Start with: cards/AU-NZ/Australian-ISM.md
+    Then map to: cards/NIST/SP-800-53-rev5.2.0.md for detailed guidance
     Use metadata: au-nz-compliance-map.json for ISM ↔ NIST 800-53 mapping
 
 SCENARIO 2: I'm building a compliance tool and need OSCAL catalogs
@@ -106,7 +106,7 @@ SCENARIO 3: I need to audit an Australian fintech firm against multiple framewor
 
 SCENARIO 4: I want to add a new AU/NZ regulatory framework
 └─→ Read: CONTRIBUTING.md for submission guidelines
-    Create: New markdown file in catalogs/AU-NZ/
+    Create: New markdown file in cards/AU-NZ/
     Update: metadata/au-nz-compliance-map.json with new mapping
     Submit: Pull request
 
@@ -143,7 +143,7 @@ KEY FILES TO READ
 
 README.md              Full documentation + structure explanation
 QUICKSTART.md          Use-case driven getting started (3 min read)
-CONTRIBUTING.md        How to add new catalogs/frameworks
+CONTRIBUTING.md        How to add new cards/frameworks
 catalog-index.json     Machine-readable metadata (for tool integration)
 au-nz-compliance-map.json  Regulatory → framework mapping (compliance planning)
 

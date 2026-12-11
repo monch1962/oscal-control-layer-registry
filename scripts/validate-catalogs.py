@@ -4,7 +4,7 @@ registry.
 
 No network dependency. Fails (exit 1) on any of:
   1. A shipped index entry has no real card at its cardPath.
-  2. A card tagged [shipped] under catalogs/ is missing from the index.
+  2. A card tagged [shipped] under cards/ is missing from the index.
   3. Duplicate catalog ids.
   4. A shipped card has no explicit **id:** line.
   5. A shipped card has no well-formed officialUrl.
@@ -25,7 +25,7 @@ import sys
 import urllib.parse
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CATALOGS_DIR = os.path.join(REPO_ROOT, "catalogs")
+CARDS_DIR = os.path.join(REPO_ROOT, "cards")
 INDEX_PATH = os.path.join(REPO_ROOT, "metadata", "catalog-index.json")
 GENERATOR = os.path.join(REPO_ROOT, "scripts", "generate-index.py")
 
@@ -74,7 +74,7 @@ def main() -> int:
             problems.append("entry %s is Official OSCAL but has no OSCAL url" % c["id"])
 
     # 2. every shipped card appears in the index
-    for root, _dirs, files in os.walk(CATALOGS_DIR):
+    for root, _dirs, files in os.walk(CARDS_DIR):
         for fn in files:
             if not fn.endswith(".md"):
                 continue

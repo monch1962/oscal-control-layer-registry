@@ -5,12 +5,12 @@
 ### I need to implement compliance for my Australian Government Agency
 
 1. **Start with Australian ISM:**
-   - Read: `catalogs/AU-NZ/Australian-ISM.md`
+   - Read: `cards/AU-NZ/Australian-ISM.md`
    - Required: All ISM controls (mandatory)
    - Priority: ASD Essential Eight (top 8 mitigations)
 
 2. **Map to NIST for detailed guidance:**
-   - Read: `catalogs/NIST/SP-800-53-rev5.2.0.md`
+   - Read: `cards/NIST/SP-800-53-rev5.2.0.md`
    - Use: Check `metadata/au-nz-compliance-map.json` for direct ISM ↔ NIST 800-53 mapping
 
 3. **Tools:**
@@ -23,11 +23,11 @@
 ### I need to implement compliance for my Australian fintech firm
 
 1. **Start with PCI DSS (if handling card payments):**
-   - Read: `catalogs/Fintech/PCI-DSS-v4.0.1.md`
+   - Read: `cards/Fintech/PCI-DSS-v4.0.1.md`
    - Required: All 12 PCI DSS requirements
 
 2. **Add GLBA Safeguards (if US customers):**
-   - Read: `catalogs/Fintech/GLBA-Safeguards-Rule.md`
+   - Read: `cards/Fintech/GLBA-Safeguards-Rule.md`
    - Required: If processing US financial data
    - Cross-ref: GLBA ≈ Australian Privacy Act in many aspects
 
@@ -56,12 +56,12 @@
 ### I need to implement compliance for my New Zealand Government Agency
 
 1. **Start with New Zealand ISM:**
-   - Read: `catalogs/AU-NZ/NZ-ISM.md` (placeholder; see ism.govt.nz for official)
+   - Read: `cards/AU-NZ/NZ-ISM.md` (placeholder; see ism.govt.nz for official)
    - Required: NZ ISM controls
    - Equivalent: Largely aligns with NIST 800-53
 
 2. **If serving AU customers or parent:**
-   - Cross-ref: Australian ISM (see `catalogs/AU-NZ/Australian-ISM.md`)
+   - Cross-ref: Australian ISM (see `cards/AU-NZ/Australian-ISM.md`)
 
 3. **Tools:**
    - GovReady-Q
@@ -88,7 +88,7 @@
 ### I want to add AU/NZ catalogs to my compliance platform
 
 1. **Get the reference cards and index:**
-   - Cards (with official source URLs + honest OSCAL status): `catalogs/`
+   - Cards (with official source URLs + honest OSCAL status): `cards/`
    - Machine-readable index (marks shipped vs planned): `metadata/catalog-index.json`
 
 2. **Download official OSCAL catalogs from the authority (the registry is links/framing, not a mirror):**
@@ -105,7 +105,7 @@
 
 3. **For AU ISM:**
    - No official OSCAL catalog from ASD
-   - Use this registry's `catalogs/AU-NZ/NIST-to-AU-ISM.md` cross-reference (vendor/analyst-maintained, labelled as such — not regulator-endorsed)
+   - Use this registry's `cards/AU-NZ/NIST-to-AU-ISM.md` cross-reference (vendor/analyst-maintained, labelled as such — not regulator-endorsed)
    - Be aware the source for AU-framework OSCAL itself does not exist yet
 
 4. **Validate internal consistency (offline):**
@@ -121,12 +121,12 @@
 1. **Check the compliance mapping:**
    - File: `metadata/au-nz-compliance-map.json`
    - Find the organization's regulatory requirements
-   - See which catalogs/frameworks apply
+   - See which cards/frameworks apply
 
 2. **Map audit findings to multiple frameworks simultaneously:**
    - Example: "Network segmentation" audit finding
    - Check: Does it apply to ISM? NIST 800-53? PCI DSS? ISO 27001?
-   - File: `catalogs/NIST/SP-800-53-rev5.2.0.md` (SC family controls)
+   - File: `cards/NIST/SP-800-53-rev5.2.0.md` (SC family controls)
    - Use cross-references to cite same finding against multiple frameworks
 
 3. **Recommended approach:**
@@ -143,7 +143,7 @@ The status of each entry (shipped vs planned) is the source of truth; see
 
 ```
 oscal-control-layer-registry/
-├── catalogs/
+├── cards/
 │   ├── NIST/                  ← NIST official catalogs [shipped]
 │   ├── AU-NZ/                 ← Australian & NZ frameworks [shipped]
 │   ├── Fintech/               ← PCI DSS, GLBA, ISO [shipped]
@@ -171,9 +171,9 @@ oscal-control-layer-registry/
 
 | Use Case | Read This First |
 |----------|---|
-| AU Government compliance | `catalogs/AU-NZ/Australian-ISM.md` |
+| AU Government compliance | `cards/AU-NZ/Australian-ISM.md` |
 | AU Fintech compliance | `metadata/au-nz-compliance-map.json` (lookup "PCI DSS") |
-| NZ Government compliance | `catalogs/AU-NZ/NZ-ISM.md` |
+| NZ Government compliance | `cards/AU-NZ/NZ-ISM.md` |
 | Multi-framework mapping | `metadata/au-nz-compliance-map.json` |
 | Tool integration | `metadata/catalog-index.json` |
 | Catalog accuracy check | `metadata/sources.json` |
