@@ -14,6 +14,8 @@ adapts them.
 | `energy-sp-2.profile.oscal.json` | **Enhanced** composite (SOCI + CIRMP + AESCSF v2 SP2) — s.4A(1) / SoNS asset | CIRMP enhanced (13) + AESCSF v2 SP2 (275) |
 | `resolved/energy-sp-1.resolved-catalog.oscal.json` | The flat control set **re-exported as a valid OSCAL Catalog** (a resolved profile is canonically a resolved-profile Catalog) | 129 controls / 44 groups |
 | `resolved/energy-sp-2.resolved-catalog.oscal.json` | Same, for the enhanced composite | 288 controls / 53 groups |
+| `e4eit-<domain>.profile.oscal.json` ×8 | ASD Essentials for Enterprise IT — one **official** ASC-shipped domain profile per E4EIT domain | 37/27/37/9/35/35/20/12 actions selected |
+| `resolved/e4eit-<domain>.resolved-catalog.oscal.json` ×8 | The E4EIT domain baselines flattened into OSCAL Catalog form | matches the profile above |
 
 The `.profile.oscal.json` files are **NIST-valid OSCAL Profiles**; the
 `resolved/` files are **NIST-valid OSCAL Catalogs** — both are schema-gated by
@@ -42,7 +44,8 @@ catalogue by the CI gate (`scripts/validate-profiles.py`).
 
 ## Provenance / honesty
 
-- **Unofficial and analyst-maintained.** No Australian government body (ASD,
+- **E4EIT domain profiles are official ASD/ACSC OSCAL**, vendored as-shipped (v2026.10.15). Their only modification is the import `href`, rewritten from ASD's `#uuid` fragment to the in-repo catalog path (`../oscal/e4eit.catalog.oscal.json`) by `scripts/remap-e4eit-profiles.py` so the CI gate resolves them here. Re-derive with that script; don't hand-edit.
+- **The energy-supplier profiles are unofficial and analyst-maintained.** No Australian government body (ASD,
   ACSC, Home Affairs, AEMO) has reviewed, published or endorsed these profiles
   or the crosswalk. `status: unofficial` / `maintainer: analyst-maintained` is
   set on every profile's metadata.

@@ -52,7 +52,7 @@ Note: the mirrors' metadata title field reads "Assessment evidence guide for ent
 
 The vendored catalog is **official, regulator-shipped OSCAL** — this card does not restate the honest-status caveat other AU cards need. It is vendored as-shipped (sha256-pinned) and validated by the pinned NIST catalog schema gate.
 
-The 8 domain profiles and 8 resolved catalogs shipped upstream in the same release are not yet vendored in this repository; if you need a domain-scoped baseline (e.g. identity-services: 35 actions), they are available at the official artifacts URL or the ACSC mirror.
+The 8 domain profiles and 8 resolved catalogs from the same release are also vendored here (`profiles/e4eit-<domain>.profile.oscal.json` and `profiles/resolved/e4eit-<domain>.resolved-catalog.oscal.json`). Each profile imports the E4EIT catalog and selects just that domain's actions (37/27/37/9/35/35/20/12 controls for boundary-services / business-systems / critical-processes-and-services / governance-and-culture / identity-services / privileged-environments / user-devices / visibility-and-response); the resolved catalogs are those selections flattened. The import href was remapped from ASD's `#uuid` fragment to the in-repo catalog path (`../oscal/e4eit.catalog.oscal.json`) via `scripts/remap-e4eit-profiles.py` — re-derive, don't hand-edit.
 
 ---
 

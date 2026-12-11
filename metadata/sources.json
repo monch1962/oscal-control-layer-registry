@@ -106,7 +106,7 @@
         "verificationMethod": "Authoritative ACSC GitHub mirror of the official release artifacts",
         "lastVerified": "2026-12-10"
       },
-      "note": "REGULATOR-published OSCAL exists for E4EIT (unlike most AU frameworks): ASD ships the catalog, eight domain profiles, eight resolved catalogs and a mapping collection (E4EIT to ISM, Essential Eight, NIST CSF 2.0, SP 800-171 r3 and AESCSF, all intersects-with) at version 2026.10.15. This repository vendors the catalog only (oscal/e4eit.catalog.oscal.json); the domain profiles and resolved catalogs are upstream in the ACSC mirror."
+      "note": "REGULATOR-published OSCAL exists for E4EIT (unlike most AU frameworks): ASD ships the catalog, eight domain profiles, eight resolved catalogs and a mapping collection (E4EIT to ISM, Essential Eight, NIST CSF 2.0, SP 800-171 r3 and AESCSF, all intersects-with) at version 2026.10.15. This repository vendors the catalog (oscal/e4eit.catalog.oscal.json) plus the eight domain profiles (profiles/e4eit-*.profile.oscal.json, import href remapped from ASD fragment to the in-repo catalog) and their resolved catalogs (profiles/resolved/e4eit-*.resolved-catalog.oscal.json). The mapping collection remains upstream in the ACSC mirror."
     },
     {
       "catalogId": "fedramp-baselines",

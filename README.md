@@ -131,9 +131,26 @@ supplier bound by SOCI + CIRMP + AESCSF at once:
 - `profiles/energy-sp-2.profile.oscal.json` — CIRMP enhanced (13) + AESCSF v2 SP2 (275) — s.4A(1) / SoNS asset.
 - `profiles/resolved/energy-sp-1.resolved-catalog.oscal.json` / `energy-sp-2.resolved-catalog.oscal.json` — the flat control sets re-exported as **valid OSCAL Catalogs** (a resolved profile is canonically a resolved-profile Catalog). Validated by `validate-oscal.py`.
 
-Profiles are vendored in-repo (not linked), `alter` directives attach the
-analyst CIRMP→AESCSF crosswalk (`oscal/aescsf-cirmp-crosswalk.py`), and both
-are unofficial / analyst-maintained. A reference card
+Also vendored are the **E4EIT domain profiles** — the official ASD Essentials
+for Enterprise IT per-domain selections, from the same v2026.10.15 OSCAL release
+as the vendored catalog:
+
+- `profiles/e4eit-<domain>.profile.oscal.json` (×8) — one profile per E4EIT
+  domain, each importing the E4EIT catalog and selecting that domain's actions
+  (37/27/37/9/35/35/20/12 for boundary-services / business-systems /
+  critical-processes-and-services / governance-and-culture / identity-services /
+  privileged-environments / user-devices / visibility-and-response).
+- `profiles/resolved/e4eit-<domain>.resolved-catalog.oscal.json` (×8) — those
+  selections flattened into valid OSCAL Catalogs.
+- Their import hrefs are remapped from ASD's `#uuid` fragments to the in-repo
+  catalog path (`../oscal/e4eit.catalog.oscal.json`) by
+  `scripts/remap-e4eit-profiles.py`; the profiles are otherwise as-shipped and
+  **official** (the energy-supplier profiles below remain analyst-maintained).
+
+The energy-supplier profiles are vendored in-repo (not linked), `alter`
+directives attach the analyst CIRMP→AESCSF crosswalk
+(`oscal/aescsf-cirmp-crosswalk.py`), and both are unofficial /
+analyst-maintained. A reference card
 (`cards/profiles/Energy-Supplier-Profiles.md`) describes them and surfaces
 them in `catalog-index.json` as `type: profile`. Full provenance in
 `profiles/README.md`.
