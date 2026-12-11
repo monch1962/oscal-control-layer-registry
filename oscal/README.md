@@ -10,6 +10,7 @@ framework); this is the machine-readable content those cards point to.
 | `e4eit.catalog.oscal.json` | ASD Essentials for Enterprise IT (E4EIT) v2026.10.15 | **Official** ASD OSCAL — vendored as-shipped (see card `cards/catalogs/AU-NZ/E4EIT.md`; sha256 `29b602fb…`) |
 | `kubernetes-hardening.catalog.oscal.json` | CIS Kubernetes Benchmark v2.0.0 (131 controls) | analyst-maintained rendering, unofficial (CIS retains copyright) |
 | `linux-hardening.catalog.oscal.json` | CIS Distribution-Independent Linux 2.0.0 (353 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source linux-bench Apache-2.0) |
+| `cloud-hardening.catalog.oscal.json` | CIS Amazon Web Services Foundations v7.1.0 (94 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source Prowler Apache-2.0) |
 | `windows-server-hardening.catalog.oscal.json` | CIS Microsoft Windows Server 2022 (444 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source ansible-lockdown MIT) |
 | `cirmp-rules.catalog.oscal.json` | CIRMP Rules 2023 (LIN 23/006) obligations | analyst-maintained, unofficial |
 | `soci-act.catalog.oscal.json` | SOCI Act 2018 cyber / risk-management obligations | analyst-maintained, unofficial |
