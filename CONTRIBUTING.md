@@ -12,17 +12,23 @@ This repository is a curated, vendor-neutral registry of NIST OSCAL catalogs and
 
 ### Adding a New Catalog
 
-1. **Create a markdown file** in the appropriate directory:
-   - `catalogs/NIST/` for official NIST catalogs
-   - `catalogs/AU-NZ/` for Australian/NZ frameworks
-   - `catalogs/Fintech/` for fintech-specific frameworks
-   - `catalogs/Government/` for government/regulatory frameworks
-   - `catalogs/Community/` for community or international standards
+1. **Create a markdown file (the reference card)** in the appropriate directory of `cards/`:
+   - `cards/NIST/` for official NIST catalogs
+   - `cards/AU-NZ/` for Australian/NZ frameworks
+   - `cards/Fintech/` for fintech-specific frameworks
+   - `cards/Government/` for government/regulatory frameworks (and profile/card sets)
+   - `cards/Community/` for community or international standards
+   - `cards/` is the home for **every** reference card, whatever artifact it
+     describes (catalogue, profile, component, …). OSCAL *content* lives in its
+     own typed dir (`oscal/`, `profiles/`); the describing card lives here, so
+     all cards stay in one browseable root. Give the card a `**Type:**` field
+     (`catalog`, `profile`, …) so the index distinguishes it (default `catalog`).
 
 2. **Follow the template:**
    ```markdown
    # [Catalog Name]
 
+   **Type:** [catalog | profile | component]
    **Version:** [version]
    **Published:** [YYYY-MM-DD]
    **Authority:** [official source]
@@ -64,10 +70,10 @@ This repository is a curated, vendor-neutral registry of NIST OSCAL catalogs and
    - If the catalog maps to regulatory requirements, add an entry to `metadata/au-nz-compliance-map.json`, marking any coverage percentage as `[illustrative]` (a planning estimate, never a regulator-verified figure).
 
 4. **Keep it honest (mandatory):**
-   - A catalog entry is a **reference card** describing the framework and linking to official sources. It never asserts an OSCAL publication exists for a framework whose authority has not published one.
+   - A reference card describes the framework/artifact and links to official sources. It never asserts an OSCAL publication exists for a framework whose authority has not published one.
    - State the real `OSCAL Status` (official OSCAL / vendor mapping / not yet OSCAL) for the source — do not fabricate a control list or an OSCAL form for a framework that lacks one.
    - Cite the official URL; do not hand-write a control inventory from memory.
-   - After adding the card, run `python scripts/validate-catalogs.py` and `python scripts/generate-index.py` so the files, index and source links stay consistent.
+   - After adding the card, run `python scripts/generate-index.py`, `python scripts/validate-catalogs.py`, and (if you vendored OSCAL content) `python scripts/validate-oscal.py` and `python scripts/validate-profiles.py` so the files, index and source links stay consistent.
 
 5. **Submit a pull request** with:
    - Description of the catalog (what is it, why it matters)

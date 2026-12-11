@@ -13,7 +13,7 @@ Two distinct halves live in this repository, and it is worth telling them apart 
 
 Every claim in this registry carries a status so the README cannot over-claim:
 
-- **`[shipped]`** — the reference card exists under `catalogs/` and the metadata indexes it. You can read it today.
+- **`[shipped]`** — the reference card exists under `cards/` and the metadata indexes it. You can read it today.
 - **`[indexed, planned]`** — the framework matters enough to track, but the card is not curated yet. Planned catalogs are listed in this README's tree only; `metadata/catalog-index.json` contains *only* shipped cards, because the index is a projection of what actually exists. Tooling sees intent in the README, and reality in the index.
 - **`[illustrative]`** — analyst narrative (e.g. a coverage percentage in the compliance map). It is an estimate for planning, not a regulator-verified figure.
 
@@ -25,7 +25,7 @@ There is no fabricated catalog content in this registry. Where a framework has n
 oscal-control-layer-registry/
 ├── README.md                          (this file)
 ├── CONTRIBUTING.md                    (how to add/update catalogs)
-├── catalogs/
+├── cards/
 │   ├── NIST/
 │   │   ├── SP-800-53-rev5.2.0.md      [shipped] official NIST controls
 │   │   ├── SP-800-171-rev3.md         [shipped] CUI requirements
@@ -49,6 +49,7 @@ oscal-control-layer-registry/
 │   │   ├── AESCSF.md                  [shipped] AU energy sector (community OSCAL)
 │   │   ├── CIRMP.md                   [shipped] AU CIRMP Rules (analyst OSCAL)
 │   │   ├── SOCI-Act.md                [shipped] AU SOCI Act (analyst OSCAL)
+│   │   ├── Energy-Supplier-Profiles.md [shipped] AU electricity-supplier composite OSCAL profiles
 │   │   └── AU-Cyber-Strategy.md       [indexed, planned]
 │   └── Community/
 │       ├── Grundschutz-Plus-Plus.md   [shipped] BSI German controls
@@ -111,6 +112,7 @@ oscal-control-layer-registry/
 - **CIRMP Rules 2023** — `[shipped]` — SOCI Act risk-management program obligations, with an analyst-maintained unofficial OSCAL catalogue.
 - **SOCI Act 2018** — `[shipped]` — critical-infrastructure security obligations, with an analyst-maintained unofficial OSCAL catalogue.
 - **AESCSF v2** — `[shipped]` — AEMO energy-sector framework, community OSCAL catalogue vendored at `oscal/aescsf-v2.catalog.json`.
+- **Energy-Supplier Profiles** — `[shipped]` — the composite OSCAL profiles modeling an Australian electricity supplier under SOCI + CIRMP + AESCSF; indexed as `type: profile`.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
 
 ### Profiles (tailoring the control layer)
@@ -126,7 +128,10 @@ supplier bound by SOCI + CIRMP + AESCSF at once:
 
 Profiles are vendored in-repo (not linked), `alter` directives attach the
 analyst CIRMP→AESCSF crosswalk (`oscal/aescsf-cirmp-crosswalk.py`), and both
-are unofficial / analyst-maintained. Full provenance in `profiles/README.md`.
+are unofficial / analyst-maintained. A reference card
+(`cards/Government/Energy-Supplier-Profiles.md`) describes them and surfaces
+them in `catalog-index.json` as `type: profile`. Full provenance in
+`profiles/README.md`.
 
 ### Community & International — `[shipped]`
 
@@ -135,7 +140,7 @@ are unofficial / analyst-maintained. Full provenance in `profiles/README.md`.
 
 ## Catalog Format
 
-Each `[shipped]` card under `catalogs/` follows the template in
+Each `[shipped]` card under `cards/` follows the template in
 `CONTRIBUTING.md`. Every card states its **OSCAL Status** honestly:
 
 - **Official OSCAL** — the authority ships an OSCAL publication (NIST, FedRAMP).
@@ -150,13 +155,13 @@ fact about the source — it is not an invitation to guess at one.
 ### For Compliance Implementers (AU/NZ Organizations)
 
 1. Find your regulatory requirement in `metadata/au-nz-compliance-map.json`.
-2. Look up the matching card in `catalogs/`.
+2. Look up the matching card in `cards/`.
 3. Follow the OSCAL source link (where an official OSCAL publication exists) for machine-readable control definitions.
 
 ### For Tool Builders
 
-- Use `metadata/catalog-index.json` to discover catalogs and their source URLs. The index contains only `[shipped]` cards — everything in it is readable today. Planned catalogs (intent only) are listed in the README, not the index, so a tool never mistakes intent for content.
-- Pull OSCAL XML/JSON from the **official** sources listed in each card.
+- Use `metadata/catalog-index.json` to discover catalogs, profiles and their source URLs. The index contains only `[shipped]` cards — everything in it is readable today; each entry carries a `type` (`catalog`, `profile`, …) so a tool can tell a catalogue from a tailoring artifact. Planned catalogs (intent only) are listed in the README, not the index, so a tool never mistakes intent for content.
+- Pull OSCAL XML/JSON from the **official** sources listed in each card, or from the vendored content under `oscal/` / `profiles/`.
 - Validate index↔file↔source consistency with `python scripts/validate-catalogs.py` (offline).
 
 ### For Auditors & Assessors
@@ -170,7 +175,7 @@ fact about the source — it is not an invitation to guess at one.
 ### Index regeneration
 
 `python scripts/generate-index.py` rebuilds `metadata/catalog-index.json`
-from the `[shipped]` cards under `catalogs/`, so the index and the tree cannot
+from the `[shipped]` cards under `cards/`, so the index and the tree cannot
 silently drift apart. It is deterministic: identical inputs produce identical
 output.
 
