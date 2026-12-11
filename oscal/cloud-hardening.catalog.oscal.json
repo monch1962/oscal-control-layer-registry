@@ -292,8 +292,8 @@
             ]
           },
           {
-            "id": "cis-2.2",
-            "title": "Maintain current AWS account contact details",
+            "id": "cis-2-controls",
+            "title": "Identity and Access Management — controls",
             "controls": [
               {
                 "id": "cis-2.2",
@@ -334,13 +334,7 @@
                     "value": "account_maintain_current_contact_details"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.3",
-            "title": "Ensure security contact information is registered",
-            "controls": [
+              },
               {
                 "id": "cis-2.3",
                 "title": "Ensure security contact information is registered",
@@ -380,13 +374,7 @@
                     "value": "account_security_contact_information_is_registered"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.4",
-            "title": "Ensure no 'root' user account access key exists",
-            "controls": [
+              },
               {
                 "id": "cis-2.4",
                 "title": "Ensure no 'root' user account access key exists",
@@ -426,13 +414,7 @@
                     "value": "iam_no_root_access_key"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.5",
-            "title": "Ensure MFA is enabled for the 'root' user account",
-            "controls": [
+              },
               {
                 "id": "cis-2.5",
                 "title": "Ensure MFA is enabled for the 'root' user account",
@@ -472,13 +454,7 @@
                     "value": "iam_root_mfa_enabled"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.6",
-            "title": "Ensure hardware MFA is enabled for the 'root' user account",
-            "controls": [
+              },
               {
                 "id": "cis-2.6",
                 "title": "Ensure hardware MFA is enabled for the 'root' user account",
@@ -518,13 +494,7 @@
                     "value": "iam_root_hardware_mfa_enabled"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.7",
-            "title": "Eliminate use of the 'root' user for administrative and daily tasks",
-            "controls": [
+              },
               {
                 "id": "cis-2.7",
                 "title": "Eliminate use of the 'root' user for administrative and daily tasks",
@@ -564,13 +534,7 @@
                     "value": "iam_avoid_root_usage"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.8",
-            "title": "Ensure IAM password policy requires minimum length of 14 or greater",
-            "controls": [
+              },
               {
                 "id": "cis-2.8",
                 "title": "Ensure IAM password policy requires minimum length of 14 or greater",
@@ -610,13 +574,7 @@
                     "value": "iam_password_policy_minimum_length_14"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.9",
-            "title": "Ensure IAM password policy prevents password reuse",
-            "controls": [
+              },
               {
                 "id": "cis-2.9",
                 "title": "Ensure IAM password policy prevents password reuse",
@@ -656,13 +614,7 @@
                     "value": "iam_password_policy_reuse_24"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.10",
-            "title": "Ensure multi-factor authentication (MFA) is enabled for all IAM users that have a console password",
-            "controls": [
+              },
               {
                 "id": "cis-2.10",
                 "title": "Ensure multi-factor authentication (MFA) is enabled for all IAM users that have a console password",
@@ -702,13 +654,7 @@
                     "value": "iam_user_mfa_enabled_console_access"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.11",
-            "title": "Ensure credentials unused for 45 days or more are disabled",
-            "controls": [
+              },
               {
                 "id": "cis-2.11",
                 "title": "Ensure credentials unused for 45 days or more are disabled",
@@ -748,13 +694,7 @@
                     "value": "iam_user_accesskey_unused,iam_user_console_access_unused"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.12",
-            "title": "Ensure access keys are rotated every 90 days or less",
-            "controls": [
+              },
               {
                 "id": "cis-2.12",
                 "title": "Ensure access keys are rotated every 90 days or less",
@@ -794,13 +734,7 @@
                     "value": "iam_rotate_access_key_90_days"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.13",
-            "title": "Ensure IAM users receive permissions only through groups",
-            "controls": [
+              },
               {
                 "id": "cis-2.13",
                 "title": "Ensure IAM users receive permissions only through groups",
@@ -840,13 +774,7 @@
                     "value": "iam_policy_attached_only_to_group_or_roles"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.14",
-            "title": "Ensure IAM policies that allow full \"*:*\" administrative privileges are not attached",
-            "controls": [
+              },
               {
                 "id": "cis-2.14",
                 "title": "Ensure IAM policies that allow full \"*:*\" administrative privileges are not attached",
@@ -886,13 +814,7 @@
                     "value": "iam_aws_attached_policy_no_administrative_privileges,iam_customer_attached_policy_no_administrative_privileges"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.15",
-            "title": "Ensure a support role has been created to manage incidents with AWS Support",
-            "controls": [
+              },
               {
                 "id": "cis-2.15",
                 "title": "Ensure a support role has been created to manage incidents with AWS Support",
@@ -932,13 +854,7 @@
                     "value": "iam_support_role_created"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.16",
-            "title": "Ensure IAM instance roles are used for AWS resource access from instances",
-            "controls": [
+              },
               {
                 "id": "cis-2.16",
                 "title": "Ensure IAM instance roles are used for AWS resource access from instances",
@@ -978,13 +894,7 @@
                     "value": "ec2_instance_profile_attached"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.17",
-            "title": "Ensure that all expired SSL/TLS certificates stored in AWS IAM are removed",
-            "controls": [
+              },
               {
                 "id": "cis-2.17",
                 "title": "Ensure that all expired SSL/TLS certificates stored in AWS IAM are removed",
@@ -1024,13 +934,7 @@
                     "value": "iam_no_expired_server_certificates_stored"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.18",
-            "title": "Ensure that IAM External Access Analyzer is enabled for all regions",
-            "controls": [
+              },
               {
                 "id": "cis-2.18",
                 "title": "Ensure that IAM External Access Analyzer is enabled for all regions",
@@ -1070,13 +974,7 @@
                     "value": "accessanalyzer_enabled"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.19",
-            "title": "Ensure IAM users are managed centrally via identity federation or AWS Organizations for multi-account environments",
-            "controls": [
+              },
               {
                 "id": "cis-2.19",
                 "title": "Ensure IAM users are managed centrally via identity federation or AWS Organizations for multi-account environments",
@@ -1116,13 +1014,7 @@
                     "value": "iam_check_saml_providers_sts"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.20",
-            "title": "Ensure access to AWSCloudShellFullAccess is restricted",
-            "controls": [
+              },
               {
                 "id": "cis-2.20",
                 "title": "Ensure access to AWSCloudShellFullAccess is restricted",
@@ -1162,13 +1054,7 @@
                     "value": "iam_policy_cloudshell_admin_not_attached"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-2.21",
-            "title": "Ensure AWS resource policies do not allow unrestricted access using \"Principal\": \"*\"",
-            "controls": [
+              },
               {
                 "id": "cis-2.21",
                 "title": "Ensure AWS resource policies do not allow unrestricted access using \"Principal\": \"*\"",
@@ -2816,8 +2702,8 @@
             ]
           },
           {
-            "id": "cis-6.2",
-            "title": "Ensure no Network ACLs allow ingress from 0.0.0.0/0 to remote server administration ports",
+            "id": "cis-6-controls",
+            "title": "Networking — controls",
             "controls": [
               {
                 "id": "cis-6.2",
@@ -2858,13 +2744,7 @@
                     "value": "ec2_networkacl_allow_ingress_any_port,ec2_networkacl_allow_ingress_tcp_port_22,ec2_networkacl_allow_ingress_tcp_port_3389"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-6.3",
-            "title": "Ensure no security groups allow ingress from 0.0.0.0/0 to remote server administration ports",
-            "controls": [
+              },
               {
                 "id": "cis-6.3",
                 "title": "Ensure no security groups allow ingress from 0.0.0.0/0 to remote server administration ports",
@@ -2904,13 +2784,7 @@
                     "value": "ec2_securitygroup_allow_ingress_from_internet_to_all_ports,ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_22,ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_3389"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-6.4",
-            "title": "Ensure no security groups allow ingress from ::/0 to remote server administration ports",
-            "controls": [
+              },
               {
                 "id": "cis-6.4",
                 "title": "Ensure no security groups allow ingress from ::/0 to remote server administration ports",
@@ -2950,13 +2824,7 @@
                     "value": "ec2_securitygroup_allow_ingress_from_internet_to_all_ports,ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_22,ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_3389"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-6.5",
-            "title": "Ensure the default security group of every VPC restricts all traffic",
-            "controls": [
+              },
               {
                 "id": "cis-6.5",
                 "title": "Ensure the default security group of every VPC restricts all traffic",
@@ -2996,13 +2864,7 @@
                     "value": "ec2_securitygroup_default_restrict_traffic"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-6.6",
-            "title": "Ensure routing tables for VPC peering are \"least access\"",
-            "controls": [
+              },
               {
                 "id": "cis-6.6",
                 "title": "Ensure routing tables for VPC peering are \"least access\"",
@@ -3042,13 +2904,7 @@
                     "value": "vpc_peering_routing_tables_with_least_privilege"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-6.7",
-            "title": "Ensure that the EC2 Metadata Service only allows IMDSv2",
-            "controls": [
+              },
               {
                 "id": "cis-6.7",
                 "title": "Ensure that the EC2 Metadata Service only allows IMDSv2",
@@ -3088,13 +2944,7 @@
                     "value": "ec2_instance_imdsv2_enabled"
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "id": "cis-6.8",
-            "title": "Ensure VPC Endpoints are used for access to AWS Services",
-            "controls": [
+              },
               {
                 "id": "cis-6.8",
                 "title": "Ensure VPC Endpoints are used for access to AWS Services",

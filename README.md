@@ -60,6 +60,8 @@ oscal-control-layer-registry/
 │   │       ├── CIS-Controls.md          [shipped] Center for Internet Security
 │   │       ├── Kubernetes-CIS-Hardening.md [shipped] CIS Kubernetes Benchmark v2.0.0 (rendered OSCAL)
 │   │       ├── Cloud-CIS-Hardening.md [shipped] CIS AWS Foundations v7.1.0 (rendered OSCAL, 94 controls, Apache-2.0 Prowler source)
+│   │       ├── Google-Cloud-CIS-Hardening.md [shipped] CIS GCP Foundations v5.0.1 (rendered OSCAL, 93 controls, Apache-2.0 Prowler source)
+│   │       ├── Microsoft-Azure-CIS-Hardening.md [shipped] CIS Azure Foundations v6.0.0 (rendered OSCAL, 127 controls, Apache-2.0 Prowler source)
 │   │       ├── Linux-Server-CIS-Hardening.md   [shipped] CIS Dist-Independent Linux 2.0.0 (rendered OSCAL, 353 controls)
 │   │       ├── Linux-Workstation-CIS-Hardening.md [indexed, planned] no distinct CIS Linux desktop benchmark exists
 │   │       ├── Windows-Server-CIS-Hardening.md  [shipped] CIS Windows Server 2022 (rendered OSCAL, 444 controls)
@@ -80,6 +82,8 @@ oscal-control-layer-registry/
 │   ├── kubernetes-hardening.catalog.oscal.json [shipped] CIS Kubernetes Benchmark v2.0.0 (rendered)
 │   ├── linux-hardening.catalog.oscal.json [shipped] CIS Distribution-Independent Linux 2.0.0 (rendered, 353 controls)
 │   ├── cloud-hardening.catalog.oscal.json [shipped] CIS AWS Foundations v7.1.0 (rendered, 94 controls, Apache-2.0 Prowler source)
+│   ├── gcp-hardening.catalog.oscal.json   [shipped] CIS GCP Foundations v5.0.1 (rendered, 93 controls, Apache-2.0 Prowler source)
+│   ├── azure-hardening.catalog.oscal.json [shipped] CIS Azure Foundations v6.0.0 (rendered, 127 controls, Apache-2.0 Prowler source)
 │   ├── windows-server-hardening.catalog.oscal.json [shipped] CIS Windows Server 2022 (rendered, 444 controls)
 │   ├── cps-234.catalog.oscal.json          [shipped] APRA CPS 234 Information Security (analyst OSCAL, 24 controls)
 │   ├── cps-230.catalog.oscal.json          [shipped] APRA CPS 230 Operational Risk (analyst OSCAL, 51 controls)
@@ -95,6 +99,8 @@ oscal-control-layer-registry/
 │   ├── linux-hardening/cis-2.0/      vendored linux-bench 2.0.0 source for the CIS Linux catalog
 │   ├── windows-server-hardening/cis-2022/  vendored ansible-lockdown Windows-2022-CIS source
 │   ├── cloud-hardening/prowler-cis-7.0/   vendored Prowler cis_7.0_aws.json for the CIS AWS catalog
+│   ├── cloud-hardening/prowler-cis-gcp-5.0/   vendored Prowler cis_5.0_gcp.json for the CIS GCP catalog
+│   ├── cloud-hardening/prowler-cis-azure-6.0/ vendored Prowler cis_6.0_azure.json for the CIS Azure catalog
 │   ├── apra-hardening/              analyst paraphrase source + pinned PDFs for APRA CPS 234/230
 │   └── privacy-act/                 pinned FRL statutory XHTML (Comp No. 104) + ADM additions pin for the APPs catalog
 ├── schemas/
@@ -111,6 +117,7 @@ oscal-control-layer-registry/
     ├── generate-linux-hardening-catalog.py     rebuild the CIS Linux catalog from vendored data
     ├── generate-windows-server-hardening-catalog.py  rebuild the CIS Windows Server catalog from vendored data
     ├── generate-cloud-hardening-catalog.py     rebuild the CIS AWS Foundations catalog from vendored data
+    ├── generate-cloud-hardening-gcp-azure-catalogs.py  rebuild the CIS GCP / Azure Foundations catalogs from vendored data
     ├── generate-apra-hardening-catalogs.py     rebuild the APRA CPS 234 / CPS 230 catalogs from analyst source
     └── generate-privacy-act-catalog.py     rebuild the Privacy Act APPs catalog from pinned statutory source
 ```
@@ -192,6 +199,8 @@ them in `catalog-index.json` as `type: profile`. Full provenance in
 
 - **CIS Kubernetes Benchmark v2.0.0** — the full 131-control hardening catalogue rendered as OSCAL (`oscal/kubernetes-hardening.catalog.oscal.json`), generated deterministically from kube-bench's cis-2.0 encoding.
 - **CIS Amazon Web Services Foundations Benchmark v7.1.0** — the full 94-control AWS cloud-hardening catalogue rendered as OSCAL (`oscal/cloud-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_7.0_aws.json` encoding.
+- **CIS Google Cloud Platform Foundations Benchmark v5.0.1** — the 93-control GCP cloud-hardening catalogue rendered as OSCAL (`oscal/gcp-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_5.0_gcp.json`.
+- **CIS Microsoft Azure Foundations Benchmark v6.0.0** — the 127-control Azure cloud-hardening catalogue rendered as OSCAL (`oscal/azure-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_6.0_azure.json`.
 - **CIS Distribution-Independent Linux Benchmark 2.0.0** — the full 353-control Linux server-hardening catalogue rendered as OSCAL (`oscal/linux-hardening.catalog.oscal.json`), generated from linux-bench's Apache-2.0 `cfg/2.0.0` encoding. No distinct CIS Linux-workstation benchmark exists; this is the baseline for both roles.
 - **CIS Microsoft Windows Server 2022 Benchmark** — the full 444-control Windows server-hardening catalogue rendered as OSCAL (`oscal/windows-server-hardening.catalog.oscal.json`), generated from the MIT-licensed ansible-lockdown `Windows-2022-CIS` encoding.
 - **Windows 11 workstation hardening** — `[indexed, planned]`: no redistributable machine-readable CIS source exists (paid CIS-CAT); OSCAL rendering is not yet vendorable. Tracked as the card `Windows-Workstation-CIS-Hardening.md`.

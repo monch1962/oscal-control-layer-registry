@@ -93,6 +93,29 @@
       }
     },
     {
+      "catalogId": "azure-hardening",
+      "name": "CIS Microsoft Azure Foundations Benchmark v6.0.0",
+      "officialSource": {
+        "url": "https://www.cisecurity.org/benchmark/",
+        "organization": "Center for Internet Security",
+        "verificationMethod": "Microsoft Azure Foundations v6.0.0",
+        "lastVerified": "2026-12-11"
+      },
+      "oscalSource": {
+        "url": "./oscal/azure-hardening.catalog.oscal.json",
+        "format": "JSON (unofficial analyst-maintained OSCAL rendering) — generated in this repo",
+        "verificationMethod": "Generator parses vendored Prowler JSON (Apache-2.0) deterministically; validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-11"
+      },
+      "machineReadableArtifact": {
+        "url": "https://github.com/prowler-cloud/prowler/blob/5.54.0/prowler/compliance/azure/cis_6.0_azure.json",
+        "format": "JSON (Prowler Apache-2.0 framework file)",
+        "verificationMethod": "CIS text is CIS-copyright; structure vendored under Prowler Apache-2.0 @ tag 5.54.0 (pinned commit dc8ad4a). SOURCES.sha256 pins the file.",
+        "lastVerified": "2026-12-11"
+      },
+      "note": "Unofficial analyst-maintained OSCAL rendering of CIS Microsoft Azure Foundations v6.0.0 for hardening planning/scoping. Not CIS-verified, does not certify compliance."
+    },
+    {
       "catalogId": "cirmp",
       "name": "CIRMP (Critical Infrastructure Risk Management Program, SOCI Act)",
       "officialSource": {
@@ -192,6 +215,29 @@
         "verificationMethod": "GitHub GSA official repo",
         "lastVerified": "2026-12-10"
       }
+    },
+    {
+      "catalogId": "gcp-hardening",
+      "name": "CIS Google Cloud Platform Foundations Benchmark v5.0.1",
+      "officialSource": {
+        "url": "https://www.cisecurity.org/benchmark/",
+        "organization": "Center for Internet Security",
+        "verificationMethod": "Google Cloud Platform Foundations v5.0.1",
+        "lastVerified": "2026-12-11"
+      },
+      "oscalSource": {
+        "url": "./oscal/gcp-hardening.catalog.oscal.json",
+        "format": "JSON (unofficial analyst-maintained OSCAL rendering) — generated in this repo",
+        "verificationMethod": "Generator parses vendored Prowler JSON (Apache-2.0) deterministically; validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-11"
+      },
+      "machineReadableArtifact": {
+        "url": "https://github.com/prowler-cloud/prowler/blob/5.54.0/prowler/compliance/gcp/cis_5.0_gcp.json",
+        "format": "JSON (Prowler Apache-2.0 framework file)",
+        "verificationMethod": "CIS text is CIS-copyright; structure vendored under Prowler Apache-2.0 @ tag 5.54.0 (pinned commit dc8ad4a). SOURCES.sha256 pins the file.",
+        "lastVerified": "2026-12-11"
+      },
+      "note": "Unofficial analyst-maintained OSCAL rendering of CIS Google Cloud Platform Foundations v5.0.1 for hardening planning/scoping. Not CIS-verified, does not certify compliance."
     },
     {
       "catalogId": "glba-safeguards",
