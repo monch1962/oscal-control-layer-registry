@@ -86,6 +86,29 @@
       }
     },
     {
+      "catalogId": "cloud-hardening",
+      "name": "CIS Amazon Web Services Foundations Benchmark v7.1.0 (AWS cloud hardening controls)",
+      "officialSource": {
+        "url": "https://www.cisecurity.org/benchmark/amazon_web_services",
+        "organization": "Center for Internet Security (CIS)",
+        "verificationMethod": "CIS Amazon Web Services Foundations Benchmark v7.1.0 (published ~Oct 2025-line CIS edition)",
+        "lastVerified": "2026-12-11"
+      },
+      "oscalSource": {
+        "url": "./oscal/cloud-hardening.catalog.oscal.json",
+        "format": "JSON (analyst-maintained OSCAL catalog, unofficial rendering of CIS AWS Foundations v7.1.0) — vendored in this repository",
+        "verificationMethod": "Generated deterministically from Prowler cis_7.0_aws.json (prowler-cloud/prowler v5.54.0, Apache-2.0) vendored at data/cloud-hardening/prowler-cis-7.0/ (SOURCES.sha256 pinned); 94 controls; validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-11"
+      },
+      "machineReadableArtifact": {
+        "url": "https://github.com/prowler-cloud/prowler/tree/main/prowler/compliance/aws",
+        "format": "JSON (Prowler compliance framework file, Apache-2.0)",
+        "verificationMethod": "prowler-cloud/prowler v5.54.0 / prowler/compliance/aws/cis_7.0_aws.json (CIS AWS Foundations v7.1.0)",
+        "lastVerified": "2026-12-11"
+      },
+      "note": "CIS does not publish OSCAL for the AWS Foundations benchmark (machine-readable XCCDF is gated behind paid CIS SecureSuite). This repository VENDORS an analyst-maintained, unofficial OSCAL rendering (94 controls) generated from Prowler's Apache-2.0 cis_7.0_aws.json framework file. Benchmark control text is CIS-copyright; Prowler Apache-2.0 covers the machine-readable structure/check ids. AWS Foundations v7.x is current; verify edition. For hardening planning/scoping — does not certify compliance and is not CIS-reviewed."
+    },
+    {
       "catalogId": "e4eit",
       "name": "ASD Essentials for Enterprise IT (E4EIT)",
       "officialSource": {

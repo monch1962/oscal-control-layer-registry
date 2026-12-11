@@ -124,6 +124,26 @@
       }
     },
     {
+      "id": "Cloud-CIS-Hardening",
+      "name": "CIS Amazon Web Services Foundations Benchmark v7.1.0 — Cloud Hardening Controls",
+      "type": "catalog",
+      "version": "CIS Amazon Web Services Foundations Benchmark v7.1.0 (OSCAL catalog v1.0.0)",
+      "published": "Oct 2025-line CIS edition (rendered 11 Dec 2026); Prowler framework file @ v5.54.0",
+      "authority": "Center for Internet Security (CIS)",
+      "oscalStatus": "Vendor/community OSCAL rendering — derived, unofficial rendering of the CIS benchmark (CIS has not published OSCAL; see Notes).",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/Cloud-CIS-Hardening.md",
+      "source": {
+        "officialUrl": "https://www.cisecurity.org/benchmark/amazon_web_services",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": "high",
+        "notes": ""
+      }
+    },
+    {
       "id": "E4EIT",
       "name": "ASD Essentials for Enterprise IT (E4EIT)",
       "type": "catalog",

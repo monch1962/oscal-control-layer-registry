@@ -30,7 +30,7 @@ cards/
 │   │   └── E4EIT.md              [shipped]
 │   ├── Fintech/            Payment & financial frameworks [shipped]
 │   ├── Government/         Government & regulatory frameworks (FedRAMP, CIRMP, SOCI, AESCSF shipped; AU-Cyber-Strategy planned)
-│   ├── Community/          International standards (Grundschutz++, CIS, CIS K8s, CIS Linux, CIS Win-Server benchmarks) [shipped]; CIS Win-11 planned
+│   ├── Community/          International standards (Grundschutz++, CIS, CIS K8s, CIS AWS, CIS Linux, CIS Win-Server benchmarks) [shipped]; CIS Win-11 planned
 │   └── profiles/           reference cards for OSCAL *profiles* (Energy-Supplier-Profiles [shipped])
 
 metadata/
@@ -38,9 +38,9 @@ metadata/
 ├── au-nz-compliance-map.json      Regulatory → framework mapping
 └── sources.json                   Verification sources
 
-oscal/                      Vendored OSCAL catalogs (e4eit, kubernetes-hardening, linux-hardening, windows-server-hardening, cirmp, soci, aescsf) [shipped]
+oscal/                      Vendored OSCAL catalogs (e4eit, kubernetes-hardening, linux-hardening, cloud-hardening, windows-server-hardening, cirmp, soci, aescsf) [shipped]
 profiles/                   Vendored OSCAL profiles (energy-supplier composites + E4EIT domains, + resolved/) [shipped]
-data/                       Vendored source data for generated catalogs (k8s-hardening/, linux-hardening/, windows-server-hardening/) [shipped]
+data/                       Vendored source data for generated catalogs (k8s-hardening/, linux-hardening/, cloud-hardening/, windows-server-hardening/) [shipped]
 components/                 OSCAL components (tool implementations) — PLACEHOLDER
 assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
 
@@ -54,6 +54,7 @@ assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
    - FedRAMP baselines (US federal cloud services)
    - CIS Controls (top 18 security controls)
    - CIS Kubernetes Benchmark v2.0.0 (131 hardening controls in OSCAL, vendored + generated)
+   - CIS Amazon Web Services Foundations v7.1.0 (94 AWS cloud hardening controls in OSCAL, vendored + generated)
    - CIS Distribution-Independent Linux 2.0.0 (353 Linux hardening controls in OSCAL, vendored + generated)
    - CIS Microsoft Windows Server 2022 (444 Windows Server hardening controls in OSCAL, vendored + generated)
    - Grundschutz++ (1000 German security controls in OSCAL)
@@ -183,7 +184,7 @@ REPOSITORY STATUS
 
 Initialized:   2026-12-10
 Commits:       36
-Catalogs:      26 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation are indexed-planned)
+Catalogs:      27 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation are indexed-planned)
 Size:          ~300K
 License:       CC0 (public domain reference database)
 Maintainer:    David Mitchell (Mantel Group)
