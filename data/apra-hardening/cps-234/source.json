@@ -1,0 +1,116 @@
+{
+  "source": {
+    "title": "Prudential Standard CPS 234 Information Security",
+    "authority": "Australian Prudential Regulation Authority",
+    "legislation_id": "F2018L01745",
+    "registered": "2018-12-12",
+    "commenced": "2019-07-01",
+    "crown_copyright": "Commonwealth of Australia — Australian Prudential Regulation Authority",
+    "canonical_url": "https://www.apra.gov.au/standards/cps-234",
+    "source_document": "https://www.apra.gov.au/system/files/cps_234_july_2019_for_public_release.pdf",
+    "verified_at": "2026-12-11"
+  },
+  "note": "Analyst-authored paraphrases of the operative requirements of CPS 234 (paras 13-36). These are NOT a reproduction of the standard's text: each entry restates, in plain language, the intent of the stated paragraph for hardening planning and assessment scoping. 'citation' records the paragraph; 'title' is the analyst short name; 'statement' is the analyst paraphrase; 'guidance' notes key sub-requirements or obligations. For the authoritative obligation, read the source standard at the canonical URL.",
+  "groups": [
+    {
+      "id": "13", "title": "Roles and responsibilities",
+      "controls": [
+        {"citation": "13", "title": "Board accountability for information security",
+         "statement": "The board of an APRA-regulated entity has ultimate accountability for the entity's information security and must ensure it is maintained at a level commensurate with the size and extent of threats to its information assets, supporting the entity's continued sound operation.",
+         "guidance": "For an RSE licensee the board means its board of directors or group of individual trustees; for a foreign ADI it means the senior officer outside Australia."},
+        {"citation": "14", "title": "Define information-security roles and responsibilities",
+         "statement": "An APRA-regulated entity must clearly define the information security-related roles and responsibilities of the board, senior management, governing bodies and individuals responsible for decision-making, approval, oversight, operations and other information security functions.",
+         "guidance": "Governing bodies and individuals includes committees, working groups and forums."}
+      ]
+    },
+    {
+      "id": "15", "title": "Information security capability",
+      "controls": [
+        {"citation": "15", "title": "Maintain an information security capability",
+         "statement": "An APRA-regulated entity must maintain an information security capability proportionate to the size and extent of threats to its information assets, sufficient to support the entity's continued sound operation."},
+        {"citation": "16", "title": "Assess outsourced information-security capability",
+         "statement": "Where information assets are managed by a related party or third party, the APRA-regulated entity must assess that party's information security capability, scaled to the potential consequences of an information security incident affecting those assets.",
+         "guidance": "Applies to all information assets managed by related and third parties, not only outsourced material business activities."},
+        {"citation": "17", "title": "Keep information security capability current",
+         "statement": "An APRA-regulated entity must actively maintain its information security capability in response to changes in vulnerabilities and threats, including those arising from changes to its information assets or business environment."}
+      ]
+    },
+    {
+      "id": "18", "title": "Policy framework",
+      "controls": [
+        {"citation": "18", "title": "Maintain an information security policy framework",
+         "statement": "An APRA-regulated entity must maintain an information security policy framework commensurate with its exposures to vulnerabilities and threats."},
+        {"citation": "19", "title": "Policy framework directs responsibility for information security",
+         "statement": "An APRA-regulated entity's information security policy framework must provide direction on the responsibilities of all parties who have an obligation to maintain information security.",
+         "guidance": "Parties include governing bodies and individuals with defined responsibilities, plus staff, contractors, consultants, related parties, third parties and customers."}
+      ]
+    },
+    {
+      "id": "20", "title": "Information asset identification and classification",
+      "controls": [
+        {"citation": "20", "title": "Classify information assets by criticality and sensitivity",
+         "statement": "An APRA-regulated entity must classify its information assets, including those managed by related parties and third parties, by criticality and sensitivity, reflecting the degree to which an information security incident affecting an asset could financially or non-financially affect the entity or the interests of depositors, policyholders, beneficiaries or other customers."}
+      ]
+    },
+    {
+      "id": "21", "title": "Implementation of controls",
+      "controls": [
+        {"citation": "21", "title": "Implement information security controls",
+         "statement": "An APRA-regulated entity must have information security controls protecting its information assets, including those managed by related parties and third parties, implemented in a timely manner and commensurate with: the vulnerabilities and threats to the assets; their criticality and sensitivity; the stage they are at in their life-cycle; and the potential consequences of an information security incident."},
+        {"citation": "22", "title": "Evaluate design of third-party information security controls",
+         "statement": "Where information assets are managed by a related or third party, the APRA-regulated entity must evaluate the design of that party's information security controls protecting the entity's information assets.",
+         "guidance": "Applies to all such assets, not only outsourced material business activities."}
+      ]
+    },
+    {
+      "id": "23", "title": "Incident management",
+      "controls": [
+        {"citation": "23", "title": "Detect and respond to information security incidents",
+         "statement": "An APRA-regulated entity must have robust mechanisms in place to detect and respond to information security incidents in a timely manner."},
+        {"citation": "24", "title": "Maintain information security incident response plans",
+         "statement": "An APRA-regulated entity must maintain plans to respond to information security incidents that it considers could plausibly occur (information security response plans)."},
+        {"citation": "25", "title": "Response plans cover detection to post-incident review",
+         "statement": "An APRA-regulated entity's information security response plans must cover managing all relevant stages of an incident from detection to post-incident review, and escalation and reporting of incidents to the board and other bodies and individuals responsible for incident management and oversight, as appropriate."},
+        {"citation": "26", "title": "Review and test incident response plans annually",
+         "statement": "An APRA-regulated entity must annually review and test its information security response plans to ensure they remain effective and fit-for-purpose."}
+      ]
+    },
+    {
+      "id": "27", "title": "Testing control effectiveness",
+      "controls": [
+        {"citation": "27", "title": "Systematic testing of information security controls",
+         "statement": "An APRA-regulated entity must test the effectiveness of its information security controls through a systematic testing program, with the nature and frequency of testing commensurate with: the rate at which vulnerabilities and threats change; the criticality and sensitivity of the information asset; the consequences of an information security incident; the risks of exposure to environments where the entity cannot enforce its information security policies; and the materiality and frequency of change to information assets."},
+        {"citation": "28", "title": "Assess adequacy of third-party control testing",
+         "statement": "Where information assets are managed by a related or third party and the entity relies on that party's control testing, the APRA-regulated entity must assess whether the nature and frequency of that testing is commensurate with the factors in paragraph 27.",
+         "guidance": "Applies to all such assets, not only outsourced material business activities."},
+        {"citation": "29", "title": "Escalate unremediable control deficiencies",
+         "statement": "An APRA-regulated entity must escalate and report to the board or senior management any testing results identifying information security control deficiencies that cannot be remediated in a timely manner."},
+        {"citation": "30", "title": "Testing by skilled, independent specialists",
+         "statement": "An APRA-regulated entity must ensure that testing is conducted by appropriately skilled and functionally independent specialists."},
+        {"citation": "31", "title": "Review testing program sufficiency",
+         "statement": "An APRA-regulated entity must review the sufficiency of its testing program at least annually, or when there is a material change to information assets or the business environment."}
+      ]
+    },
+    {
+      "id": "32", "title": "Internal audit",
+      "controls": [
+        {"citation": "32", "title": "Internal audit covers information security controls",
+         "statement": "An APRA-regulated entity's internal audit activities must include a review of the design and operating effectiveness of information security controls, including those maintained by related parties and third parties (information security control assurance)."},
+        {"citation": "33", "title": "Assurance by appropriately skilled personnel",
+         "statement": "An APRA-regulated entity must ensure information security control assurance is provided by personnel appropriately skilled in providing such assurance."},
+        {"citation": "34", "title": "Internal audit assesses third-party assurance",
+         "statement": "An APRA-regulated entity's internal audit function must assess the information security control assurance provided by a related or third party where: an information security incident affecting the assets could materially affect the entity or its customers, financially or otherwise; and internal audit intends to rely on that assurance.",
+         "guidance": "Applies to all such assets, not only outsourced material business activities."}
+      ]
+    },
+    {
+      "id": "35", "title": "APRA notification",
+      "controls": [
+        {"citation": "35", "title": "Notify APRA of material information security incidents within 72 hours",
+         "statement": "An APRA-regulated entity must notify APRA as soon as possible and no later than 72 hours after becoming aware of an information security incident that materially affected, or had the potential to materially affect, financially or otherwise, the entity or the interests of depositors, policyholders, beneficiaries or other customers; or that has been notified to other regulators in Australia or other jurisdictions."},
+        {"citation": "36", "title": "Notify APRA of material unremediable control weakness within 10 business days",
+         "statement": "An APRA-regulated entity must notify APRA as soon as possible and no later than 10 business days after becoming aware of a material information security control weakness that it expects it will not be able to remediate in a timely manner."}
+      ]
+    }
+  ]
+}
