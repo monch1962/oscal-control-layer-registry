@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "sources": [
     {
       "catalogId": "AESCSF",
@@ -185,6 +185,29 @@
       "note": "CIS does not publish OSCAL for the Kubernetes benchmark (content is available via a CIS account); this repository VENDORS an analyst-maintained, unofficial OSCAL rendering of CIS Kubernetes Benchmark v2.0.0 (131 controls) generated from the kube-bench cis-2.0 encoding. Control text copyright CIS; audit/remediation labelling per kube-bench (Apache-2.0). For hardening planning and assessment scoping — does not certify compliance and is not CIS-reviewed; verify remediations against the current edition."
     },
     {
+      "catalogId": "linux-hardening",
+      "name": "CIS Distribution-Independent Linux Benchmark 2.0.0 (Linux hardening controls)",
+      "officialSource": {
+        "url": "https://www.cisecurity.org/benchmark/linux",
+        "organization": "Center for Internet Security (CIS)",
+        "verificationMethod": "CIS Distribution-Independent Linux Benchmark 2.0.0, published ~2025-09",
+        "lastVerified": "2026-12-11"
+      },
+      "oscalSource": {
+        "url": "./oscal/linux-hardening.catalog.oscal.json",
+        "format": "JSON (analyst-maintained OSCAL catalog, unofficial rendering of CIS Distribution-Independent Linux 2.0.0) — vendored in this repository",
+        "verificationMethod": "Generated deterministically from linux-bench cfg/2.0.0/definitions.yaml (aquasecurity/linux-bench, Apache-2.0) vendored at data/linux-hardening/cis-2.0/ (SOURCES.sha256 pinned); 353 controls; validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-11"
+      },
+      "machineReadableArtifact": {
+        "url": "https://github.com/aquasecurity/linux-bench/tree/main/cfg/2.0.0",
+        "format": "YAML (linux-bench definitions.yaml, kube-bench-format)",
+        "verificationMethod": "Aqua Security linux-bench main branch @ dd376accfc0f1516f4365506b5d680c8f26c04e9b (2026-01-12)",
+        "lastVerified": "2026-12-11"
+      },
+      "note": "CIS does not publish OSCAL for the Distribution-Independent Linux benchmark (machine-readable XCCDF/OVAL is gated behind paid CIS SecureSuite/CIS-CAT). This repository VENDORS an analyst-maintained, unofficial OSCAL rendering (353 controls) generated from the Apache-2.0 linux-bench cfg/2.0.0 encoding. Control text copyright CIS; audit/remediation labelling per linux-bench (Apache-2.0). No distinct CIS Linux-workstation benchmark exists — this catalogue (and the distro editions) is the closest for both roles. For hardening planning/scoping — does not certify compliance and is not CIS-reviewed."
+    },
+    {
       "catalogId": "nist-800-171-rev3",
       "name": "NIST SP 800-171 Revision 3",
       "officialSource": {
@@ -278,6 +301,29 @@
         "lastVerified": "2026-12-10"
       },
       "note": "No REGULATOR-published OSCAL catalog exists for the SOCI Act. This repository VENDORS an analyst-maintained, unofficial OSCAL catalogue at oscal/soci-act.catalog.oscal.json (pinned compilation id C2026C00213, verified against the Federal Register 2026-12-10) for planning and cross-walk use — not as the legal basis for an assurance sign-off without counsel review. The CSA regulations dataset remains the closest community-hosted statute text."
+    },
+    {
+      "catalogId": "windows-server-hardening",
+      "name": "CIS Microsoft Windows Server 2022 Benchmark (Windows Server hardening controls)",
+      "officialSource": {
+        "url": "https://www.cisecurity.org/benchmark/microsoft_windows_server",
+        "organization": "Center for Internet Security (CIS)",
+        "verificationMethod": "CIS Microsoft Windows Server 2022 Benchmark (2025-line editions: Server 2022 v5.1.0)",
+        "lastVerified": "2026-12-11"
+      },
+      "oscalSource": {
+        "url": "./oscal/windows-server-hardening.catalog.oscal.json",
+        "format": "JSON (analyst-maintained OSCAL catalog, unofficial rendering of CIS Windows Server 2022) — vendored in this repository",
+        "verificationMethod": "Generated deterministically from ansible-lockdown/Windows-2022-CIS (MIT) vendored at data/windows-server-hardening/cis-2022/ (SOURCES.sha256 pinned); 444 controls; validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-11"
+      },
+      "machineReadableArtifact": {
+        "url": "https://github.com/ansible-lockdown/Windows-2022-CIS",
+        "format": "Ansible collection (tasks/ YAML, MIT)",
+        "verificationMethod": "ansible-lockdown/Windows-2022-CIS devel @ 6b437509699c8f68b85448ebf569d69f3c4ce116 (2026-11-23)",
+        "lastVerified": "2026-12-11"
+      },
+      "note": "CIS does not publish OSCAL for the Windows Server 2022 benchmark (machine-readable XCCDF/OVAL is gated behind paid CIS SecureSuite/CIS-CAT). This repository VENDORS an analyst-maintained, unofficial OSCAL rendering (444 controls) generated from the MIT-licensed ansible-lockdown/Windows-2022-CIS encoding. Control text copyright CIS; the Ansible encoding may trail a newer CIS edition. For hardening planning/scoping — does not certify compliance and is not CIS-reviewed."
     }
   ],
   "verificationNotes": {
