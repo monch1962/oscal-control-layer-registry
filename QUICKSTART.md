@@ -5,12 +5,12 @@
 ### I need to implement compliance for my Australian Government Agency
 
 1. **Start with Australian ISM:**
-   - Read: `cards/AU-NZ/Australian-ISM.md`
+   - Read: `cards/catalogs/AU-NZ/Australian-ISM.md`
    - Required: All ISM controls (mandatory)
    - Priority: ASD Essential Eight (top 8 mitigations)
 
 2. **Map to NIST for detailed guidance:**
-   - Read: `cards/NIST/SP-800-53-rev5.2.0.md`
+   - Read: `cards/catalogs/NIST/SP-800-53-rev5.2.0.md`
    - Use: Check `metadata/au-nz-compliance-map.json` for direct ISM ↔ NIST 800-53 mapping
 
 3. **Tools:**
@@ -23,11 +23,11 @@
 ### I need to implement compliance for my Australian fintech firm
 
 1. **Start with PCI DSS (if handling card payments):**
-   - Read: `cards/Fintech/PCI-DSS-v4.0.1.md`
+   - Read: `cards/catalogs/Fintech/PCI-DSS-v4.0.1.md`
    - Required: All 12 PCI DSS requirements
 
 2. **Add GLBA Safeguards (if US customers):**
-   - Read: `cards/Fintech/GLBA-Safeguards-Rule.md`
+   - Read: `cards/catalogs/Fintech/GLBA-Safeguards-Rule.md`
    - Required: If processing US financial data
    - Cross-ref: GLBA ≈ Australian Privacy Act in many aspects
 
@@ -56,12 +56,12 @@
 ### I need to implement compliance for my New Zealand Government Agency
 
 1. **Start with New Zealand ISM:**
-   - Read: `cards/AU-NZ/NZ-ISM.md` (placeholder; see ism.govt.nz for official)
+   - Read: `cards/catalogs/AU-NZ/NZ-ISM.md` (placeholder; see ism.govt.nz for official)
    - Required: NZ ISM controls
    - Equivalent: Largely aligns with NIST 800-53
 
 2. **If serving AU customers or parent:**
-   - Cross-ref: Australian ISM (see `cards/AU-NZ/Australian-ISM.md`)
+   - Cross-ref: Australian ISM (see `cards/catalogs/AU-NZ/Australian-ISM.md`)
 
 3. **Tools:**
    - GovReady-Q
@@ -105,7 +105,7 @@
 
 3. **For AU ISM:**
    - No official OSCAL catalog from ASD
-   - Use this registry's `cards/AU-NZ/NIST-to-AU-ISM.md` cross-reference (vendor/analyst-maintained, labelled as such — not regulator-endorsed)
+   - Use this registry's `cards/catalogs/AU-NZ/NIST-to-AU-ISM.md` cross-reference (vendor/analyst-maintained, labelled as such — not regulator-endorsed)
    - Be aware the source for AU-framework OSCAL itself does not exist yet
 
 4. **Validate internal consistency (offline):**
@@ -126,7 +126,7 @@
 2. **Map audit findings to multiple frameworks simultaneously:**
    - Example: "Network segmentation" audit finding
    - Check: Does it apply to ISM? NIST 800-53? PCI DSS? ISO 27001?
-   - File: `cards/NIST/SP-800-53-rev5.2.0.md` (SC family controls)
+   - File: `cards/catalogs/NIST/SP-800-53-rev5.2.0.md` (SC family controls)
    - Use cross-references to cite same finding against multiple frameworks
 
 3. **Recommended approach:**
@@ -144,19 +144,23 @@ The status of each entry (shipped vs planned) is the source of truth; see
 ```
 oscal-control-layer-registry/
 ├── cards/
-│   ├── NIST/                  ← NIST official catalogs [shipped]
-│   ├── AU-NZ/                 ← Australian & NZ frameworks [shipped]
-│   ├── Fintech/               ← PCI DSS, GLBA, ISO [shipped]
-│   ├── Government/            ← FedRAMP [shipped]; AU-Cyber-Strategy [planned]
-│   └── Community/             ← CIS, Grundschutz++ [shipped]
+│   ├── catalogs/              ← reference cards for OSCAL *catalogues*, by sector
+│   │   ├── NIST/              ← NIST official catalogues [shipped]
+│   │   ├── AU-NZ/             ← Australian & NZ frameworks [shipped]
+│   │   ├── Fintech/           ← PCI DSS, GLBA, ISO [shipped]
+│   │   ├── Government/        ← FedRAMP, CIRMP, SOCI, AESCSF [shipped]; AU-Cyber-Strategy [planned]
+│   │   └── Community/         ← CIS Controls, CIS Kubernetes, Grundschutz++ [shipped]
+│   └── profiles/              ← reference cards for OSCAL *profiles* (Energy-Supplier-Profiles [shipped])
 ├── metadata/
 │   ├── catalog-index.json     ← Machine-readable index (shipped cards only)
 │   ├── au-nz-compliance-map.json  ← Regulatory → catalog mapping [illustrative]
 │   └── sources.json           ← Source URLs (for validation)
-├── profiles/                  ← Future: tailored control sets
+├── profiles/                  ← shipped: energy-supplier profiles + E4EIT domain profiles (+ resolved/)
+├── oscal/                     ← shipped: vendored catalogs (e4eit, kubernetes-hardening, cirmp, soci, aescsf)
+├── data/                      ← vendored source data for generated catalogs (k8s-hardening/)
 ├── components/                ← Future: tool implementations
 ├── assessments/               ← Future: assessment plans/results
-├── scripts/                   ← validate-catalogs.py + generate-index.py (offline)
+├── scripts/                   ← validate-catalogs.py + generate-index.py (offline); + generators
 └── README.md                  ← Full documentation
 ```
 
@@ -171,9 +175,9 @@ oscal-control-layer-registry/
 
 | Use Case | Read This First |
 |----------|---|
-| AU Government compliance | `cards/AU-NZ/Australian-ISM.md` |
+| AU Government compliance | `cards/catalogs/AU-NZ/Australian-ISM.md` |
 | AU Fintech compliance | `metadata/au-nz-compliance-map.json` (lookup "PCI DSS") |
-| NZ Government compliance | `cards/AU-NZ/NZ-ISM.md` |
+| NZ Government compliance | `cards/catalogs/AU-NZ/NZ-ISM.md` |
 | Multi-framework mapping | `metadata/au-nz-compliance-map.json` |
 | Tool integration | `metadata/catalog-index.json` |
 | Catalog accuracy check | `metadata/sources.json` |
@@ -199,6 +203,6 @@ A: Yes — new *reference cards* (not fabricated OSCAL catalogs). See `CONTRIBUT
 
 ---
 
-**Last Updated:** 2026-12-10
+**Last Updated:** 2026-12-11
 **Repository:** https://github.com/monch1962/oscal-control-layer-registry
 **License:** CC0 (public domain)

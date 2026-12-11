@@ -12,30 +12,35 @@ Contributing:       CONTRIBUTING.md
 📁 DIRECTORY STRUCTURE (see README.md for the [shipped] / [planned] labels)
 
 cards/
-├── NIST/                   NIST official catalogs (reference cards)
-│   ├── SP-800-53-rev5.2.0.md   [shipped]
-│   ├── SP-800-171-rev3.md      [shipped]
-│   ├── SP-800-172-rev3.md      [shipped]
-│   ├── CSF-2.0.md              [shipped]
-│   ├── AI-RMF.md               [shipped]
-│   └── SP-800-218-v1.1.md      [shipped]
-├── AU-NZ/                  Australian & New Zealand frameworks
-│   ├── Australian-ISM.md   [shipped] (CRITICAL for AU Government)
-│   ├── NIST-to-AU-ISM.md   [shipped] (NIST ↔ ISM cross-reference)
-│   ├── Essential-Eight.md  [shipped] (ASD top-8 mitigations)
-│   ├── NZ-ISM.md           [shipped] (For NZ Government)
-│   ├── PCI-DSS-v4.0.1-AU.md      [shipped]
-│   └── GLBA-AU-Equivalents.md    [shipped]
-├── Fintech/                Payment & financial frameworks [shipped]
-├── Government/             Government & regulatory frameworks (FedRAMP shipped; AU-Cyber-Strategy planned)
-└── Community/              International standards (Grundschutz++, CIS, CIS K8s benchmark) [shipped]
+├── catalogs/               reference cards for OSCAL *catalogues*, by sector
+│   ├── NIST/               NIST official catalogs (reference cards)
+│   │   ├── SP-800-53-rev5.2.0.md   [shipped]
+│   │   ├── SP-800-171-rev3.md      [shipped]
+│   │   ├── SP-800-172-rev3.md      [shipped]
+│   │   ├── CSF-2.0.md              [shipped]
+│   │   ├── AI-RMF.md               [shipped]
+│   │   └── SP-800-218-v1.1.md      [shipped]
+│   ├── AU-NZ/              Australian & New Zealand frameworks
+│   │   ├── Australian-ISM.md   [shipped] (CRITICAL for AU Government)
+│   │   ├── NIST-to-AU-ISM.md   [shipped] (NIST ↔ ISM cross-reference)
+│   │   ├── Essential-Eight.md  [shipped] (ASD top-8 mitigations)
+│   │   ├── NZ-ISM.md           [shipped] (For NZ Government)
+│   │   ├── PCI-DSS-v4.0.1-AU.md      [shipped]
+│   │   ├── GLBA-AU-Equivalents.md    [shipped]
+│   │   └── E4EIT.md              [shipped]
+│   ├── Fintech/            Payment & financial frameworks [shipped]
+│   ├── Government/         Government & regulatory frameworks (FedRAMP, CIRMP, SOCI, AESCSF shipped; AU-Cyber-Strategy planned)
+│   ├── Community/          International standards (Grundschutz++, CIS, CIS K8s benchmark) [shipped]
+│   └── profiles/           reference cards for OSCAL *profiles* (Energy-Supplier-Profiles [shipped])
 
 metadata/
 ├── catalog-index.json             Machine-readable metadata (tool integration)
 ├── au-nz-compliance-map.json      Regulatory → framework mapping
 └── sources.json                   Verification sources
 
-profiles/                   OSCAL profiles (tailored control sets) — PLACEHOLDER
+oscal/                      Vendored OSCAL catalogs (e4eit, kubernetes-hardening, cirmp, soci, aescsf) [shipped]
+profiles/                   Vendored OSCAL profiles (energy-supplier composites + E4EIT domains, + resolved/) [shipped]
+data/                       Vendored source data for generated catalogs (k8s-hardening/) [shipped]
 components/                 OSCAL components (tool implementations) — PLACEHOLDER
 assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
 
@@ -70,7 +75,7 @@ assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
 
 ⏳ COMING SOON (Future Expansion)
 
-🟡 OSCAL Profiles
+🟡 Additional OSCAL Profiles (energy-supplier + E4EIT domain profiles ship today)
    - Fintech baseline (PCI + GLBA + NYDFS + local privacy)
    - AU Government baseline (ISM-aligned)
    - NZ Government baseline
@@ -91,8 +96,8 @@ HOW TO USE THIS REPOSITORY
 ================================================================================
 
 SCENARIO 1: I need to implement ISM compliance for my AU Government Agency
-└─→ Start with: cards/AU-NZ/Australian-ISM.md
-    Then map to: cards/NIST/SP-800-53-rev5.2.0.md for detailed guidance
+└─→ Start with: cards/catalogs/AU-NZ/Australian-ISM.md
+    Then map to: cards/catalogs/NIST/SP-800-53-rev5.2.0.md for detailed guidance
     Use metadata: au-nz-compliance-map.json for ISM ↔ NIST 800-53 mapping
 
 SCENARIO 2: I'm building a compliance tool and need OSCAL catalogs
@@ -107,7 +112,7 @@ SCENARIO 3: I need to audit an Australian fintech firm against multiple framewor
 
 SCENARIO 4: I want to add a new AU/NZ regulatory framework
 └─→ Read: CONTRIBUTING.md for submission guidelines
-    Create: New markdown file in cards/AU-NZ/
+    Create: New markdown file in cards/catalogs/AU-NZ/
     Update: metadata/au-nz-compliance-map.json with new mapping
     Submit: Pull request
 
@@ -175,7 +180,7 @@ REPOSITORY STATUS
 ================================================================================
 
 Initialized:   2026-12-10
-Commits:       11
+Commits:       36
 Catalogs:      24 shipped (see README.md; AU-Cyber-Strategy is indexed-planned)
 Size:          ~300K
 License:       CC0 (public domain reference database)
