@@ -17,7 +17,7 @@ Every claim in this registry carries a status so the README cannot over-claim:
 - **`[indexed, planned]`** — the framework matters enough to track, but the card is not curated yet. Planned catalogs are listed in this README's tree only; `metadata/catalog-index.json` contains *only* shipped cards, because the index is a projection of what actually exists. Tooling sees intent in the README, and reality in the index.
 - **`[illustrative]`** — analyst narrative (e.g. a coverage percentage in the compliance map). It is an estimate for planning, not a regulator-verified figure.
 
-There is no fabricated catalog content in this registry. Where a framework has no official OSCAL publication, the card says so plainly rather than inventing one.
+There is no fabricated catalog content in this registry. Where a framework has no official OSCAL publication, the card says so plainly rather than inventing one. Where an authority does ship OSCAL — as ASD does for E4EIT — the catalog is vendored as-shipped and labelled Official.
 
 ## Repository Structure
 
@@ -38,6 +38,7 @@ oscal-control-layer-registry/
 │   │   │   ├── Australian-ISM.md      [shipped] Australian Info Security Manual
 │   │   │   ├── NIST-to-AU-ISM.md      [shipped] NIST ↔ ISM cross-reference
 │   │   │   ├── Essential-Eight.md     [shipped] ASD top-8 mitigations
+│   │   │   ├── E4EIT.md               [shipped] ASD Essentials for Enterprise IT (official OSCAL)
 │   │   │   ├── NZ-ISM.md              [shipped] NZ Information Security Manual
 │   │   │   ├── PCI-DSS-v4.0.1-AU.md   [shipped] PCI DSS + AU/NZ context
 │   │   │   └── GLBA-AU-Equivalents.md [shipped] GLBA ↔ AU Privacy equivalence
@@ -130,9 +131,26 @@ supplier bound by SOCI + CIRMP + AESCSF at once:
 - `profiles/energy-sp-2.profile.oscal.json` — CIRMP enhanced (13) + AESCSF v2 SP2 (275) — s.4A(1) / SoNS asset.
 - `profiles/resolved/energy-sp-1.resolved-catalog.oscal.json` / `energy-sp-2.resolved-catalog.oscal.json` — the flat control sets re-exported as **valid OSCAL Catalogs** (a resolved profile is canonically a resolved-profile Catalog). Validated by `validate-oscal.py`.
 
-Profiles are vendored in-repo (not linked), `alter` directives attach the
-analyst CIRMP→AESCSF crosswalk (`oscal/aescsf-cirmp-crosswalk.py`), and both
-are unofficial / analyst-maintained. A reference card
+Also vendored are the **E4EIT domain profiles** — the official ASD Essentials
+for Enterprise IT per-domain selections, from the same v2026.10.15 OSCAL release
+as the vendored catalog:
+
+- `profiles/e4eit-<domain>.profile.oscal.json` (×8) — one profile per E4EIT
+  domain, each importing the E4EIT catalog and selecting that domain's actions
+  (37/27/37/9/35/35/20/12 for boundary-services / business-systems /
+  critical-processes-and-services / governance-and-culture / identity-services /
+  privileged-environments / user-devices / visibility-and-response).
+- `profiles/resolved/e4eit-<domain>.resolved-catalog.oscal.json` (×8) — those
+  selections flattened into valid OSCAL Catalogs.
+- Their import hrefs are remapped from ASD's `#uuid` fragments to the in-repo
+  catalog path (`../oscal/e4eit.catalog.oscal.json`) by
+  `scripts/remap-e4eit-profiles.py`; the profiles are otherwise as-shipped and
+  **official** (the energy-supplier profiles below remain analyst-maintained).
+
+The energy-supplier profiles are vendored in-repo (not linked), `alter`
+directives attach the analyst CIRMP→AESCSF crosswalk
+(`oscal/aescsf-cirmp-crosswalk.py`), and both are unofficial /
+analyst-maintained. A reference card
 (`cards/profiles/Energy-Supplier-Profiles.md`) describes them and surfaces
 them in `catalog-index.json` as `type: profile`. Full provenance in
 `profiles/README.md`.
@@ -147,7 +165,7 @@ them in `catalog-index.json` as `type: profile`. Full provenance in
 Each `[shipped]` card under `cards/` follows the template in
 `CONTRIBUTING.md`. Every card states its **OSCAL Status** honestly:
 
-- **Official OSCAL** — the authority ships an OSCAL publication (NIST, FedRAMP).
+- **Official OSCAL** — the authority ships an OSCAL publication (NIST, FedRAMP, ASD/ACSC's E4EIT).
 - **Vendor/community mapping** — no official OSCAL; a mapping exists, labelled as such.
 - **Not yet OSCAL** — no official or maintained OSCAL (ISO, PCI DSS, GLBA today).
 

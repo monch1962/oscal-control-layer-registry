@@ -3,69 +3,29 @@
   "lastUpdated": "2026-12-10",
   "sources": [
     {
-      "catalogId": "nist-800-53-rev5.2.0",
-      "name": "NIST SP 800-53 Revision 5.2.0",
+      "catalogId": "AESCSF",
+      "name": "Australian Energy Sector Cyber Security Framework",
       "officialSource": {
-        "url": "https://csrc.nist.gov/publications/detail/sp/800-53/rev-5",
-        "organization": "National Institute of Standards & Technology (NIST)",
-        "verificationMethod": "Official NIST publication database",
+        "url": "https://aemo.com.au/initiatives/major-programs/cyber-security/aescsf-framework-and-resources",
+        "organization": "Australian Energy Market Operator (AEMO), with ACSC and CISC",
+        "verificationMethod": "AEMO official website",
         "lastVerified": "2026-12-10"
       },
       "oscalSource": {
-        "url": "https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev5",
-        "format": "XML, JSON, YAML",
-        "catalogJson": "https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json",
-        "verificationMethod": "GitHub official NIST repo",
+        "url": "https://github.com/badenh/aescsf-oscal",
+        "format": "JSON, XML, YAML (catalog + per-MIL/Security-Profile profiles + resolved profile catalogs)",
+        "verificationMethod": "Community-generated (unofficial) - AEMO publishes no OSCAL; this catalog is converted from the AEMO AESCSF v2 Core workbook",
         "lastVerified": "2026-12-10"
-      }
+      },
+      "note": "No official OSCAL from AEMO. The linked OSCAL catalog and profiles are community-authored (badenh/aescsf-oscal) and unofficial - verify against the AEMO workbook before relying on them."
     },
     {
-      "catalogId": "nist-800-171-rev3",
-      "name": "NIST SP 800-171 Revision 3",
+      "catalogId": "au-essential-eight",
+      "name": "ASD Essential Eight Mitigations",
       "officialSource": {
-        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/800-171r3/NIST.SP.800-171r3.html",
-        "organization": "NIST",
-        "verificationMethod": "NIST NVL Pubs database",
-        "lastVerified": "2026-12-10"
-      },
-      "oscalSource": {
-        "url": "https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-171/rev3",
-        "format": "XML, JSON, YAML",
-        "catalogJson": "https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-171/rev3/json/NIST_SP800-171_rev3_catalog.json",
-        "verificationMethod": "GitHub official NIST repo",
-        "lastVerified": "2026-12-10"
-      }
-    },
-    {
-      "catalogId": "nist-csf-2.0",
-      "name": "NIST Cybersecurity Framework 2.0",
-      "officialSource": {
-        "url": "https://csrc.nist.gov/publications/detail/sp/800-39/final",
-        "organization": "NIST",
-        "verificationMethod": "NIST CSRC publication",
-        "lastVerified": "2026-12-10"
-      },
-      "oscalSource": {
-        "url": "https://github.com/usnistgov/oscal-content/tree/main/nist.gov/CSF/v2.0",
-        "format": "XML, JSON, YAML",
-        "catalogJson": "https://github.com/usnistgov/oscal-content/blob/main/nist.gov/CSF/v2.0/json/NIST_CSF_v2.0_catalog.json",
-        "verificationMethod": "GitHub official NIST repo",
-        "lastVerified": "2026-12-10"
-      }
-    },
-    {
-      "catalogId": "fedramp-baselines",
-      "name": "FedRAMP Baselines (CISA/GSA)",
-      "officialSource": {
-        "url": "https://www.fedramp.gov/baselines/",
-        "organization": "Federal Risk & Authorization Management Program (FedRAMP), CISA/GSA",
-        "verificationMethod": "FedRAMP official website",
-        "lastVerified": "2026-12-10"
-      },
-      "oscalSource": {
-        "url": "https://github.com/GSA/fedramp-automation/tree/master/dist/content/rev5/baselines",
-        "format": "XML, JSON",
-        "verificationMethod": "GitHub GSA official repo",
+        "url": "https://www.cyber.gov.au/resources-business-and-government/essential-eight-maturity-model",
+        "organization": "ACSC",
+        "verificationMethod": "ACSC official website",
         "lastVerified": "2026-12-10"
       }
     },
@@ -85,107 +45,6 @@
           "RegScale AU ISM module"
         ]
       }
-    },
-    {
-      "catalogId": "au-essential-eight",
-      "name": "ASD Essential Eight Mitigations",
-      "officialSource": {
-        "url": "https://www.cyber.gov.au/resources-business-and-government/essential-eight-maturity-model",
-        "organization": "ACSC",
-        "verificationMethod": "ACSC official website",
-        "lastVerified": "2026-12-10"
-      }
-    },
-    {
-      "catalogId": "nz-ism",
-      "name": "New Zealand Information Security Manual",
-      "officialSource": {
-        "url": "https://www.ism.govt.nz/",
-        "organization": "NZ Government (Government Chief Digital Officer)",
-        "verificationMethod": "NZ Government official website",
-        "lastVerified": "2026-12-10"
-      }
-    },
-    {
-      "catalogId": "pci-dss-v4.0.1",
-      "name": "PCI DSS v4.0.1",
-      "officialSource": {
-        "url": "https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-1-Final-Specification.pdf",
-        "organization": "PCI Security Standards Council",
-        "verificationMethod": "PCI Council official download",
-        "lastVerified": "2026-12-10"
-      },
-      "note": "No official OSCAL catalog from PCI Council. Vendor mappings to NIST 800-53 available from SecurityMetrics, Coalfire, and others."
-    },
-    {
-      "catalogId": "glba-safeguards",
-      "name": "GLBA Safeguards Rule (CFR 314)",
-      "officialSource": {
-        "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/p213001glbasafeguardsrule.pdf",
-        "organization": "Federal Trade Commission (FTC)",
-        "verificationMethod": "FTC official PDF",
-        "lastVerified": "2026-12-10"
-      }
-    },
-    {
-      "catalogId": "iso-27001-2022",
-      "name": "ISO/IEC 27001:2022",
-      "officialSource": {
-        "url": "https://www.iso.org/standard/27001",
-        "organization": "International Organization for Standardization (ISO/IEC)",
-        "verificationMethod": "ISO official catalog",
-        "lastVerified": "2026-12-10"
-      },
-      "note": "ISO does not publish official OSCAL catalogs. Vendor mappings to NIST 800-53 available."
-    },
-    {
-      "catalogId": "cis-controls",
-      "name": "CIS Critical Security Controls",
-      "officialSource": {
-        "url": "https://www.cisecurity.org/cis-controls",
-        "organization": "Center for Internet Security (CIS)",
-        "verificationMethod": "CIS official website",
-        "lastVerified": "2026-12-10"
-      },
-      "oscalSource": {
-        "url": "https://github.com/CISecurity/CISControls_OSCAL",
-        "format": "JSON",
-        "verificationMethod": "GitHub CIS official repo (community-maintained public)",
-        "lastVerified": "2026-12-10"
-      }
-    },
-    {
-      "catalogId": "grundschutz-plus-plus",
-      "name": "BSI Grundschutz++ (German Security Controls)",
-      "officialSource": {
-        "url": "https://www.bsi.bund.de/",
-        "organization": "BSI (German Federal Office for Information Security) / NTT DATA",
-        "verificationMethod": "BSI official website",
-        "lastVerified": "2026-12-10"
-      },
-      "oscalSource": {
-        "url": "https://github.com/NTTDATA-DACH/Grundschutz-Plus-Plus-Tools",
-        "format": "OSCAL/JSON",
-        "verificationMethod": "GitHub NTT DATA official repo",
-        "lastVerified": "2026-12-10"
-      }
-    },
-    {
-      "catalogId": "AESCSF",
-      "name": "Australian Energy Sector Cyber Security Framework",
-      "officialSource": {
-        "url": "https://aemo.com.au/initiatives/major-programs/cyber-security/aescsf-framework-and-resources",
-        "organization": "Australian Energy Market Operator (AEMO), with ACSC and CISC",
-        "verificationMethod": "AEMO official website",
-        "lastVerified": "2026-12-10"
-      },
-      "oscalSource": {
-        "url": "https://github.com/badenh/aescsf-oscal",
-        "format": "JSON, XML, YAML (catalog + per-MIL/Security-Profile profiles + resolved profile catalogs)",
-        "verificationMethod": "Community-generated (unofficial) - AEMO publishes no OSCAL; this catalog is converted from the AEMO AESCSF v2 Core workbook",
-        "lastVerified": "2026-12-10"
-      },
-      "note": "No official OSCAL from AEMO. The linked OSCAL catalog and profiles are community-authored (badenh/aescsf-oscal) and unofficial - verify against the AEMO workbook before relying on them."
     },
     {
       "catalogId": "cirmp",
@@ -209,6 +68,170 @@
         "lastVerified": "2026-12-10"
       },
       "note": "No REGULATOR-published OSCAL catalog exists for CIRMP. This repository VENDORS an analyst-maintained, unofficial OSCAL catalogue at oscal/cirmp-rules.catalog.oscal.json (pinned compilation id F2026C00562, verified against the Federal Register 2026-12-10) for planning and cross-walk use — not as the legal basis for an assurance sign-off without counsel review. The CSA regulations dataset remains the closest community-hosted regulation text."
+    },
+    {
+      "catalogId": "cis-controls",
+      "name": "CIS Critical Security Controls",
+      "officialSource": {
+        "url": "https://www.cisecurity.org/cis-controls",
+        "organization": "Center for Internet Security (CIS)",
+        "verificationMethod": "CIS official website",
+        "lastVerified": "2026-12-10"
+      },
+      "oscalSource": {
+        "url": "https://github.com/CISecurity/CISControls_OSCAL",
+        "format": "JSON",
+        "verificationMethod": "GitHub CIS official repo (community-maintained public)",
+        "lastVerified": "2026-12-10"
+      }
+    },
+    {
+      "catalogId": "e4eit",
+      "name": "ASD Essentials for Enterprise IT (E4EIT)",
+      "officialSource": {
+        "url": "https://www.cyber.gov.au/e4eit",
+        "organization": "Australian Signals Directorate — Australian Cyber Security Centre (ASD/ACSC)",
+        "verificationMethod": "Official ASD publication of the Essentials for Enterprise IT chapter (Oct 2026)",
+        "lastVerified": "2026-12-10"
+      },
+      "oscalSource": {
+        "url": "./oscal/e4eit.catalog.oscal.json",
+        "format": "JSON (OFFICIAL ASD OSCAL catalog, v2026.10.15, OSCAL 1.2.3) — vendored in this repository",
+        "verificationMethod": "Official ASD OSCAL release cyber.gov.au/e4eit/oscal/v2026.10.15/artifacts/E4EIT_catalog.json; sha256 29b602fbbce89d83f9dffd6e6f99d32d1929b563a967f62b2c1cb52891fdb7d2 (matches the authoritative GitHub mirror AustralianCyberSecurityCentre/e4eit-oscal byte-for-byte)",
+        "lastVerified": "2026-12-10"
+      },
+      "machineReadableArtifact": {
+        "url": "https://github.com/AustralianCyberSecurityCentre/e4eit-oscal",
+        "format": "OSCAL JSON/XML/YAML (official mirror: catalog + 8 domain profiles + 8 resolved catalogs + mapping collection)",
+        "verificationMethod": "Authoritative ACSC GitHub mirror of the official release artifacts",
+        "lastVerified": "2026-12-10"
+      },
+      "note": "REGULATOR-published OSCAL exists for E4EIT (unlike most AU frameworks): ASD ships the catalog, eight domain profiles, eight resolved catalogs and a mapping collection (E4EIT to ISM, Essential Eight, NIST CSF 2.0, SP 800-171 r3 and AESCSF, all intersects-with) at version 2026.10.15. This repository vendors the catalog (oscal/e4eit.catalog.oscal.json) plus the eight domain profiles (profiles/e4eit-*.profile.oscal.json, import href remapped from ASD fragment to the in-repo catalog) and their resolved catalogs (profiles/resolved/e4eit-*.resolved-catalog.oscal.json). The mapping collection remains upstream in the ACSC mirror."
+    },
+    {
+      "catalogId": "fedramp-baselines",
+      "name": "FedRAMP Baselines (CISA/GSA)",
+      "officialSource": {
+        "url": "https://www.fedramp.gov/baselines/",
+        "organization": "Federal Risk & Authorization Management Program (FedRAMP), CISA/GSA",
+        "verificationMethod": "FedRAMP official website",
+        "lastVerified": "2026-12-10"
+      },
+      "oscalSource": {
+        "url": "https://github.com/GSA/fedramp-automation/tree/master/dist/content/rev5/baselines",
+        "format": "XML, JSON",
+        "verificationMethod": "GitHub GSA official repo",
+        "lastVerified": "2026-12-10"
+      }
+    },
+    {
+      "catalogId": "glba-safeguards",
+      "name": "GLBA Safeguards Rule (CFR 314)",
+      "officialSource": {
+        "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/p213001glbasafeguardsrule.pdf",
+        "organization": "Federal Trade Commission (FTC)",
+        "verificationMethod": "FTC official PDF",
+        "lastVerified": "2026-12-10"
+      }
+    },
+    {
+      "catalogId": "grundschutz-plus-plus",
+      "name": "BSI Grundschutz++ (German Security Controls)",
+      "officialSource": {
+        "url": "https://www.bsi.bund.de/",
+        "organization": "BSI (German Federal Office for Information Security) / NTT DATA",
+        "verificationMethod": "BSI official website",
+        "lastVerified": "2026-12-10"
+      },
+      "oscalSource": {
+        "url": "https://github.com/NTTDATA-DACH/Grundschutz-Plus-Plus-Tools",
+        "format": "OSCAL/JSON",
+        "verificationMethod": "GitHub NTT DATA official repo",
+        "lastVerified": "2026-12-10"
+      }
+    },
+    {
+      "catalogId": "iso-27001-2022",
+      "name": "ISO/IEC 27001:2022",
+      "officialSource": {
+        "url": "https://www.iso.org/standard/27001",
+        "organization": "International Organization for Standardization (ISO/IEC)",
+        "verificationMethod": "ISO official catalog",
+        "lastVerified": "2026-12-10"
+      },
+      "note": "ISO does not publish official OSCAL catalogs. Vendor mappings to NIST 800-53 available."
+    },
+    {
+      "catalogId": "nist-800-171-rev3",
+      "name": "NIST SP 800-171 Revision 3",
+      "officialSource": {
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/800-171r3/NIST.SP.800-171r3.html",
+        "organization": "NIST",
+        "verificationMethod": "NIST NVL Pubs database",
+        "lastVerified": "2026-12-10"
+      },
+      "oscalSource": {
+        "url": "https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-171/rev3",
+        "format": "XML, JSON, YAML",
+        "catalogJson": "https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-171/rev3/json/NIST_SP800-171_rev3_catalog.json",
+        "verificationMethod": "GitHub official NIST repo",
+        "lastVerified": "2026-12-10"
+      }
+    },
+    {
+      "catalogId": "nist-800-53-rev5.2.0",
+      "name": "NIST SP 800-53 Revision 5.2.0",
+      "officialSource": {
+        "url": "https://csrc.nist.gov/publications/detail/sp/800-53/rev-5",
+        "organization": "National Institute of Standards & Technology (NIST)",
+        "verificationMethod": "Official NIST publication database",
+        "lastVerified": "2026-12-10"
+      },
+      "oscalSource": {
+        "url": "https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev5",
+        "format": "XML, JSON, YAML",
+        "catalogJson": "https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json",
+        "verificationMethod": "GitHub official NIST repo",
+        "lastVerified": "2026-12-10"
+      }
+    },
+    {
+      "catalogId": "nist-csf-2.0",
+      "name": "NIST Cybersecurity Framework 2.0",
+      "officialSource": {
+        "url": "https://csrc.nist.gov/publications/detail/sp/800-39/final",
+        "organization": "NIST",
+        "verificationMethod": "NIST CSRC publication",
+        "lastVerified": "2026-12-10"
+      },
+      "oscalSource": {
+        "url": "https://github.com/usnistgov/oscal-content/tree/main/nist.gov/CSF/v2.0",
+        "format": "XML, JSON, YAML",
+        "catalogJson": "https://github.com/usnistgov/oscal-content/blob/main/nist.gov/CSF/v2.0/json/NIST_CSF_v2.0_catalog.json",
+        "verificationMethod": "GitHub official NIST repo",
+        "lastVerified": "2026-12-10"
+      }
+    },
+    {
+      "catalogId": "nz-ism",
+      "name": "New Zealand Information Security Manual",
+      "officialSource": {
+        "url": "https://www.ism.govt.nz/",
+        "organization": "NZ Government (Government Chief Digital Officer)",
+        "verificationMethod": "NZ Government official website",
+        "lastVerified": "2026-12-10"
+      }
+    },
+    {
+      "catalogId": "pci-dss-v4.0.1",
+      "name": "PCI DSS v4.0.1",
+      "officialSource": {
+        "url": "https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-1-Final-Specification.pdf",
+        "organization": "PCI Security Standards Council",
+        "verificationMethod": "PCI Council official download",
+        "lastVerified": "2026-12-10"
+      },
+      "note": "No official OSCAL catalog from PCI Council. Vendor mappings to NIST 800-53 available from SecurityMetrics, Coalfire, and others."
     },
     {
       "catalogId": "soci-act",

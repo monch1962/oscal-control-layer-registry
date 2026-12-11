@@ -7,6 +7,7 @@ framework); this is the machine-readable content those cards point to.
 
 | File | Catalog | Status |
 |---|---|---|
+| `e4eit.catalog.oscal.json` | ASD Essentials for Enterprise IT (E4EIT) v2026.10.15 | **Official** ASD OSCAL — vendored as-shipped (see card `cards/catalogs/AU-NZ/E4EIT.md`; sha256 `29b602fb…`) |
 | `cirmp-rules.catalog.oscal.json` | CIRMP Rules 2023 (LIN 23/006) obligations | analyst-maintained, unofficial |
 | `soci-act.catalog.oscal.json` | SOCI Act 2018 cyber / risk-management obligations | analyst-maintained, unofficial |
 | `aescsf-v2.catalog.oscal.json` | AESCSF v2 (AEMO energy-sector framework) — imported by the energy-supplier profiles | community-generated, unofficial (badenh/aescsf-oscal) |
