@@ -197,4 +197,4 @@ Currently this registry focuses on **catalogs**. Future expansion to profiles, c
 
 **Thank you for contributing!**
 
-**Last Updated:** 2026-12-10
+**Last Updated:** 2026-12-11

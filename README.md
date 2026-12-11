@@ -279,6 +279,6 @@ See `CONTRIBUTING.md` for how to add new catalogs, update existing entries, prop
 - **For AU/NZ applicability:** consult the compliance map and each card's notes.
 - **For OSCAL technical details:** see the [NIST OSCAL Project](https://pages.nist.gov/OSCAL/).
 
-**Last Updated:** 2026-12-10
+**Last Updated:** 2026-12-11
 **Maintainer:** David Mitchell (Mantel Group)
 **License:** CC0 (public domain reference database)
