@@ -14,6 +14,7 @@ framework); this is the machine-readable content those cards point to.
 | `windows-server-hardening.catalog.oscal.json` | CIS Microsoft Windows Server 2022 (444 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source ansible-lockdown MIT) |
 | `cps-234.catalog.oscal.json` | APRA CPS 234 Information Security (24 controls) | analyst-maintained paraphrase, unofficial (Crown copyright retained; APRA does not publish OSCAL) |
 | `cps-230.catalog.oscal.json` | APRA CPS 230 Operational Risk Management (51 controls, F2026L00475) | analyst-maintained paraphrase, unofficial (Crown copyright retained; APRA does not publish OSCAL) |
+| `privacy-act.catalog.oscal.json` | Privacy Act 1988 Schedule 1 — Australian Privacy Principles (65 controls, C2026C00227) | official-text-based, analyst-curated, unofficial OSCAL rendering (verbatim statutory text, s.182A copyright-free; APPs as in force 4 Jun 2026 + APP 1.7-1.9 commenced 10 Dec 2026) |
 | `cirmp-rules.catalog.oscal.json` | CIRMP Rules 2023 (LIN 23/006) obligations | analyst-maintained, unofficial |
 | `soci-act.catalog.oscal.json` | SOCI Act 2018 cyber / risk-management obligations | analyst-maintained, unofficial |
 | `aescsf-v2.catalog.oscal.json` | AESCSF v2 (AEMO energy-sector framework) — imported by the energy-supplier profiles | community-generated, unofficial (badenh/aescsf-oscal) |

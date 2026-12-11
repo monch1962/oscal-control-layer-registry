@@ -53,6 +53,7 @@ oscal-control-layer-registry/
 │   │   │   ├── SOCI-Act.md            [shipped] AU SOCI Act (analyst OSCAL)
 │   │   │   ├── APRA-CPS-234.md        [shipped] APRA CPS 234 Information Security (analyst OSCAL)
 │   │   │   ├── APRA-CPS-230.md        [shipped] APRA CPS 230 Operational Risk (analyst OSCAL)
+│   │   │   ├── Australian-Privacy-Act.md [shipped] Privacy Act 1988 APPs (official-text OSCAL)
 │   │   │   └── AU-Cyber-Strategy.md   [indexed, planned]
 │   │   └── Community/
 │   │       ├── Grundschutz-Plus-Plus.md [shipped] BSI German controls
@@ -82,6 +83,7 @@ oscal-control-layer-registry/
 │   ├── windows-server-hardening.catalog.oscal.json [shipped] CIS Windows Server 2022 (rendered, 444 controls)
 │   ├── cps-234.catalog.oscal.json          [shipped] APRA CPS 234 Information Security (analyst OSCAL, 24 controls)
 │   ├── cps-230.catalog.oscal.json          [shipped] APRA CPS 230 Operational Risk (analyst OSCAL, 51 controls)
+│   ├── privacy-act.catalog.oscal.json      [shipped] Privacy Act 1988 Schedule 1 APPs (official-text OSCAL, 65 controls)
 │   ├── cirmp-rules.catalog.oscal.json       [shipped] vendored CIRMP OSCAL catalog
 │   ├── soci-act.catalog.oscal.json          [shipped] vendored SOCI OSCAL catalog
 │   ├── aescsf-v2.catalog.oscal.json          [shipped] vendored AESCSF v2 catalog (community)
@@ -93,7 +95,8 @@ oscal-control-layer-registry/
 │   ├── linux-hardening/cis-2.0/      vendored linux-bench 2.0.0 source for the CIS Linux catalog
 │   ├── windows-server-hardening/cis-2022/  vendored ansible-lockdown Windows-2022-CIS source
 │   ├── cloud-hardening/prowler-cis-7.0/   vendored Prowler cis_7.0_aws.json for the CIS AWS catalog
-│   └── apra-hardening/              analyst paraphrase source + pinned PDFs for APRA CPS 234/230
+│   ├── apra-hardening/              analyst paraphrase source + pinned PDFs for APRA CPS 234/230
+│   └── privacy-act/                 pinned FRL statutory XHTML (Comp No. 104) + ADM additions pin for the APPs catalog
 ├── schemas/
 │   └── oscal_catalog_schema.json      pinned NIST OSCAL catalog schema (v1.2.3)
 ├── metadata/
@@ -108,7 +111,8 @@ oscal-control-layer-registry/
     ├── generate-linux-hardening-catalog.py     rebuild the CIS Linux catalog from vendored data
     ├── generate-windows-server-hardening-catalog.py  rebuild the CIS Windows Server catalog from vendored data
     ├── generate-cloud-hardening-catalog.py     rebuild the CIS AWS Foundations catalog from vendored data
-    └── generate-apra-hardening-catalogs.py     rebuild the APRA CPS 234 / CPS 230 catalogs from analyst source
+    ├── generate-apra-hardening-catalogs.py     rebuild the APRA CPS 234 / CPS 230 catalogs from analyst source
+    └── generate-privacy-act-catalog.py     rebuild the Privacy Act APPs catalog from pinned statutory source
 ```
 
 ## Catalogs Included
@@ -144,6 +148,7 @@ oscal-control-layer-registry/
 - **SOCI Act 2018** — `[shipped]` — critical-infrastructure security obligations, with an analyst-maintained unofficial OSCAL catalogue.
 - **APRA CPS 234** — `[shipped]` — information-security prudential standard (banks/super/insurers), 24 controls, analyst-maintained unofficial OSCAL catalogue.
 - **APRA CPS 230** — `[shipped]` — operational risk/resilience + service-provider management (in force 1 Jul 2026), 51 controls, analyst-maintained unofficial OSCAL catalogue.
+- **Australian Privacy Act 1988 APPs** — `[shipped]` — the 13 Australian Privacy Principles (Schedule 1), 65 controls, official-text-based analyst-curated OSCAL catalogue (verbatim statutory text, version-pinned to compilation C2026C00227 + the 10-Dec-2026 ADM additions).
 - **AESCSF v2** — `[shipped]` — AEMO energy-sector framework, community OSCAL catalogue vendored at `oscal/aescsf-v2.catalog.oscal.json`.
 - **Energy-Supplier Profiles** — `[shipped]` — the composite OSCAL profiles modeling an Australian electricity supplier under SOCI + CIRMP + AESCSF; indexed as `type: profile`.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
