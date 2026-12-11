@@ -304,6 +304,26 @@
       }
     },
     {
+      "id": "Linux-Server-CIS-Hardening",
+      "name": "CIS Distribution-Independent Linux Benchmark 2.0.0 — Linux Server Hardening Controls",
+      "type": "catalog",
+      "version": "CIS Distribution-Independent Linux Benchmark 2.0.0 (OSCAL catalog v1.0.0)",
+      "published": "Sep 2025 (CIS v2.0.0); rendered 11 Dec 2026",
+      "authority": "Center for Internet Security (CIS)",
+      "oscalStatus": "Vendor/community OSCAL rendering — derived, unofficial rendering of the CIS benchmark (CIS has not published OSCAL; see Notes).",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/Linux-Server-CIS-Hardening.md",
+      "source": {
+        "officialUrl": "https://www.cisecurity.org/benchmark/linux",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "medium",
+        "newZealand": "medium",
+        "notes": ""
+      }
+    },
+    {
       "id": "NIST-to-AU-ISM",
       "name": "NIST 800-53 ↔ Australian ISM Cross-Reference",
       "type": "catalog",
@@ -480,6 +500,26 @@
       "auNzRelevance": {
         "australia": "high",
         "newZealand": "high",
+        "notes": ""
+      }
+    },
+    {
+      "id": "Windows-Server-CIS-Hardening",
+      "name": "CIS Microsoft Windows Server 2022 Benchmark — Windows Server Hardening Controls",
+      "type": "catalog",
+      "version": "CIS Microsoft Windows Server 2022 Benchmark (OSCAL catalog v1.0.0)",
+      "published": "2025-line CIS edition (rendered 11 Dec 2026); vendor encoding ~Nov 2026",
+      "authority": "Center for Internet Security (CIS)",
+      "oscalStatus": "Vendor/community OSCAL rendering — derived, unofficial rendering of the CIS benchmark (CIS has not published OSCAL; see Notes).",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/Windows-Server-CIS-Hardening.md",
+      "source": {
+        "officialUrl": "https://www.cisecurity.org/benchmark/microsoft_windows_server",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "medium",
+        "newZealand": "medium",
         "notes": ""
       }
     }

@@ -54,8 +54,12 @@ oscal-control-layer-registry/
 │   │   │   └── AU-Cyber-Strategy.md   [indexed, planned]
 │   │   └── Community/
 │   │       ├── Grundschutz-Plus-Plus.md [shipped] BSI German controls
-│   │       ├── CIS-Controls.md         [shipped] Center for Internet Security
-│   │       └── Kubernetes-CIS-Hardening.md [shipped] CIS Kubernetes Benchmark v2.0.0 (rendered OSCAL)
+│   │       ├── CIS-Controls.md          [shipped] Center for Internet Security
+│   │       ├── Kubernetes-CIS-Hardening.md [shipped] CIS Kubernetes Benchmark v2.0.0 (rendered OSCAL)
+│   │       ├── Linux-Server-CIS-Hardening.md   [shipped] CIS Dist-Independent Linux 2.0.0 (rendered OSCAL, 353 controls)
+│   │       ├── Linux-Workstation-CIS-Hardening.md [indexed, planned] no distinct CIS Linux desktop benchmark exists
+│   │       ├── Windows-Server-CIS-Hardening.md  [shipped] CIS Windows Server 2022 (rendered OSCAL, 444 controls)
+│   │       └── Windows-Workstation-CIS-Hardening.md [indexed, planned] CIS Windows 11 OSCAL not yet vendorable (paid CIS-CAT)
 │   └── profiles/                      reference cards for OSCAL *profiles*
 │       └── Energy-Supplier-Profiles.md  [shipped] AU electricity-supplier composite OSCAL profiles
 ├── components/                         [planned] OSCAL component definitions
@@ -70,6 +74,8 @@ oscal-control-layer-registry/
 ├── oscal/
 │   ├── e4eit.catalog.oscal.json            [shipped] vendored official ASD E4EIT catalog
 │   ├── kubernetes-hardening.catalog.oscal.json [shipped] CIS Kubernetes Benchmark v2.0.0 (rendered)
+│   ├── linux-hardening.catalog.oscal.json [shipped] CIS Distribution-Independent Linux 2.0.0 (rendered, 353 controls)
+│   ├── windows-server-hardening.catalog.oscal.json [shipped] CIS Windows Server 2022 (rendered, 444 controls)
 │   ├── cirmp-rules.catalog.oscal.json       [shipped] vendored CIRMP OSCAL catalog
 │   ├── soci-act.catalog.oscal.json          [shipped] vendored SOCI OSCAL catalog
 │   ├── aescsf-v2.catalog.oscal.json          [shipped] vendored AESCSF v2 catalog (community)
@@ -77,7 +83,9 @@ oscal-control-layer-registry/
 │   ├── VERSION-VERIFICATION.md        Federal Register verification record
 │   └── README.md                      provenance of the vendored catalogs
 ├── data/
-│   └── k8s-hardening/cis-2.0/        vendored kube-bench cis-2.0 source for the CIS K8s catalog
+│   ├── k8s-hardening/cis-2.0/        vendored kube-bench cis-2.0 source for the CIS K8s catalog
+│   ├── linux-hardening/cis-2.0/      vendored linux-bench 2.0.0 source for the CIS Linux catalog
+│   └── windows-server-hardening/cis-2022/  vendored ansible-lockdown Windows-2022-CIS source
 ├── schemas/
 │   └── oscal_catalog_schema.json      pinned NIST OSCAL catalog schema (v1.2.3)
 ├── metadata/
@@ -88,7 +96,9 @@ oscal-control-layer-registry/
     ├── validate-catalogs.py           consistency gate: index ↔ files ↔ sources
     ├── validate-oscal.py              schema gate: vendored catalogs valid per NIST v1.2.3
     ├── generate-index.py              rebuild catalog-index.json from the cards
-    └── generate-k8s-hardening-catalog.py  rebuild the CIS K8s catalog from vendored data
+    ├── generate-k8s-hardening-catalog.py       rebuild the CIS K8s catalog from vendored data
+    ├── generate-linux-hardening-catalog.py     rebuild the CIS Linux catalog from vendored data
+    └── generate-windows-server-hardening-catalog.py  rebuild the CIS Windows Server catalog from vendored data
 ```
 
 ## Catalogs Included
@@ -164,6 +174,9 @@ them in `catalog-index.json` as `type: profile`. Full provenance in
 ### Community & International — `[shipped]`
 
 - **CIS Kubernetes Benchmark v2.0.0** — the full 131-control hardening catalogue rendered as OSCAL (`oscal/kubernetes-hardening.catalog.oscal.json`), generated deterministically from kube-bench's cis-2.0 encoding.
+- **CIS Distribution-Independent Linux Benchmark 2.0.0** — the full 353-control Linux server-hardening catalogue rendered as OSCAL (`oscal/linux-hardening.catalog.oscal.json`), generated from linux-bench's Apache-2.0 `cfg/2.0.0` encoding. No distinct CIS Linux-workstation benchmark exists; this is the baseline for both roles.
+- **CIS Microsoft Windows Server 2022 Benchmark** — the full 444-control Windows server-hardening catalogue rendered as OSCAL (`oscal/windows-server-hardening.catalog.oscal.json`), generated from the MIT-licensed ansible-lockdown `Windows-2022-CIS` encoding.
+- **Windows 11 workstation hardening** — `[indexed, planned]`: no redistributable machine-readable CIS source exists (paid CIS-CAT); OSCAL rendering is not yet vendorable. Tracked as the card `Windows-Workstation-CIS-Hardening.md`.
 - **Grundschutz++ (BSI)** — German controls, published in OSCAL.
 - **CIS Controls** — Center for Internet Security top 20.
 

@@ -1,0 +1,156 @@
+---
+
+- name: PRELIM | Set System Facts Based On Gather Facts Module
+  tags: always
+  block:
+    - name: PRELIM | Set System Facts Based On Gather Facts Module | Set Fact If System Is Standalone
+      when: ansible_facts['windows_domain_role'] == 'Stand-alone server'
+      ansible.builtin.set_fact:
+        prelim_win22cis_is_standalone: true
+
+    - name: PRELIM | Set System Facts Based On Gather Facts Module | Set Fact If Domain Controller Role
+      when: "'domain controller' in ansible_facts['windows_domain_role']"
+      ansible.builtin.set_fact:
+        prelim_win22cis_is_domain_controller: true
+
+    - name: PRELIM | Set System Facts Based On Gather Facts Module | Set Fact If Domain Member Server
+      when: ansible_facts['windows_domain_role'] == 'Member server'
+      ansible.builtin.set_fact:
+        prelim_win22cis_is_domain_member: true
+
+- name: "PRELIM | Account Policy Scope"
+  tags: always
+  block:
+    - name: PRELIM | Account Policy Scope | Set fact when account policy is domain scoped
+      when: not prelim_win22cis_is_standalone
+      ansible.builtin.set_fact:
+        prelim_win22cis_account_policy_is_domain_scoped: true
+
+    - name: PRELIM | Account Policy Scope | Warn that section 1 is set at the domain
+      when:
+        - win22cis_section01
+        - prelim_win22cis_account_policy_is_domain_scoped
+      ansible.builtin.debug:
+        msg:
+          - "Warning!! This host is domain joined, so Account Policy (CIS section 1) is set by"
+          - "the domain, not locally. The Default Domain Policy overwrites local [System Access]"
+          - "at every policy refresh, so the ten secedit backed controls in section 1 are skipped"
+          - "on this host. Set them in the Default Domain Policy instead; 1.1.6 is a genuine"
+          - "registry value and still applies."
+
+    - name: PRELIM | Account Policy Scope | Set section 1 warning count
+      when:
+        - win22cis_section01
+        - prelim_win22cis_account_policy_is_domain_scoped
+      ansible.builtin.import_tasks:
+        file: warning_facts.yml
+      vars:
+        warn_control_id: 'Section 1 - domain scoped'
+
+    - name: PRELIM | Account Policy Scope | Warn that 2.3.11.6 is set at the domain
+      when:
+        - win22cis_section02
+        - win22cis_rule_2_3_11_6
+        - prelim_win22cis_account_policy_is_domain_scoped
+      ansible.builtin.debug:
+        msg:
+          - "Warning!! This host is domain joined. 2.3.11.6 ForceLogoffWhenHourExpire is a"
+          - "[System Access] value, and the Default Domain Policy sets it to 0 and overwrites the"
+          - "local value at every policy refresh, so a local write reverts and reports changed on"
+          - "every run. 2.3.11.6 is therefore skipped on this host. Set it in the Default Domain Policy."
+
+    - name: PRELIM | Account Policy Scope | Set 2.3.11.6 warning count
+      when:
+        - win22cis_section02
+        - win22cis_rule_2_3_11_6
+        - prelim_win22cis_account_policy_is_domain_scoped
+      ansible.builtin.import_tasks:
+        file: warning_facts.yml
+      vars:
+        warn_control_id: '2.3.11.6 - domain scoped'
+
+- name: "PRELIM | Advanced Audit Policy Settings By Subcategory GUID"
+  when: win22cis_section17
+  tags: always
+  block:
+    - name: "PRELIM | Advanced Audit Policy Settings By Subcategory GUID | Read the audit policy backup"
+      ansible.windows.win_shell: |
+        $backup = Join-Path $env:TEMP 'lockdown_auditpol.csv'
+        auditpol /backup /file:"$backup" | Out-Null
+        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+        $settings = @{}
+        foreach ($line in Get-Content -LiteralPath $backup) {
+            if ($line -match '(\{[0-9A-Fa-f-]{36}\}).*,(\d+)\s*$') {
+                $settings[$Matches[1].ToUpper()] = [int]$Matches[2]
+            }
+        }
+        Remove-Item -LiteralPath $backup -Force
+        $settings | ConvertTo-Json -Compress
+      changed_when: false
+      check_mode: false
+      register: prelim_auditpol_backup
+
+    - name: "PRELIM | Advanced Audit Policy Settings By Subcategory GUID | Set the settings fact"
+      ansible.builtin.set_fact:
+        discovered_auditpol_settings: "{{ prelim_auditpol_backup.stdout | from_json }}"
+
+- name: "PRELIM | Obtain Current Interactive User Hives"
+  when: win22cis_section19
+  tags: always
+  block:
+    - name: PRELIM | Obtain Current Interactive User Hives | Retrieve live domain user SIDs from HKEY_USERS
+      ansible.windows.win_shell: "{{ hku_script }}"
+      vars:
+        hku_script: |
+          $users = (Get-ChildItem 'REGISTRY::HKEY_USERS').Name
+          $users | Where-Object {
+            $_ -match 'S-1-5-21-' -and
+            $_ -notlike '*_Classes' -and
+            $_ -notmatch 'S-1-5-18|S-1-5-19|S-1-5-20' -and
+            $_ -notmatch 'S-1-5-80-'
+          } | ForEach-Object { $_ -replace 'HKEY_USERS\\', '' }
+      changed_when: false
+      check_mode: false
+      register: prelim_current_users_loaded_hku
+
+    - name: PRELIM | Obtain Current Interactive User Hives | Set list fact for live user SIDs
+      ansible.builtin.set_fact:
+        prelim_hku_loaded_list: "{{ prelim_current_users_loaded_hku.stdout_lines }}"
+
+- name: "PRELIM | Optional Feature Discovery"
+  tags: always
+  block:
+    - name: "PRELIM | Optional Feature Discovery | Is Hyper-V Installed"
+      when: win22cis_rule_2_2_19
+      ansible.windows.win_feature_info:
+        name: Hyper-V
+      check_mode: false
+      register: prelim_win22cis_hyperv_feature
+
+    - name: "PRELIM | Optional Feature Discovery | Is The Web Server IIS Role Installed"
+      when: win22cis_rule_2_2_31 or win22cis_rule_2_2_33
+      ansible.windows.win_feature_info:
+        name: Web-Server
+      check_mode: false
+      register: prelim_win22cis_webserver_feature
+
+    - name: "PRELIM | Optional Feature Discovery | Is ADFS Installed"
+      when: win22cis_rule_2_2_31
+      ansible.windows.win_feature_info:
+        name: ADFS-Federation
+      check_mode: false
+      register: prelim_win22cis_adfs_feature
+
+    - name: "PRELIM | Optional Feature Discovery | Is Exchange Server Installed"
+      when: win22cis_rule_2_2_38
+      ansible.windows.win_service_info:
+        name: MSExchangeServiceHost
+      check_mode: false
+      register: prelim_win22cis_exchange_service
+
+    - name: "PRELIM | Optional Feature Discovery | Set The Feature Facts"
+      ansible.builtin.set_fact:
+        win22cis_hyperv_installed: "{{ prelim_win22cis_hyperv_feature.features | default([]) | selectattr('installed') | list | length > 0 }}"
+        win22cis_iis_and_web_services_installed: "{{ prelim_win22cis_webserver_feature.features | default([]) | selectattr('installed') | list | length > 0 }}"
+        win22cis_adfs_installed: "{{ prelim_win22cis_adfs_feature.features | default([]) | selectattr('installed') | list | length > 0 }}"
+        win22cis_exchange_server_running: "{{ prelim_win22cis_exchange_service.exists | default(false) }}"
