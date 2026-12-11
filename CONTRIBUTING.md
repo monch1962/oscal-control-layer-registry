@@ -92,6 +92,34 @@ This repository is a curated, vendor-neutral registry of NIST OSCAL catalogs and
    - AU/NZ applicability assessment
    - Any known limitations or caveats
 
+### Adding a Generated / Vendored Control Catalogue (e.g. CIS Kubernetes Benchmark)
+
+Some catalogs have no official OSCAL but exist as a well-defined benchmark with
+a machine-readable encoding. For these, the registry **re-derives** rather than
+hand-writes, so the catalog and its provenance are reproducible:
+
+1. **Vendor the source data** under `data/<key>/` (e.g.
+   `data/k8s-hardening/cis-2.0/`) with a `SOURCES.sha256` pin, and record the
+   authority + licence in `metadata/sources.json`.
+2. **Write a deterministic generator** `scripts/generate-<key>-catalog.py` that
+   renders the source into a valid OSCAL catalog, and a `--check` freshness mode
+   (byte-identical vs committed output) so CI can gate staleness.
+3. **Follow the provenance discipline** (see `oscal/kubernetes-hardening`): two
+   clocks (`published` = the source's release date, `last-modified` = render day,
+   never conflated), in-artifact `provenance`/`status`/`maintainer` props,
+   back-matter `rlinks` (not `links`), and source-hash-derived deterministic
+   uuids. Prefer RFC-4122-valid uuids (version/variant nibbles forced) or the
+   schema gate will reject them.
+4. **OSCAL ids must start with a letter/underscore** — numerical source ids
+   (e.g. CIS `1.1.1`) need a prefix (`cis-1.1.1`) or the schema's token regex
+   rejects them.
+5. **Be honest about provenance in the card**: if the authority does not publish
+   OSCAL and you have rendered it yourself, mark it `unofficial` /
+   `analyst-maintained`, keep the source's copyright note, and state it is for
+   planning/scoping — never present a derived catalog as the authority's OSCAL.
+6. Run `validate-catalogs.py`, the generator `--check`, and `validate-oscal.py`
+   before committing; wire the `--check` into `.github/workflows/registry-ci.yml`.
+
 ### Updating Catalog Versions
 
 If a catalog has been updated (new version released):

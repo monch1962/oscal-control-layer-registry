@@ -28,7 +28,7 @@ cards/
 │   └── GLBA-AU-Equivalents.md    [shipped]
 ├── Fintech/                Payment & financial frameworks [shipped]
 ├── Government/             Government & regulatory frameworks (FedRAMP shipped; AU-Cyber-Strategy planned)
-└── Community/              International standards (Grundschutz++, CIS) [shipped]
+└── Community/              International standards (Grundschutz++, CIS, CIS K8s benchmark) [shipped]
 
 metadata/
 ├── catalog-index.json             Machine-readable metadata (tool integration)
@@ -48,6 +48,7 @@ assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
    - NIST AI RMF (AI risk management)
    - FedRAMP baselines (US federal cloud services)
    - CIS Controls (top 18 security controls)
+   - CIS Kubernetes Benchmark v2.0.0 (131 hardening controls in OSCAL, vendored + generated)
    - Grundschutz++ (1000 German security controls in OSCAL)
 
 ✅ AU/NZ Specific Content
