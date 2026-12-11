@@ -17,7 +17,7 @@ Every claim in this registry carries a status so the README cannot over-claim:
 - **`[indexed, planned]`** — the framework matters enough to track, but the card is not curated yet. Planned catalogs are listed in this README's tree only; `metadata/catalog-index.json` contains *only* shipped cards, because the index is a projection of what actually exists. Tooling sees intent in the README, and reality in the index.
 - **`[illustrative]`** — analyst narrative (e.g. a coverage percentage in the compliance map). It is an estimate for planning, not a regulator-verified figure.
 
-There is no fabricated catalog content in this registry. Where a framework has no official OSCAL publication, the card says so plainly rather than inventing one.
+There is no fabricated catalog content in this registry. Where a framework has no official OSCAL publication, the card says so plainly rather than inventing one. Where an authority does ship OSCAL — as ASD does for E4EIT — the catalog is vendored as-shipped and labelled Official.
 
 ## Repository Structure
 
@@ -38,6 +38,7 @@ oscal-control-layer-registry/
 │   │   │   ├── Australian-ISM.md      [shipped] Australian Info Security Manual
 │   │   │   ├── NIST-to-AU-ISM.md      [shipped] NIST ↔ ISM cross-reference
 │   │   │   ├── Essential-Eight.md     [shipped] ASD top-8 mitigations
+│   │   │   ├── E4EIT.md               [shipped] ASD Essentials for Enterprise IT (official OSCAL)
 │   │   │   ├── NZ-ISM.md              [shipped] NZ Information Security Manual
 │   │   │   ├── PCI-DSS-v4.0.1-AU.md   [shipped] PCI DSS + AU/NZ context
 │   │   │   └── GLBA-AU-Equivalents.md [shipped] GLBA ↔ AU Privacy equivalence
@@ -147,7 +148,7 @@ them in `catalog-index.json` as `type: profile`. Full provenance in
 Each `[shipped]` card under `cards/` follows the template in
 `CONTRIBUTING.md`. Every card states its **OSCAL Status** honestly:
 
-- **Official OSCAL** — the authority ships an OSCAL publication (NIST, FedRAMP).
+- **Official OSCAL** — the authority ships an OSCAL publication (NIST, FedRAMP, ASD/ACSC's E4EIT).
 - **Vendor/community mapping** — no official OSCAL; a mapping exists, labelled as such.
 - **Not yet OSCAL** — no official or maintained OSCAL (ISO, PCI DSS, GLBA today).
 

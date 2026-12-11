@@ -124,6 +124,26 @@
       }
     },
     {
+      "id": "E4EIT",
+      "name": "ASD Essentials for Enterprise IT (E4EIT)",
+      "type": "catalog",
+      "version": "ESSENTIALS-ENTERPRISE-IT-1 (OSCAL v2026.10.15)",
+      "published": "15 October 2026 (ASD/ACSC)",
+      "authority": "Australian Signals Directorate — Australian Cyber Security Centre",
+      "oscalStatus": "Official — ASD ships the OSCAL catalog, eight domain profiles, eight resolved catalogs and a mapping collection for this framework.",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/AU-NZ/E4EIT.md",
+      "source": {
+        "officialUrl": "https://www.cyber.gov.au/e4eit (chapter) — https://cyber.gov.au/e4eit/oscal (OSCAL releases",
+        "oscalUrl": "https://cyber.gov.au/e4eit/oscal/v2026.10.15/artifacts/E4EIT_catalog.json"
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": "medium",
+        "notes": ""
+      }
+    },
+    {
       "id": "Energy-Supplier-Profiles",
       "name": "Energy-Supplier Profiles",
       "type": "profile",
