@@ -29,7 +29,7 @@ cards/
 │   │   ├── GLBA-AU-Equivalents.md    [shipped]
 │   │   └── E4EIT.md              [shipped]
 │   ├── Fintech/            Payment & financial frameworks [shipped]
-│   ├── Government/         Government & regulatory frameworks (FedRAMP, CIRMP, SOCI, APRA CPS 234/230, Privacy Act APPs, AESCSF shipped; AU-Cyber-Strategy planned)
+│   ├── Government/         Government & regulatory frameworks (FedRAMP, CIRMP, SOCI, APRA CPS 234/230, Privacy Act APPs, AESCSF shipped; AU-Cyber-Strategy + DSPF planned/gap)
 │   ├── Community/          International standards (Grundschutz++, CIS, CIS K8s, CIS AWS, CIS GCP, CIS Azure, CIS Linux, CIS Win-Server benchmarks) [shipped]; CIS Win-11 planned
 │   └── profiles/           reference cards for OSCAL *profiles* (Energy-Supplier-Profiles [shipped])
 
@@ -189,7 +189,7 @@ REPOSITORY STATUS
 
 Initialized:   2026-12-10
 Commits:       36
-Catalogs:      32 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation are indexed-planned)
+Catalogs:      32 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation + DSPF are indexed-planned / known gaps)
 Size:          ~300K
 License:       CC0 (public domain reference database)
 Maintainer:    David Mitchell (Mantel Group)

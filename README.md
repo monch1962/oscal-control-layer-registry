@@ -54,6 +54,7 @@ oscal-control-layer-registry/
 │   │   │   ├── APRA-CPS-234.md        [shipped] APRA CPS 234 Information Security (analyst OSCAL)
 │   │   │   ├── APRA-CPS-230.md        [shipped] APRA CPS 230 Operational Risk (analyst OSCAL)
 │   │   │   ├── Australian-Privacy-Act.md [shipped] Privacy Act 1988 APPs (official-text OSCAL)
+│   │   │   ├── Defence-Security-Principles-Framework.md [indexed, planned] AU DSPF OSCAL not yet vendorable (restricted framework)
 │   │   │   └── AU-Cyber-Strategy.md   [indexed, planned]
 │   │   └── Community/
 │   │       ├── Grundschutz-Plus-Plus.md [shipped] BSI German controls
@@ -204,6 +205,7 @@ them in `catalog-index.json` as `type: profile`. Full provenance in
 - **CIS Distribution-Independent Linux Benchmark 2.0.0** — the full 353-control Linux server-hardening catalogue rendered as OSCAL (`oscal/linux-hardening.catalog.oscal.json`), generated from linux-bench's Apache-2.0 `cfg/2.0.0` encoding. No distinct CIS Linux-workstation benchmark exists; this is the baseline for both roles.
 - **CIS Microsoft Windows Server 2022 Benchmark** — the full 444-control Windows server-hardening catalogue rendered as OSCAL (`oscal/windows-server-hardening.catalog.oscal.json`), generated from the MIT-licensed ansible-lockdown `Windows-2022-CIS` encoding.
 - **Windows 11 workstation hardening** — `[indexed, planned]`: no redistributable machine-readable CIS source exists (paid CIS-CAT); OSCAL rendering is not yet vendorable. Tracked as the card `Windows-Workstation-CIS-Hardening.md`.
+- **Defence Security Principles Framework (DSPF)** — `[indexed, planned]`: the AU Department of Defence's protective-security framework is a restricted document (DISP portal / business-case access), not freely redistributable, with no public machine-readable/OSCAL form; OSCAL rendering is therefore not vendorable. Tracked as a known gap in the card `Defence-Security-Principles-Framework.md`.
 - **Grundschutz++ (BSI)** — German controls, published in OSCAL.
 - **CIS Controls** — Center for Internet Security top 20.
 
