@@ -197,7 +197,7 @@
         "lastVerified": "2026-12-10"
       },
       "oscalSource": {
-        "url": "./oscal/cirmp-rules.catalog.json",
+        "url": "./oscal/cirmp-rules.catalog.oscal.json",
         "format": "JSON (analyst-maintained OSCAL catalog, unofficial) — vendored in this repository",
         "verificationMethod": "Curated from the compiled instrument (pinned compilation id F2026C00562), verified against the Federal Register 2026-12-10 (see oscal/VERSION-VERIFICATION.md)",
         "lastVerified": "2026-12-10"
@@ -208,7 +208,7 @@
         "verificationMethod": "Cloud Security Alliance public regulations dataset (community-hosted text of the CIRMP Rules 2023)",
         "lastVerified": "2026-12-10"
       },
-      "note": "No REGULATOR-published OSCAL catalog exists for CIRMP. This repository VENDORS an analyst-maintained, unofficial OSCAL catalogue at oscal/cirmp-rules.catalog.json (pinned compilation id F2026C00562, verified against the Federal Register 2026-12-10) for planning and cross-walk use — not as the legal basis for an assurance sign-off without counsel review. The CSA regulations dataset remains the closest community-hosted regulation text."
+      "note": "No REGULATOR-published OSCAL catalog exists for CIRMP. This repository VENDORS an analyst-maintained, unofficial OSCAL catalogue at oscal/cirmp-rules.catalog.oscal.json (pinned compilation id F2026C00562, verified against the Federal Register 2026-12-10) for planning and cross-walk use — not as the legal basis for an assurance sign-off without counsel review. The CSA regulations dataset remains the closest community-hosted regulation text."
     },
     {
       "catalogId": "soci-act",
@@ -220,7 +220,7 @@
         "lastVerified": "2026-12-10"
       },
       "oscalSource": {
-        "url": "./oscal/soci-act.catalog.json",
+        "url": "./oscal/soci-act.catalog.oscal.json",
         "format": "JSON (analyst-maintained OSCAL catalog, unofficial) — vendored in this repository",
         "verificationMethod": "Curated from the compiled instrument (pinned compilation id C2026C00213), verified against the Federal Register 2026-12-10 (see oscal/VERSION-VERIFICATION.md)",
         "lastVerified": "2026-12-10"
@@ -231,7 +231,7 @@
         "verificationMethod": "Cloud Security Alliance public regulations dataset (community-hosted statute text)",
         "lastVerified": "2026-12-10"
       },
-      "note": "No REGULATOR-published OSCAL catalog exists for the SOCI Act. This repository VENDORS an analyst-maintained, unofficial OSCAL catalogue at oscal/soci-act.catalog.json (pinned compilation id C2026C00213, verified against the Federal Register 2026-12-10) for planning and cross-walk use — not as the legal basis for an assurance sign-off without counsel review. The CSA regulations dataset remains the closest community-hosted statute text."
+      "note": "No REGULATOR-published OSCAL catalog exists for the SOCI Act. This repository VENDORS an analyst-maintained, unofficial OSCAL catalogue at oscal/soci-act.catalog.oscal.json (pinned compilation id C2026C00213, verified against the Federal Register 2026-12-10) for planning and cross-walk use — not as the legal basis for an assurance sign-off without counsel review. The CSA regulations dataset remains the closest community-hosted statute text."
     }
   ],
   "verificationNotes": {

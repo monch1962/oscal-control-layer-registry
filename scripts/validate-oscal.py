@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
-"""validate-oscal.py — validate every vendored OSCAL catalog under oscal/
+"""validate-oscal.py — validate every vendored OSCAL catalog (.oscal.json)
 against the pinned NIST OSCAL catalog schema (v1.2.3) stored in schemas/.
 
 This is the machine-readable-content gate, separate from validate-catalogs.py
 which only checks index<->card<->source consistency. It fails (exit 1) on any
 of:
   1. No NIST catalog schema at schemas/oscal_catalog_schema.json.
-  2. A vendored *.catalog.json under oscal/ is not structurally valid OSCAL
-     Catalog JSON per the pinned schema.
+  2. A vendored *.catalog.oscal.json under oscal/ — or a *.resolved-catalog
+     .oscal.json under profiles/resolved/ (the resolved-profile catalogs) — is
+     not structurally valid OSCAL Catalog JSON per the pinned schema.
+
+Filename convention: a NIST-valid OSCAL document ends in .oscal.json, with a
+type segment before it (.catalog., .profile., .resolved-catalog.). This gate
+covers the catalog-flavoured ones; validate-profiles.py covers .profile.oscal.json.
 
 The NIST OSCAL schemas use \\p{...} unicode-property regex escapes that Python's
 stdlib `re` rejects on py3.11+. We override the `pattern` keyword to use the
@@ -35,7 +40,11 @@ except ImportError:  # pragma: no cover
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OSCAL_DIR = os.path.join(REPO_ROOT, "oscal")
+RESOLVED_DIR = os.path.join(REPO_ROOT, "profiles", "resolved")
 SCHEMA_PATH = os.path.join(REPO_ROOT, "schemas", "oscal_catalog_schema.json")
+
+CATALOG_SUFFIX = ".catalog.oscal.json"
+RESOLVED_SUFFIX = ".resolved-catalog.oscal.json"
 
 
 def _pattern_regex(validator, patrn, instance, schema):
@@ -54,13 +63,16 @@ def main() -> int:
     NistValidator = extend(Draft7Validator, validators={"pattern": _pattern_regex})
     validator = NistValidator(schema, format_checker=FormatChecker())
 
-    targets = sorted(
-        os.path.join(OSCAL_DIR, fn)
-        for fn in os.listdir(OSCAL_DIR)
-        if fn.endswith(".catalog.json")
-    )
+    targets = []
+    for base in (OSCAL_DIR, RESOLVED_DIR):
+        if not os.path.isdir(base):
+            continue
+        for fn in sorted(os.listdir(base)):
+            if fn.endswith(CATALOG_SUFFIX) or fn.endswith(RESOLVED_SUFFIX):
+                targets.append(os.path.join(base, fn))
+    targets.sort()
     if not targets:
-        print("validate-oscal: FAILED — no *.catalog.json found under", OSCAL_DIR)
+        print("validate-oscal: FAILED — no *.catalog.oscal.json / *.resolved-catalog.oscal.json found")
         return 1
 
     any_fail = False

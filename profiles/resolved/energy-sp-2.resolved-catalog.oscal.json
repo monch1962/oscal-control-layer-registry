@@ -1,0 +1,3312 @@
+{
+  "catalog": {
+    "uuid": "0f61dd45-a901-5eb8-813b-8936a204257f",
+    "metadata": {
+      "title": "Resolved energy-sp-2 — flat control set as OSCAL Catalog",
+      "published": "2026-12-10T00:00:00Z",
+      "last-modified": "2026-12-10T00:00:00Z",
+      "version": "2026-12",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "status",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "unofficial"
+        },
+        {
+          "name": "maintainer",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "analyst-maintained"
+        },
+        {
+          "name": "composition",
+          "value": "CIRMP all-hazards obligations + AESCSF v2 Security Profile overlay"
+        },
+        {
+          "name": "resolved-from",
+          "value": "energy-sp-2"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "access-anti-patterns",
+        "title": "ACCESS Anti-Patterns",
+        "controls": [
+          {
+            "id": "access-ap1",
+            "title": "Identities (users) are created, and access to assets is provisioned, before confirming if the identity (user) has a genuine need for access",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identities (users) are created, and access to assets is provisioned, before confirming if the identity (user) has a genuine need for access"
+              }
+            ]
+          },
+          {
+            "id": "access-ap11",
+            "title": "Identities (users) are not prohibited (by organisational policy) from connecting to critical assets using unknown or unauthorised assets",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identities (users) are not prohibited (by organisational policy) from connecting to critical assets using unknown or unauthorised assets"
+              }
+            ]
+          },
+          {
+            "id": "access-ap2",
+            "title": "A complete and current register of identities (users) with privileged access is not maintained",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A complete and current register of identities (users) with privileged access is not maintained"
+              }
+            ]
+          },
+          {
+            "id": "access-ap3",
+            "title": "Identity (user) deprovisioning is not informed and supported by organisational risk criteria (RISK-2d, RISK-3b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identity (user) deprovisioning is not informed and supported by organisational risk criteria (RISK-2d, RISK-3b)"
+              }
+            ]
+          },
+          {
+            "id": "access-ap4",
+            "title": "Non-public, Internet-facing assets can be accessed using single-factor authentication",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Non-public, Internet-facing assets can be accessed using single-factor authentication"
+              }
+            ]
+          },
+          {
+            "id": "access-ap5",
+            "title": "Privileged access to one or more assets is provisioned by default",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Privileged access to one or more assets is provisioned by default"
+              }
+            ]
+          },
+          {
+            "id": "access-ap6",
+            "title": "Identities (users) have been provisioned with access to assets which breaches a segregation of duties requirement",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identities (users) have been provisioned with access to assets which breaches a segregation of duties requirement"
+              }
+            ]
+          },
+          {
+            "id": "access-ap7",
+            "title": "Identities (users) cannot be individually identified and attributed to a person",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identities (users) cannot be individually identified and attributed to a person"
+              }
+            ]
+          },
+          {
+            "id": "access-ap8",
+            "title": "Unusual or suspicious access to assets is not monitored by security monitoring solutions",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Unusual or suspicious access to assets is not monitored by security monitoring solutions"
+              }
+            ]
+          },
+          {
+            "id": "access-ap9",
+            "title": "Unknown or unauthorised identities (users) and assets can connect to known assets",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Unknown or unauthorised identities (users) and assets can connect to known assets"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "architecture-anti-patterns",
+        "title": "ARCHITECTURE Anti-Patterns",
+        "controls": [
+          {
+            "id": "architecture-ap1",
+            "title": "Operational assets can route traffic directly to the Internet",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Operational assets can route traffic directly to the Internet"
+              }
+            ]
+          },
+          {
+            "id": "architecture-ap2",
+            "title": "Remote or third-party access to assets circumvents network security controls",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Remote or third-party access to assets circumvents network security controls"
+              }
+            ]
+          },
+          {
+            "id": "architecture-ap3",
+            "title": "Critical assets cannot be isolated from non-critical assets in response to a cybersecurity threat or incident",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Critical assets cannot be isolated from non-critical assets in response to a cybersecurity threat or incident"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "asset-anti-patterns",
+        "title": "ASSET Anti-Patterns",
+        "controls": [
+          {
+            "id": "asset-ap1",
+            "title": "Changes to Internet-facing assets are not assessed or tested to identify potential cybersecurity vulnerabilities arising from the change itself, prior to implementation",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Changes to Internet-facing assets are not assessed or tested to identify potential cybersecurity vulnerabilities arising from the change itself, prior to implementation"
+              }
+            ]
+          },
+          {
+            "id": "asset-ap2",
+            "title": "The management of asset inventories is not linked to data governance or business impact assessment activities (ASSET-1a, PRIVACY-AP1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The management of asset inventories is not linked to data governance or business impact assessment activities (ASSET-1a, PRIVACY-AP1)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "address-cybersecurity-in-continuity-of-operations",
+        "title": "Address Cybersecurity in Continuity of Operations",
+        "controls": [
+          {
+            "id": "response-4a",
+            "title": "Continuity plans are developed to sustain and restore operation of the function if a cybersecurity event or incident occurs, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Continuity plans are developed to sustain and restore operation of the function if a cybersecurity event or incident occurs, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "response-4b",
+            "title": "Data backups are available and tested, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Data backups are available and tested, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "response-4c",
+            "title": "IT and OT assets requiring spares are identified, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "IT and OT assets requiring spares are identified, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "response-4d",
+            "title": "Continuity plans address potential impacts from cybersecurity incidents",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Continuity plans address potential impacts from cybersecurity incidents"
+              }
+            ]
+          },
+          {
+            "id": "response-4e",
+            "title": "The assets and activities necessary to sustain minimum operations of the function are identified and documented in continuity plans",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The assets and activities necessary to sustain minimum operations of the function are identified and documented in continuity plans"
+              }
+            ]
+          },
+          {
+            "id": "response-4f",
+            "title": "Continuity plans address IT, OT, and information assets that are important to the delivery of the function, including the availability of backup data and replacement, redundant, and spare IT and OT assets",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Continuity plans address IT, OT, and information assets that are important to the delivery of the function, including the availability of backup data and replacement, redundant, and spare IT and OT assets"
+              }
+            ]
+          },
+          {
+            "id": "response-4g",
+            "title": "Recovery time objectives (RTOs) and recovery point objectives (RPOs) for assets that are important to the delivery of the function are incorporated into continuity plans",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Recovery time objectives (RTOs) and recovery point objectives (RPOs) for assets that are important to the delivery of the function are incorporated into continuity plans"
+              }
+            ]
+          },
+          {
+            "id": "response-4h",
+            "title": "Cybersecurity incident criteria that trigger the execution of continuity plans are established and communicated to incident response and continuity management personnel",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity incident criteria that trigger the execution of continuity plans are established and communicated to incident response and continuity management personnel"
+              }
+            ]
+          },
+          {
+            "id": "response-4i",
+            "title": "Continuity plans are tested through evaluations and exercises periodically and according to defined triggers, such as system changes and external events",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Continuity plans are tested through evaluations and exercises periodically and according to defined triggers, such as system changes and external events"
+              }
+            ]
+          },
+          {
+            "id": "response-4j",
+            "title": "Cybersecurity controls protecting backup data are equivalent to or more rigorous than controls protecting source data",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity controls protecting backup data are equivalent to or more rigorous than controls protecting source data"
+              }
+            ]
+          },
+          {
+            "id": "response-4k",
+            "title": "Data backups are logically or physically separated from source data",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Data backups are logically or physically separated from source data"
+              }
+            ]
+          },
+          {
+            "id": "response-4l",
+            "title": "Spares for selected IT and OT assets are available",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Spares for selected IT and OT assets are available"
+              }
+            ]
+          },
+          {
+            "id": "response-4n",
+            "title": "Continuity plan exercises address higher priority risks",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Continuity plan exercises address higher priority risks"
+              }
+            ]
+          },
+          {
+            "id": "response-4p",
+            "title": "Continuity plans are periodically reviewed and updated",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Continuity plans are periodically reviewed and updated"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "analyse-cyber-risk",
+        "title": "Analyse Cyber Risk",
+        "controls": [
+          {
+            "id": "risk-3a",
+            "title": "Cyber risks are prioritised based on estimated impact, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cyber risks are prioritised based on estimated impact, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "risk-3b",
+            "title": "Defined criteria are used to prioritise cyber risks (for example, impact to the organisation, impact to the community, likelihood, susceptibility, risk tolerance)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Defined criteria are used to prioritise cyber risks (for example, impact to the organisation, impact to the community, likelihood, susceptibility, risk tolerance)"
+              }
+            ]
+          },
+          {
+            "id": "risk-3c",
+            "title": "A defined method is used to estimate impact for higher priority cyber risks (for example, comparison to actual events, risk quantification)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A defined method is used to estimate impact for higher priority cyber risks (for example, comparison to actual events, risk quantification)"
+              }
+            ]
+          },
+          {
+            "id": "risk-3d",
+            "title": "Defined methods are used to analyse higher priority cyber risks (for example, analysing the prevalence of types of attacks to estimate likelihood, using the results of controls assessments to estimate susceptibility)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Defined methods are used to analyse higher priority cyber risks (for example, analysing the prevalence of types of attacks to estimate likelihood, using the results of controls assessments to estimate susceptibility)"
+              }
+            ]
+          },
+          {
+            "id": "risk-3e",
+            "title": "Organisational stakeholders from appropriate operations and business functions participate in the analysis of higher priority cyber risks",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Organisational stakeholders from appropriate operations and business functions participate in the analysis of higher priority cyber risks"
+              }
+            ]
+          },
+          {
+            "id": "risk-3f",
+            "title": "Cyber risks are removed from the risk register or other artifact used to document and manage identified risks when they no longer require tracking or response",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cyber risks are removed from the risk register or other artifact used to document and manage identified risks when they no longer require tracking or response"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "analyse-cybersecurity-events-and-declare-incidents",
+        "title": "Analyse Cybersecurity Events and Declare Incidents",
+        "controls": [
+          {
+            "id": "response-2a",
+            "title": "Criteria for declaring cybersecurity incidents are established, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Criteria for declaring cybersecurity incidents are established, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "response-2b",
+            "title": "Cybersecurity events are analysed to support the declaration of cybersecurity incidents, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity events are analysed to support the declaration of cybersecurity incidents, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "response-2c",
+            "title": "Cybersecurity incident declaration criteria are formally established based on potential impact to the function",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity incident declaration criteria are formally established based on potential impact to the function"
+              }
+            ]
+          },
+          {
+            "id": "response-2d",
+            "title": "Cybersecurity events are declared to be incidents based on established criteria",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity events are declared to be incidents based on established criteria"
+              }
+            ]
+          },
+          {
+            "id": "response-2e",
+            "title": "Cybersecurity incident declaration criteria are updated periodically and according to defined triggers, such as organisational changes, lessons learned from plan execution, or newly identified threats",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity incident declaration criteria are updated periodically and according to defined triggers, such as organisational changes, lessons learned from plan execution, or newly identified threats"
+              }
+            ]
+          },
+          {
+            "id": "response-2f",
+            "title": "There is a repository where cybersecurity events and incidents are documented and tracked to closure",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "There is a repository where cybersecurity events and incidents are documented and tracked to closure"
+              }
+            ]
+          },
+          {
+            "id": "response-2g",
+            "title": "Internal and external stakeholders (for example, executives, attorneys, government agencies, connected organisations, vendors, sector organisations, regulators) are identified and notified of incidents based on situational awareness reporting requirements (SITUATION-3d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Internal and external stakeholders (for example, executives, attorneys, government agencies, connected organisations, vendors, sector organisations, regulators) are identified and notified of incidents based on situational awareness reporting requirements (SITUATION-3d)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "assign-cybersecurity-responsibilities",
+        "title": "Assign Cybersecurity Responsibilities",
+        "controls": [
+          {
+            "id": "workforce-3a",
+            "title": "Cybersecurity responsibilities for the function are identified, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity responsibilities for the function are identified, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "workforce-3b",
+            "title": "Cybersecurity responsibilities are assigned to specific people, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity responsibilities are assigned to specific people, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "workforce-3c",
+            "title": "Cybersecurity responsibilities are assigned to specific roles, including external service providers",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity responsibilities are assigned to specific roles, including external service providers"
+              }
+            ]
+          },
+          {
+            "id": "workforce-3d",
+            "title": "Cybersecurity responsibilities are documented",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity responsibilities are documented"
+              }
+            ]
+          },
+          {
+            "id": "workforce-3e",
+            "title": "Cybersecurity responsibilities and job requirements are reviewed and updated periodically and according to defined triggers, such as system changes and changes to organisational structure",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity responsibilities and job requirements are reviewed and updated periodically and according to defined triggers, such as system changes and changes to organisational structure"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "control-logical-access",
+        "title": "Control Logical Access",
+        "controls": [
+          {
+            "id": "access-2a",
+            "title": "Logical access controls are implemented, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logical access controls are implemented, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "access-2b",
+            "title": "Logical access privileges are revoked when no longer needed, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logical access privileges are revoked when no longer needed, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "access-2c",
+            "title": "Logical access requirements are established and maintained (for example, rules for which types of entities are allowed to access an asset, limits of allowed access, constraints on remote access, authentication parameters)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logical access requirements are established and maintained (for example, rules for which types of entities are allowed to access an asset, limits of allowed access, constraints on remote access, authentication parameters)"
+              }
+            ]
+          },
+          {
+            "id": "access-2d",
+            "title": "Logical access requirements incorporate the principle of least privilege",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logical access requirements incorporate the principle of least privilege"
+              }
+            ]
+          },
+          {
+            "id": "access-2e",
+            "title": "Logical access requirements incorporate the principle of separation of duties",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logical access requirements incorporate the principle of separation of duties"
+              }
+            ]
+          },
+          {
+            "id": "access-2f",
+            "title": "Logical access requests are reviewed and approved by the asset owner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logical access requests are reviewed and approved by the asset owner"
+              }
+            ]
+          },
+          {
+            "id": "access-2g",
+            "title": "Logical access privileges that pose higher risk to the function receive additional scrutiny and monitoring",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logical access privileges that pose higher risk to the function receive additional scrutiny and monitoring"
+              }
+            ]
+          },
+          {
+            "id": "access-2h",
+            "title": "Logical access privileges are reviewed and updated to ensure conformance with access requirements periodically and according to defined triggers, such as changes to organisational structure, and after any temporary elevation of privileges",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logical access privileges are reviewed and updated to ensure conformance with access requirements periodically and according to defined triggers, such as changes to organisational structure, and after any temporary elevation of privileges"
+              }
+            ]
+          },
+          {
+            "id": "access-2i",
+            "title": "Anomalous logical access attempts are monitored as indicators of cybersecurity events",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Anomalous logical access attempts are monitored as indicators of cybersecurity events"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "control-physical-access",
+        "title": "Control Physical Access",
+        "controls": [
+          {
+            "id": "access-3a",
+            "title": "Physical access controls (such as fences, locks, and signage) are implemented, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Physical access controls (such as fences, locks, and signage) are implemented, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "access-3b",
+            "title": "Physical access privileges are revoked when no longer needed, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Physical access privileges are revoked when no longer needed, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "access-3c",
+            "title": "Physical access logs are maintained, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Physical access logs are maintained, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "access-3d",
+            "title": "Physical access requirements are established and maintained (for example, rules for who is allowed to access an asset, how access is granted, limits of allowed access)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Physical access requirements are established and maintained (for example, rules for who is allowed to access an asset, how access is granted, limits of allowed access)"
+              }
+            ]
+          },
+          {
+            "id": "access-3e",
+            "title": "Physical access requirements incorporate the principle of least privilege",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Physical access requirements incorporate the principle of least privilege"
+              }
+            ]
+          },
+          {
+            "id": "access-3f",
+            "title": "Physical access requirements incorporate the principle of separation of duties",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Physical access requirements incorporate the principle of separation of duties"
+              }
+            ]
+          },
+          {
+            "id": "access-3g",
+            "title": "Physical access requests are reviewed and approved by the asset owner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Physical access requests are reviewed and approved by the asset owner"
+              }
+            ]
+          },
+          {
+            "id": "access-3h",
+            "title": "Physical access privileges that pose higher risk to the function receive additional scrutiny and monitoring",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Physical access privileges that pose higher risk to the function receive additional scrutiny and monitoring"
+              }
+            ]
+          },
+          {
+            "id": "access-3i",
+            "title": "Physical access privileges are reviewed and updated",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Physical access privileges are reviewed and updated"
+              }
+            ]
+          },
+          {
+            "id": "access-3j",
+            "title": "Physical access is monitored to identify potential cybersecurity events",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Physical access is monitored to identify potential cybersecurity events"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cyber-and-information-security",
+        "title": "Cyber and information security",
+        "controls": [
+          {
+            "id": "CIRMP-S8",
+            "title": "Cyber and information security hazards",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The responsible entity must establish and maintain a process or system in its CIRMP to, so far as reasonably practicable: minimise or eliminate any material risk of a cyber and information security hazard occurring; and mitigate the relevant impact of such a hazard on the asset. Within 12 months after the end of the applicable period (s.4(2)), the entity must comply with one of the frameworks in the s.8(4) table (AS ISO/IEC 27001:2015; ASD Essential Eight Maturity Model at maturity level one; the NIST Framework for Improving Critical Infrastructure Cybersecurity; the US DoE Cybersecurity Capability Maturity Model at Maturity Indicator Level 1; or the 2020-21 AESCSF Framework Core at Security Profile 1) or an equivalent framework, and must have regard to whether the CIRMP describes the cyber and information security hazards that could have a relevant impact."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.8"
+              }
+            ],
+            "props": [
+              {
+                "name": "aescsf-contributes-to",
+                "ns": "https://cirmp-soci.example/energy/crosswalk",
+                "value": "architecture-1g,architecture-3h,architecture-3k,risk-4c"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cyber-and-information-security-enhanced",
+        "title": "Cyber and information security (enhanced)",
+        "controls": [
+          {
+            "id": "CIRMP-S8A",
+            "title": "Cyber and information security hazards — enhanced requirements",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "For a CI asset specified in subsection 4A(1) (enhanced requirements), the responsible entity must establish and maintain a process or system in its CIRMP, so far as reasonably practicable, to minimise or eliminate material risks arising from: failure to patch or update operating or security systems in a timely manner; failure to replace legacy systems or adequately mitigate risks from redundant, unsupported, obsolete or discontinued components or technology; deployment or hosting of advanced, novel or emerging technology in a manner that could prejudice the asset's availability, integrity, reliability or confidentiality; and use of such technology against the asset. It must also comply with one of the enhanced frameworks in the s.8A(3) table (AS ISO/IEC 27001:2023; Essential Eight Maturity Model at maturity level two; NIST CSF 2.0; US DoE C2M2 v2.1 at Maturity Indicator Level 2; or the 2023 AESCSF Framework Core at Security Profile 2) or an equivalent, and have regard to whether the CIRMP contains appropriate measures to minimise or eliminate material risks."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.8A"
+              }
+            ],
+            "props": [
+              {
+                "name": "aescsf-contributes-to",
+                "ns": "https://cirmp-soci.example/energy/crosswalk",
+                "value": "threat-1l,asset-3d,asset-4e,asset-1g"
+              }
+            ]
+          },
+          {
+            "id": "CIRMP-S8B",
+            "title": "Credential compromise hazards",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "For a CI asset specified in subsection 4A(1), where the entity complies with a framework that does not require phishing-resistant multi-factor authentication, the entity must establish and maintain a process or system in its CIRMP to: outline the systems or networks where phishing-resistant MFA is required; minimise or eliminate any material risk of a credential compromise hazard; and mitigate its relevant impact. Under s.8B(4)-(5) the entity must implement phishing-resistant MFA controls for those systems/networks and centrally log, monitor and routinely review both successful and unsuccessful MFA attempts."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.8B"
+              }
+            ],
+            "props": [
+              {
+                "name": "aescsf-contributes-to",
+                "ns": "https://cirmp-soci.example/energy/crosswalk",
+                "value": "access-1h,access-1i,access-ap4"
+              }
+            ]
+          },
+          {
+            "id": "CIRMP-S8C",
+            "title": "Lateral movement hazards",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "For a CI asset specified in subsection 4A(1), the responsible entity must establish and maintain a process or system in its CIRMP to: identify and maintain an inventory of critical systems and how they are connected with other critical systems or computers; recover and restore critical systems if an incident has had or is having a relevant impact; ensure continued availability of the asset while rebuilding or restoring critical systems; and, so far as reasonably practicable, minimise or eliminate any material risk of a lateral movement hazard and mitigate its relevant impact."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.8C"
+              }
+            ],
+            "props": [
+              {
+                "name": "aescsf-contributes-to",
+                "ns": "https://cirmp-soci.example/energy/crosswalk",
+                "value": "architecture-2b,architecture-2h,architecture-2e,access-2d"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "detect-cybersecurity-events",
+        "title": "Detect Cybersecurity Events",
+        "controls": [
+          {
+            "id": "response-1a",
+            "title": "Detected cybersecurity events are reported to a specified person or role and documented, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Detected cybersecurity events are reported to a specified person or role and documented, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "response-1b",
+            "title": "Criteria are established for cybersecurity event detection (for example, what constitutes a cybersecurity event, where to look for cybersecurity events)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Criteria are established for cybersecurity event detection (for example, what constitutes a cybersecurity event, where to look for cybersecurity events)"
+              }
+            ]
+          },
+          {
+            "id": "response-1c",
+            "title": "Cybersecurity events are documented based on the established criteria",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity events are documented based on the established criteria"
+              }
+            ]
+          },
+          {
+            "id": "response-1f",
+            "title": "Situational awareness for the function is monitored to support the identification of cybersecurity events",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Situational awareness for the function is monitored to support the identification of cybersecurity events"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "develop-cybersecurity-workforce",
+        "title": "Develop Cybersecurity Workforce",
+        "controls": [
+          {
+            "id": "workforce-4a",
+            "title": "Cybersecurity training is made available to personnel with assigned cybersecurity responsibilities, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity training is made available to personnel with assigned cybersecurity responsibilities, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "workforce-4b",
+            "title": "Cybersecurity knowledge, skill, and ability requirements and gaps are identified for both current and future operational needs, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity knowledge, skill, and ability requirements and gaps are identified for both current and future operational needs, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "workforce-4c",
+            "title": "Identified cybersecurity knowledge, skill, and ability gaps are addressed through training, recruiting, and retention efforts",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identified cybersecurity knowledge, skill, and ability gaps are addressed through training, recruiting, and retention efforts"
+              }
+            ]
+          },
+          {
+            "id": "workforce-4d",
+            "title": "Cybersecurity training is provided as a prerequisite to granting access to assets that are important to the delivery of the function",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity training is provided as a prerequisite to granting access to assets that are important to the delivery of the function"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "establish-cybersecurity-program-strategy",
+        "title": "Establish Cybersecurity Program Strategy",
+        "controls": [
+          {
+            "id": "program-1a",
+            "title": "The organisation has a cybersecurity program strategy, which may be developed and managed in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The organisation has a cybersecurity program strategy, which may be developed and managed in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "program-1b",
+            "title": "The cybersecurity program strategy defines goals and objectives for the organisation’s cybersecurity activities",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The cybersecurity program strategy defines goals and objectives for the organisation’s cybersecurity activities"
+              }
+            ]
+          },
+          {
+            "id": "program-1c",
+            "title": "The cybersecurity program strategy and priorities are documented and aligned with the organisation’s mission, strategic objectives, and risk to critical infrastructure",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The cybersecurity program strategy and priorities are documented and aligned with the organisation’s mission, strategic objectives, and risk to critical infrastructure"
+              }
+            ]
+          },
+          {
+            "id": "program-1d",
+            "title": "The cybersecurity program strategy defines the organisation’s approach to provide program oversight and governance for cybersecurity activities",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The cybersecurity program strategy defines the organisation’s approach to provide program oversight and governance for cybersecurity activities"
+              }
+            ]
+          },
+          {
+            "id": "program-1e",
+            "title": "The cybersecurity program strategy defines the structure and organisation of the cybersecurity program",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The cybersecurity program strategy defines the structure and organisation of the cybersecurity program"
+              }
+            ]
+          },
+          {
+            "id": "program-1f",
+            "title": "The cybersecurity program strategy identifies standards and guidelines intended to be followed by the program",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The cybersecurity program strategy identifies standards and guidelines intended to be followed by the program"
+              }
+            ]
+          },
+          {
+            "id": "program-1g",
+            "title": "The cybersecurity program strategy identifies any applicable compliance requirements that must be satisfied by the program (for example, NERC CIP, TSA Pipeline Security Guidelines, PCI DSS, ISO, DoD CMMC)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The cybersecurity program strategy identifies any applicable compliance requirements that must be satisfied by the program (for example, NERC CIP, TSA Pipeline Security Guidelines, PCI DSS, ISO, DoD CMMC)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "establish-identities-and-manage-authentication",
+        "title": "Establish Identities and Manage Authentication",
+        "controls": [
+          {
+            "id": "access-1a",
+            "title": "Identities are provisioned, at least in an ad hoc manner, for personnel and other entities such as services and devices that require access to assets (note that this does not preclude shared identities)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identities are provisioned, at least in an ad hoc manner, for personnel and other entities such as services and devices that require access to assets (note that this does not preclude shared identities)"
+              }
+            ]
+          },
+          {
+            "id": "access-1b",
+            "title": "Credentials (such as passwords, smartcards, certificates, and keys) are issued for personnel and other entities that require access to assets, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Credentials (such as passwords, smartcards, certificates, and keys) are issued for personnel and other entities that require access to assets, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "access-1c",
+            "title": "Identities are deprovisioned, at least in an ad hoc manner, when no longer required",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identities are deprovisioned, at least in an ad hoc manner, when no longer required"
+              }
+            ]
+          },
+          {
+            "id": "access-1d",
+            "title": "Password strength and reuse restrictions are defined and enforced",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Password strength and reuse restrictions are defined and enforced"
+              }
+            ]
+          },
+          {
+            "id": "access-1e",
+            "title": "Identity repositories are reviewed and updated periodically and according to defined triggers, such as system changes and changes to organisational structure",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identity repositories are reviewed and updated periodically and according to defined triggers, such as system changes and changes to organisational structure"
+              }
+            ]
+          },
+          {
+            "id": "access-1f",
+            "title": "Identities are deprovisioned within organisation-defined time thresholds when no longer required",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identities are deprovisioned within organisation-defined time thresholds when no longer required"
+              }
+            ]
+          },
+          {
+            "id": "access-1g",
+            "title": "The use of privileged credentials is limited to processes for which they are required",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The use of privileged credentials is limited to processes for which they are required"
+              }
+            ]
+          },
+          {
+            "id": "access-1h",
+            "title": "Stronger credentials, multifactor authentication, or single use credentials are required for higher risk access (such as privileged accounts, service accounts, shared accounts, and remote access)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Stronger credentials, multifactor authentication, or single use credentials are required for higher risk access (such as privileged accounts, service accounts, shared accounts, and remote access)"
+              }
+            ]
+          },
+          {
+            "id": "access-1j",
+            "title": "Identities are disabled after a defined period of inactivity, where feasible",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identities are disabled after a defined period of inactivity, where feasible"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "establish-and-maintain-cyber-risk-management-strategy-and-program",
+        "title": "Establish and Maintain Cyber Risk Management Strategy and Program",
+        "controls": [
+          {
+            "id": "risk-1a",
+            "title": "The organisation has a strategy for cyber risk management, which may be developed and managed in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The organisation has a strategy for cyber risk management, which may be developed and managed in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "risk-1b",
+            "title": "A strategy for cyber risk management is established and maintained in alignment with the organisation’s cybersecurity program strategy (PROGRAM-1b) and enterprise architecture",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A strategy for cyber risk management is established and maintained in alignment with the organisation’s cybersecurity program strategy (PROGRAM-1b) and enterprise architecture"
+              }
+            ]
+          },
+          {
+            "id": "risk-1c",
+            "title": "The cyber risk management program is established and maintained to perform cyber risk management activities according to the cyber risk management strategy",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The cyber risk management program is established and maintained to perform cyber risk management activities according to the cyber risk management strategy"
+              }
+            ]
+          },
+          {
+            "id": "risk-1d",
+            "title": "Information from RISK domain activities is communicated to relevant stakeholders",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Information from RISK domain activities is communicated to relevant stakeholders"
+              }
+            ]
+          },
+          {
+            "id": "risk-1e",
+            "title": "Governance for the cyber risk management program is established and maintained",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Governance for the cyber risk management program is established and maintained"
+              }
+            ]
+          },
+          {
+            "id": "risk-1f",
+            "title": "Senior management sponsorship for the cyber risk management program is visible and active",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Senior management sponsorship for the cyber risk management program is visible and active"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "establish-and-maintain-cybersecurity-architecture-strategy-and-program",
+        "title": "Establish and Maintain Cybersecurity Architecture Strategy and Program",
+        "controls": [
+          {
+            "id": "architecture-1a",
+            "title": "The organisation has a strategy for cybersecurity architecture, which may be developed and managed in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The organisation has a strategy for cybersecurity architecture, which may be developed and managed in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "architecture-1b",
+            "title": "A strategy for cybersecurity architecture is established and maintained in alignment with the organisation’s cybersecurity program strategy (PROGRAM-1b) and enterprise architecture",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A strategy for cybersecurity architecture is established and maintained in alignment with the organisation’s cybersecurity program strategy (PROGRAM-1b) and enterprise architecture"
+              }
+            ]
+          },
+          {
+            "id": "architecture-1c",
+            "title": "A documented cybersecurity architecture is established and maintained that includes IT and OT systems and networks and aligns with system and asset categorisation and prioritisation",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A documented cybersecurity architecture is established and maintained that includes IT and OT systems and networks and aligns with system and asset categorisation and prioritisation"
+              }
+            ]
+          },
+          {
+            "id": "architecture-1d",
+            "title": "Governance for cybersecurity architecture (such as an architecture review process) is established and maintained that includes provisions for periodic architectural reviews and an exceptions process",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Governance for cybersecurity architecture (such as an architecture review process) is established and maintained that includes provisions for periodic architectural reviews and an exceptions process"
+              }
+            ]
+          },
+          {
+            "id": "architecture-1e",
+            "title": "Senior management sponsorship for the cybersecurity architecture program is visible and active",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Senior management sponsorship for the cybersecurity architecture program is visible and active"
+              }
+            ]
+          },
+          {
+            "id": "architecture-1f",
+            "title": "The cybersecurity architecture establishes and maintains cybersecurity requirements for the organisation’s assets",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The cybersecurity architecture establishes and maintains cybersecurity requirements for the organisation’s assets"
+              }
+            ]
+          },
+          {
+            "id": "architecture-1g",
+            "title": "Cybersecurity controls are selected and implemented to meet cybersecurity requirements",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity controls are selected and implemented to meet cybersecurity requirements"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "establish-and-maintain-cybersecurity-program",
+        "title": "Establish and Maintain Cybersecurity Program",
+        "controls": [
+          {
+            "id": "program-2a",
+            "title": "Senior management with proper authority provides support for the cybersecurity program, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Senior management with proper authority provides support for the cybersecurity program, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "program-2b",
+            "title": "The cybersecurity program is established according to the cybersecurity program strategy",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The cybersecurity program is established according to the cybersecurity program strategy"
+              }
+            ]
+          },
+          {
+            "id": "program-2c",
+            "title": "Senior management sponsorship for the cybersecurity program is visible and active",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Senior management sponsorship for the cybersecurity program is visible and active"
+              }
+            ]
+          },
+          {
+            "id": "program-2d",
+            "title": "Senior management sponsorship is provided for the development, maintenance, and enforcement of cybersecurity policies",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Senior management sponsorship is provided for the development, maintenance, and enforcement of cybersecurity policies"
+              }
+            ]
+          },
+          {
+            "id": "program-2e",
+            "title": "Responsibility for the cybersecurity program is assigned to a role with sufficient authority",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Responsibility for the cybersecurity program is assigned to a role with sufficient authority"
+              }
+            ]
+          },
+          {
+            "id": "program-2f",
+            "title": "Stakeholders for cybersecurity program management activities are identified and involved",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Stakeholders for cybersecurity program management activities are identified and involved"
+              }
+            ]
+          },
+          {
+            "id": "program-2i",
+            "title": "The cybersecurity program addresses and enables the achievement of legal and regulatory compliance, as appropriate",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The cybersecurity program addresses and enables the achievement of legal and regulatory compliance, as appropriate"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "establish-and-maintain-situational-awareness",
+        "title": "Establish and Maintain Situational Awareness",
+        "controls": [
+          {
+            "id": "situation-3a",
+            "title": "Methods of communicating the current state of cybersecurity for the function are established and maintained",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Methods of communicating the current state of cybersecurity for the function are established and maintained"
+              }
+            ]
+          },
+          {
+            "id": "situation-3b",
+            "title": "Monitoring data are aggregated to provide an understanding of the operational state of the function",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Monitoring data are aggregated to provide an understanding of the operational state of the function"
+              }
+            ]
+          },
+          {
+            "id": "situation-3c",
+            "title": "Relevant information from across the organisation is available to enhance situational awareness",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Relevant information from across the organisation is available to enhance situational awareness"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "general",
+        "title": "General",
+        "controls": [
+          {
+            "id": "CIRMP-S6",
+            "title": "Material risk (definition)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Material risk for a critical infrastructure asset includes: (a) a stoppage or major slowdown of the asset's function for an unmanageable period; (b) a substantive loss of access to, or deliberate or accidental manipulation of, a critical component of the asset; (c) an interference with the asset's operational technology or information communication technology essential to its function; (d) the storage, transmission or processing of sensitive operational information outside Australia; (e) remote access to operational control or operational monitoring systems of the asset; and (f) impact to the availability, integrity, reliability or confidentiality of the data storage system holding business critical data."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.6"
+              }
+            ]
+          },
+          {
+            "id": "CIRMP-S7",
+            "title": "General — all hazards",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The responsible entity must establish and maintain a process or system in its CIRMP to: identify the operational context of the asset; identify the material risks to the asset; so far as reasonably practicable, minimise or eliminate the material risks and mitigate the relevant impact of each hazard on the asset; review the CIRMP to ensure compliance with s.30AE of the Act; and keep the CIRMP current to comply with s.30AF. It must also have regard to whether the CIRMP describes the outcome of the risk identification, interdependencies between the asset and other critical infrastructure assets, the positions responsible for developing/reviewing the CIRMP and their contact details, the risk management methodology used, and the circumstances in which the CIRMP will be reviewed."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.7"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "general-enhanced",
+        "title": "General (enhanced)",
+        "controls": [
+          {
+            "id": "CIRMP-S6A",
+            "title": "Additional material risks — enhanced requirements",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "For a CI asset specified in subsection 4A(1) (enhanced requirements), the responsible entity must establish and maintain a process or system in its CIRMP to, so far as reasonably practicable, minimise or eliminate the additional material risks: (a) any impairment of the asset's functions that could prejudice Australia's social stability, economic stability, national security or defence; (b) compromise or impairment of the asset's functions due to or in connection with foreign ownership, control or influence (FOCI); (c) offshore or remote access to critical components; and (d) offshore or remote access to business critical data."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.6A"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "identify-cyber-risk",
+        "title": "Identify Cyber Risk",
+        "controls": [
+          {
+            "id": "risk-2a",
+            "title": "Cyber risks are identified, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cyber risks are identified, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "risk-2b",
+            "title": "A defined method is used to identify cyber risks",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A defined method is used to identify cyber risks"
+              }
+            ]
+          },
+          {
+            "id": "risk-2c",
+            "title": "Stakeholders from appropriate operations and business areas participate in the identification of cyber risks",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Stakeholders from appropriate operations and business areas participate in the identification of cyber risks"
+              }
+            ]
+          },
+          {
+            "id": "risk-2d",
+            "title": "Identified cyber risks are consolidated into categories (for example, data breaches, insider mistakes, ransomware, OT control takeover) to facilitate management at the category level",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identified cyber risks are consolidated into categories (for example, data breaches, insider mistakes, ransomware, OT control takeover) to facilitate management at the category level"
+              }
+            ]
+          },
+          {
+            "id": "risk-2e",
+            "title": "Cyber risk categories and cyber risks are documented in a risk register or other artifact",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cyber risk categories and cyber risks are documented in a risk register or other artifact"
+              }
+            ]
+          },
+          {
+            "id": "risk-2f",
+            "title": "Cyber risk categories and cyber risks are assigned to risk owners",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cyber risk categories and cyber risks are assigned to risk owners"
+              }
+            ]
+          },
+          {
+            "id": "risk-2g",
+            "title": "Cyber risk identification activities are performed periodically and according to defined triggers, such as system changes and external events",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cyber risk identification activities are performed periodically and according to defined triggers, such as system changes and external events"
+              }
+            ]
+          },
+          {
+            "id": "risk-2k",
+            "title": "Information from THIRD-PARTIES domain activities is used to update cyber risks and identify new risks",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Information from THIRD-PARTIES domain activities is used to update cyber risks and identify new risks"
+              }
+            ]
+          },
+          {
+            "id": "risk-2m",
+            "title": "Cyber risk identification considers risks that may arise from or impact critical infrastructure or other interdependent organisations",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cyber risk identification considers risks that may arise from or impact critical infrastructure or other interdependent organisations"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "identify-and-prioritise-third-parties",
+        "title": "Identify and Prioritise Third Parties",
+        "controls": [
+          {
+            "id": "third-parties-1a",
+            "title": "Important IT and OT third-party dependencies are identified (that is, internal and external parties on which the delivery of the function depends, including operating partners), at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Important IT and OT third-party dependencies are identified (that is, internal and external parties on which the delivery of the function depends, including operating partners), at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-1b",
+            "title": "Third parties that have access to, control of, or custody of any IT, OT, or information assets that are important to the delivery of the function are identified, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Third parties that have access to, control of, or custody of any IT, OT, or information assets that are important to the delivery of the function are identified, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-1c",
+            "title": "A defined method is followed to identify risks arising from suppliers and other third parties",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A defined method is followed to identify risks arising from suppliers and other third parties"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-1d",
+            "title": "Third parties are prioritised according to established criteria (for example, importance to the delivery of the function, impact of a compromise or disruption, ability to negotiate cybersecurity requirements within contracts)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Third parties are prioritised according to established criteria (for example, importance to the delivery of the function, impact of a compromise or disruption, ability to negotiate cybersecurity requirements within contracts)"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-1e",
+            "title": "Escalated prioritisation is assigned to suppliers and other third parties whose compromise or disruption could cause significant consequences (for example, single-source suppliers, suppliers with privileged access)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Escalated prioritisation is assigned to suppliers and other third parties whose compromise or disruption could cause significant consequences (for example, single-source suppliers, suppliers with privileged access)"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-1f",
+            "title": "Prioritisation of suppliers and other third parties is updated periodically and according to defined triggers, such as system changes and external events",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Prioritisation of suppliers and other third parties is updated periodically and according to defined triggers, such as system changes and external events"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "implement-data-security-as-an-element-of-the-cybersecurity-architecture",
+        "title": "Implement Data Security as an Element of the Cybersecurity Architecture",
+        "controls": [
+          {
+            "id": "architecture-5a",
+            "title": "Sensitive data is protected at rest, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Sensitive data is protected at rest, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "architecture-5b",
+            "title": "All data at rest is protected for selected data categories",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "All data at rest is protected for selected data categories"
+              }
+            ]
+          },
+          {
+            "id": "architecture-5c",
+            "title": "All data in transit is protected for selected data categories",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "All data in transit is protected for selected data categories"
+              }
+            ]
+          },
+          {
+            "id": "architecture-5d",
+            "title": "Cryptographic controls are implemented for data at rest and data in transit for selected data categories",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cryptographic controls are implemented for data at rest and data in transit for selected data categories"
+              }
+            ]
+          },
+          {
+            "id": "architecture-5e",
+            "title": "Key management infrastructure (that is, key generation, key storage, key destruction, key update, and key revocation) is implemented to support cryptographic controls",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Key management infrastructure (that is, key generation, key storage, key destruction, key update, and key revocation) is implemented to support cryptographic controls"
+              }
+            ]
+          },
+          {
+            "id": "architecture-5f",
+            "title": "Controls to restrict the exfiltration of data (for example, data loss prevention tools) are implemented",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Controls to restrict the exfiltration of data (for example, data loss prevention tools) are implemented"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "implement-it-and-ot-asset-security-as-an-element-of-the-cybersecurity-architecture",
+        "title": "Implement IT and OT Asset Security as an Element of the Cybersecurity Architecture",
+        "controls": [
+          {
+            "id": "architecture-3a",
+            "title": "Logical and physical access controls are implemented to protect assets that are important to the delivery of the function, where feasible, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logical and physical access controls are implemented to protect assets that are important to the delivery of the function, where feasible, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "architecture-3b",
+            "title": "Endpoint protections (such as secure configuration, security applications, and host monitoring) are implemented to protect assets that are important to the delivery of the function, where feasible, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Endpoint protections (such as secure configuration, security applications, and host monitoring) are implemented to protect assets that are important to the delivery of the function, where feasible, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "architecture-3c",
+            "title": "The principle of least privilege (for example, limiting administrative access for users and service accounts) is enforced",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The principle of least privilege (for example, limiting administrative access for users and service accounts) is enforced"
+              }
+            ]
+          },
+          {
+            "id": "architecture-3d",
+            "title": "The principle of least functionality (for example, limiting services, limiting applications, limiting ports, limiting connected devices) is enforced",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The principle of least functionality (for example, limiting services, limiting applications, limiting ports, limiting connected devices) is enforced"
+              }
+            ]
+          },
+          {
+            "id": "architecture-3e",
+            "title": "Secure configurations are established and maintained as part of the asset deployment process where feasible",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Secure configurations are established and maintained as part of the asset deployment process where feasible"
+              }
+            ]
+          },
+          {
+            "id": "architecture-3f",
+            "title": "Security applications are required as an element of device configuration where feasible (for example, endpoint detection and response, host-based firewalls)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Security applications are required as an element of device configuration where feasible (for example, endpoint detection and response, host-based firewalls)"
+              }
+            ]
+          },
+          {
+            "id": "architecture-3g",
+            "title": "The use of removeable media is controlled (for example, limiting the use of USB devices, managing external hard drives)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The use of removeable media is controlled (for example, limiting the use of USB devices, managing external hard drives)"
+              }
+            ]
+          },
+          {
+            "id": "architecture-3h",
+            "title": "Cybersecurity controls are implemented for all assets within the function either at the asset level or as compensating controls where asset-level controls are not feasible",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity controls are implemented for all assets within the function either at the asset level or as compensating controls where asset-level controls are not feasible"
+              }
+            ]
+          },
+          {
+            "id": "architecture-3i",
+            "title": "Maintenance and capacity management activities are performed for all assets within the function",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Maintenance and capacity management activities are performed for all assets within the function"
+              }
+            ]
+          },
+          {
+            "id": "architecture-3j",
+            "title": "The physical operating environment is controlled to protect the operation of assets within the function",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The physical operating environment is controlled to protect the operation of assets within the function"
+              }
+            ]
+          },
+          {
+            "id": "architecture-3k",
+            "title": "More rigorous cybersecurity controls are implemented for higher priority assets",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "More rigorous cybersecurity controls are implemented for higher priority assets"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "implement-network-protections-as-an-element-of-the-cybersecurity-architecture",
+        "title": "Implement Network Protections as an Element of the Cybersecurity Architecture",
+        "controls": [
+          {
+            "id": "architecture-2a",
+            "title": "Network protections are implemented, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Network protections are implemented, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "architecture-2b",
+            "title": "The organisation’s IT systems are separated from OT systems through segmentation, either through physical means or logical means, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The organisation’s IT systems are separated from OT systems through segmentation, either through physical means or logical means, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "architecture-2c",
+            "title": "Network protections are defined and enforced for selected asset types according to asset risk and priority (for example, internal assets, perimeter assets, assets connected to the organisation’s Wi-Fi, cloud assets, remote access, and externally owned devices)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Network protections are defined and enforced for selected asset types according to asset risk and priority (for example, internal assets, perimeter assets, assets connected to the organisation’s Wi-Fi, cloud assets, remote access, and externally owned devices)"
+              }
+            ]
+          },
+          {
+            "id": "architecture-2d",
+            "title": "Assets that are important to the delivery of the function are logically or physically segmented into distinct security zones based on asset cybersecurity requirements",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Assets that are important to the delivery of the function are logically or physically segmented into distinct security zones based on asset cybersecurity requirements"
+              }
+            ]
+          },
+          {
+            "id": "architecture-2e",
+            "title": "Network protections incorporate the principles of least privilege and least functionality",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Network protections incorporate the principles of least privilege and least functionality"
+              }
+            ]
+          },
+          {
+            "id": "architecture-2f",
+            "title": "Network protections include monitoring, analysis, and control of network traffic for selected security zones (for example, firewalls, allowlisting, intrusion detection and prevention systems (IDPS))",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Network protections include monitoring, analysis, and control of network traffic for selected security zones (for example, firewalls, allowlisting, intrusion detection and prevention systems (IDPS))"
+              }
+            ]
+          },
+          {
+            "id": "architecture-2g",
+            "title": "Web traffic and email are monitored, analysed, and controlled (for example, malicious link blocking, suspicious download blocking, email authentication techniques, IP address blocking)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Web traffic and email are monitored, analysed, and controlled (for example, malicious link blocking, suspicious download blocking, email authentication techniques, IP address blocking)"
+              }
+            ]
+          },
+          {
+            "id": "architecture-2h",
+            "title": "All assets are segmented into distinct security zones based on cybersecurity requirements",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "All assets are segmented into distinct security zones based on cybersecurity requirements"
+              }
+            ]
+          },
+          {
+            "id": "architecture-2i",
+            "title": "Separate networks are implemented, where warranted, that logically or physically segment assets into security zones with independent authentication",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Separate networks are implemented, where warranted, that logically or physically segment assets into security zones with independent authentication"
+              }
+            ]
+          },
+          {
+            "id": "architecture-2j",
+            "title": "OT systems are operationally independent from IT systems so that OT operations can be sustained during an outage of IT systems",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "OT systems are operationally independent from IT systems so that OT operations can be sustained during an outage of IT systems"
+              }
+            ]
+          },
+          {
+            "id": "architecture-2k",
+            "title": "Device connections to the network are controlled to ensure that only authorised devices can connect (for example, network access control (NAC))",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Device connections to the network are controlled to ensure that only authorised devices can connect (for example, network access control (NAC))"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "implement-software-security-as-an-element-of-the-cybersecurity-architecture",
+        "title": "Implement Software Security as an Element of the Cybersecurity Architecture",
+        "controls": [
+          {
+            "id": "architecture-4a",
+            "title": "Software developed in-house for deployment on higher priority assets is developed using secure software development practices",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Software developed in-house for deployment on higher priority assets is developed using secure software development practices"
+              }
+            ]
+          },
+          {
+            "id": "architecture-4b",
+            "title": "The selection of procured software for deployment on higher priority assets includes consideration of the vendor’s secure software development practices",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The selection of procured software for deployment on higher priority assets includes consideration of the vendor’s secure software development practices"
+              }
+            ]
+          },
+          {
+            "id": "architecture-4c",
+            "title": "Secure software configurations are required as part of the software deployment process for both procured software and software developed in-house",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Secure software configurations are required as part of the software deployment process for both procured software and software developed in-house"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "implement-workforce-controls",
+        "title": "Implement Workforce Controls",
+        "controls": [
+          {
+            "id": "workforce-1a",
+            "title": "Personnel vetting (for example, background checks, drug tests) is performed at hire, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Personnel vetting (for example, background checks, drug tests) is performed at hire, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "workforce-1b",
+            "title": "Personnel separation procedures address cybersecurity, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Personnel separation procedures address cybersecurity, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "workforce-1c",
+            "title": "Personnel vetting is performed at hire and periodically for positions that have access to assets that are important to the delivery of the function",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Personnel vetting is performed at hire and periodically for positions that have access to assets that are important to the delivery of the function"
+              }
+            ]
+          },
+          {
+            "id": "workforce-1d",
+            "title": "Personnel separation and transfer procedures address cybersecurity, including supplementary vetting as appropriate",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Personnel separation and transfer procedures address cybersecurity, including supplementary vetting as appropriate"
+              }
+            ]
+          },
+          {
+            "id": "workforce-1e",
+            "title": "Personnel are made aware of their responsibilities for protection and acceptable use of IT, OT, and information assets",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Personnel are made aware of their responsibilities for protection and acceptable use of IT, OT, and information assets"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "increase-cybersecurity-awareness",
+        "title": "Increase Cybersecurity Awareness",
+        "controls": [
+          {
+            "id": "workforce-2a",
+            "title": "Cybersecurity awareness activities occur, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity awareness activities occur, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "workforce-2b",
+            "title": "Cybersecurity awareness objectives are established and maintained",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity awareness objectives are established and maintained"
+              }
+            ]
+          },
+          {
+            "id": "workforce-2c",
+            "title": "Cybersecurity awareness objectives are aligned with the defined threat profile (THREAT-2e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity awareness objectives are aligned with the defined threat profile (THREAT-2e)"
+              }
+            ]
+          },
+          {
+            "id": "workforce-2d",
+            "title": "Cybersecurity awareness activities are conducted periodically",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity awareness activities are conducted periodically"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "manage-changes-to-it-and-ot-assets",
+        "title": "Manage Changes to IT and OT Assets",
+        "controls": [
+          {
+            "id": "asset-4a",
+            "title": "Changes to assets are evaluated and approved before being implemented, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Changes to assets are evaluated and approved before being implemented, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "asset-4b",
+            "title": "Changes to assets are documented, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Changes to assets are documented, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "asset-4c",
+            "title": "Documentation requirements for asset changes are established and maintained",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Documentation requirements for asset changes are established and maintained"
+              }
+            ]
+          },
+          {
+            "id": "asset-4d",
+            "title": "Changes to higher priority assets are tested prior to being deployed",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Changes to higher priority assets are tested prior to being deployed"
+              }
+            ]
+          },
+          {
+            "id": "asset-4e",
+            "title": "Changes and updates are implemented in a secure manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Changes and updates are implemented in a secure manner"
+              }
+            ]
+          },
+          {
+            "id": "asset-4f",
+            "title": "The capability to reverse changes is established and maintained for assets that are important to the delivery of the function",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The capability to reverse changes is established and maintained for assets that are important to the delivery of the function"
+              }
+            ]
+          },
+          {
+            "id": "asset-4g",
+            "title": "Change management practices address the full lifecycle of assets (for example, acquisition, deployment, operation, retirement)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Change management practices address the full lifecycle of assets (for example, acquisition, deployment, operation, retirement)"
+              }
+            ]
+          },
+          {
+            "id": "asset-4h",
+            "title": "Changes to higher priority assets are tested for cybersecurity impact prior to being deployed",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Changes to higher priority assets are tested for cybersecurity impact prior to being deployed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "manage-it-and-ot-asset-configuration",
+        "title": "Manage IT and OT Asset Configuration",
+        "controls": [
+          {
+            "id": "asset-3a",
+            "title": "Configuration baselines are established, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Configuration baselines are established, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "asset-3b",
+            "title": "Configuration baselines are used to configure assets at deployment and restoration",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Configuration baselines are used to configure assets at deployment and restoration"
+              }
+            ]
+          },
+          {
+            "id": "asset-3c",
+            "title": "Configuration baselines incorporate applicable requirements from the cybersecurity architecture (ARCHITECTURE-1f)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Configuration baselines incorporate applicable requirements from the cybersecurity architecture (ARCHITECTURE-1f)"
+              }
+            ]
+          },
+          {
+            "id": "asset-3d",
+            "title": "Configuration baselines are reviewed and updated periodically and according to defined triggers, such as system changes and changes to the cybersecurity architecture",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Configuration baselines are reviewed and updated periodically and according to defined triggers, such as system changes and changes to the cybersecurity architecture"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "manage-it-and-ot-asset-inventory",
+        "title": "Manage IT and OT Asset Inventory",
+        "controls": [
+          {
+            "id": "asset-1a",
+            "title": "IT and OT assets that are important to the delivery of the function are inventoried, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "IT and OT assets that are important to the delivery of the function are inventoried, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "asset-1b",
+            "title": "The IT and OT asset inventory includes assets within the function that may be leveraged to achieve a threat objective",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The IT and OT asset inventory includes assets within the function that may be leveraged to achieve a threat objective"
+              }
+            ]
+          },
+          {
+            "id": "asset-1c",
+            "title": "Inventoried IT and OT assets are prioritised based on defined criteria that include importance to the delivery of the function",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Inventoried IT and OT assets are prioritised based on defined criteria that include importance to the delivery of the function"
+              }
+            ]
+          },
+          {
+            "id": "asset-1d",
+            "title": "Prioritisation criteria include consideration of the degree to which an asset within the function may be leveraged to achieve a threat objective",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Prioritisation criteria include consideration of the degree to which an asset within the function may be leveraged to achieve a threat objective"
+              }
+            ]
+          },
+          {
+            "id": "asset-1e",
+            "title": "The IT and OT inventory includes attributes that support cybersecurity activities (for example, location, asset priority, asset owner, operating system, and firmware versions)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The IT and OT inventory includes attributes that support cybersecurity activities (for example, location, asset priority, asset owner, operating system, and firmware versions)"
+              }
+            ]
+          },
+          {
+            "id": "asset-1g",
+            "title": "The IT and OT asset inventory is current, that is, it is updated periodically and according to defined triggers, such as system changes",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The IT and OT asset inventory is current, that is, it is updated periodically and according to defined triggers, such as system changes"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "manage-information-asset-inventory",
+        "title": "Manage Information Asset Inventory",
+        "controls": [
+          {
+            "id": "asset-2a",
+            "title": "Information assets that are important to the delivery of the function (for example, SCADA set points and customer information) are inventoried, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Information assets that are important to the delivery of the function (for example, SCADA set points and customer information) are inventoried, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "asset-2b",
+            "title": "The information asset inventory includes information assets within the function that may be leveraged to achieve a threat objective",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The information asset inventory includes information assets within the function that may be leveraged to achieve a threat objective"
+              }
+            ]
+          },
+          {
+            "id": "asset-2c",
+            "title": "Inventoried information assets are categorised based on defined criteria that includes importance to the delivery of the function",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Inventoried information assets are categorised based on defined criteria that includes importance to the delivery of the function"
+              }
+            ]
+          },
+          {
+            "id": "asset-2d",
+            "title": "Categorisation criteria include consideration of the degree to which an asset within the function may be leveraged to achieve a threat objective",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Categorisation criteria include consideration of the degree to which an asset within the function may be leveraged to achieve a threat objective"
+              }
+            ]
+          },
+          {
+            "id": "asset-2e",
+            "title": "The information asset inventory includes attributes that support cybersecurity activities (for example, asset category, backup locations and frequencies, storage locations, asset owner, cybersecurity requirements)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The information asset inventory includes attributes that support cybersecurity activities (for example, asset category, backup locations and frequencies, storage locations, asset owner, cybersecurity requirements)"
+              }
+            ]
+          },
+          {
+            "id": "asset-2g",
+            "title": "The information asset inventory is current, that is, it is updated periodically and according to defined triggers, such as system changes",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The information asset inventory is current, that is, it is updated periodically and according to defined triggers, such as system changes"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "manage-personal-information-and-privacy",
+        "title": "Manage Personal Information and Privacy",
+        "controls": [
+          {
+            "id": "privacy-1a",
+            "title": "Privacy requirements applicable to the organisation have been identified, even in an ad-hoc manner.",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Privacy requirements applicable to the organisation have been identified, even in an ad-hoc manner."
+              }
+            ]
+          },
+          {
+            "id": "privacy-1b",
+            "title": "The organisation has defined what it considers personal information in the context of its business activities, even in an ad-hoc manner.",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The organisation has defined what it considers personal information in the context of its business activities, even in an ad-hoc manner."
+              }
+            ]
+          },
+          {
+            "id": "privacy-1c",
+            "title": "There is a point of contact (person or role) to whom privacy issues could be reported, even in an ad-hoc manner.",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "There is a point of contact (person or role) to whom privacy issues could be reported, even in an ad-hoc manner."
+              }
+            ]
+          },
+          {
+            "id": "privacy-1d",
+            "title": "Business activities which involve the collection, processing, storage or transmission of personal information have been identified",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Business activities which involve the collection, processing, storage or transmission of personal information have been identified"
+              }
+            ]
+          },
+          {
+            "id": "privacy-1e",
+            "title": "The organisation's personal information holdings are documented",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The organisation's personal information holdings are documented"
+              }
+            ]
+          },
+          {
+            "id": "privacy-1f",
+            "title": "A privacy policy has been documented and communicated within the organisation and the general public",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A privacy policy has been documented and communicated within the organisation and the general public"
+              }
+            ]
+          },
+          {
+            "id": "privacy-1g",
+            "title": "The organisation's requirements for handling of personal information have been defined within the privacy policy",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The organisation's requirements for handling of personal information have been defined within the privacy policy"
+              }
+            ]
+          },
+          {
+            "id": "privacy-1h",
+            "title": "Specific roles and accountabilities have been assigned for privacy management within the organisation",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Specific roles and accountabilities have been assigned for privacy management within the organisation"
+              }
+            ]
+          },
+          {
+            "id": "privacy-1i",
+            "title": "A privacy management plan has been implemented to govern the organisation's ongoing compliance with applicable privacy requirements",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A privacy management plan has been implemented to govern the organisation's ongoing compliance with applicable privacy requirements"
+              }
+            ]
+          },
+          {
+            "id": "privacy-1j",
+            "title": "Privacy related risks have been identified, assessed and documented in a risk register",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Privacy related risks have been identified, assessed and documented in a risk register"
+              }
+            ]
+          },
+          {
+            "id": "privacy-1l",
+            "title": "The organisation provides privacy training to staff responsible for handling personal information",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The organisation provides privacy training to staff responsible for handling personal information"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "manage-third-party-risk",
+        "title": "Manage Third-Party Risk",
+        "controls": [
+          {
+            "id": "third-parties-2a",
+            "title": "The selection of suppliers and other third parties includes consideration of their cybersecurity qualifications, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The selection of suppliers and other third parties includes consideration of their cybersecurity qualifications, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-2b",
+            "title": "The selection of products and services includes consideration of their cybersecurity capabilities, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The selection of products and services includes consideration of their cybersecurity capabilities, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-2c",
+            "title": "A defined method is followed to identify cybersecurity requirements and implement associated controls that protect against the risks arising from suppliers and other third parties",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A defined method is followed to identify cybersecurity requirements and implement associated controls that protect against the risks arising from suppliers and other third parties"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-2d",
+            "title": "A defined method is followed to evaluate and select suppliers and other third parties",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A defined method is followed to evaluate and select suppliers and other third parties"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-2e",
+            "title": "More rigorous cybersecurity controls are implemented for higher priority suppliers and other third parties",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "More rigorous cybersecurity controls are implemented for higher priority suppliers and other third parties"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-2f",
+            "title": "Cybersecurity requirements (for example, vulnerability notification, incident-related SLA requirements) are formalised in agreements with suppliers and other third parties",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity requirements (for example, vulnerability notification, incident-related SLA requirements) are formalised in agreements with suppliers and other third parties"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-2g",
+            "title": "Suppliers and other third parties periodically attest to their ability to meet cybersecurity requirements",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Suppliers and other third parties periodically attest to their ability to meet cybersecurity requirements"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-2h",
+            "title": "Cybersecurity requirements for suppliers and other third parties include secure software and secure product development requirements where appropriate",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity requirements for suppliers and other third parties include secure software and secure product development requirements where appropriate"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-2l",
+            "title": "Selection criteria for higher priority assets include evaluation of any associated third-party hosting environments and source data",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Selection criteria for higher priority assets include evaluation of any associated third-party hosting environments and source data"
+              }
+            ]
+          },
+          {
+            "id": "third-parties-2m",
+            "title": "Acceptance testing of procured assets includes consideration of cybersecurity requirements",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Acceptance testing of procured assets includes consideration of cybersecurity requirements"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "privacy-anti-patterns",
+        "title": "PRIVACY Anti-Patterns",
+        "controls": [
+          {
+            "id": "privacy-ap1",
+            "title": "The organisation is unaware whether personal information is collected",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The organisation is unaware whether personal information is collected"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "perform-logging",
+        "title": "Perform Logging",
+        "controls": [
+          {
+            "id": "situation-1a",
+            "title": "Logging is occurring for assets that are important to the delivery of the function, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logging is occurring for assets that are important to the delivery of the function, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "situation-1b",
+            "title": "Logging is occurring for assets within the function that may be leveraged to achieve a threat objective, wherever feasible",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logging is occurring for assets within the function that may be leveraged to achieve a threat objective, wherever feasible"
+              }
+            ]
+          },
+          {
+            "id": "situation-1c",
+            "title": "Logging requirements are established and maintained for IT and OT assets that are important to the delivery of the function and assets within the function that may be leveraged to achieve a threat objective",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logging requirements are established and maintained for IT and OT assets that are important to the delivery of the function and assets within the function that may be leveraged to achieve a threat objective"
+              }
+            ]
+          },
+          {
+            "id": "situation-1d",
+            "title": "Logging requirements are established and maintained for network and host monitoring infrastructure (for example, web gateways, endpoint detection and response software, intrusion detection and prevention systems)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logging requirements are established and maintained for network and host monitoring infrastructure (for example, web gateways, endpoint detection and response software, intrusion detection and prevention systems)"
+              }
+            ]
+          },
+          {
+            "id": "situation-1e",
+            "title": "Log data are being aggregated within the function",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Log data are being aggregated within the function"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "perform-monitoring",
+        "title": "Perform Monitoring",
+        "controls": [
+          {
+            "id": "situation-2a",
+            "title": "Periodic reviews of log data or other cybersecurity monitoring activities are performed, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Periodic reviews of log data or other cybersecurity monitoring activities are performed, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "situation-2b",
+            "title": "Data and alerts from network and host monitoring infrastructure assets are periodically reviewed, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Data and alerts from network and host monitoring infrastructure assets are periodically reviewed, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "situation-2c",
+            "title": "Monitoring and analysis requirements are established and maintained for the function and address timely review of event data",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Monitoring and analysis requirements are established and maintained for the function and address timely review of event data"
+              }
+            ]
+          },
+          {
+            "id": "situation-2d",
+            "title": "Indicators of anomalous activity are established and maintained based on system logs, data flows, network baselines, cybersecurity events, and architecture and are monitored across the IT and OT environments",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Indicators of anomalous activity are established and maintained based on system logs, data flows, network baselines, cybersecurity events, and architecture and are monitored across the IT and OT environments"
+              }
+            ]
+          },
+          {
+            "id": "situation-2e",
+            "title": "Alarms and alerts are configured and maintained to support the identification of cybersecurity events",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Alarms and alerts are configured and maintained to support the identification of cybersecurity events"
+              }
+            ]
+          },
+          {
+            "id": "situation-2f",
+            "title": "Monitoring activities are aligned with the threat profile (THREAT-2e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Monitoring activities are aligned with the threat profile (THREAT-2e)"
+              }
+            ]
+          },
+          {
+            "id": "situation-2g",
+            "title": "More rigorous monitoring is performed for higher priority assets",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "More rigorous monitoring is performed for higher priority assets"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "personnel",
+        "title": "Personnel",
+        "controls": [
+          {
+            "id": "CIRMP-S9",
+            "title": "Personnel hazards",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "For personnel hazards, the responsible entity must establish and maintain a process or system in its CIRMP to: identify its critical workers; permit a critical worker access to critical components only where assessed suitable; and, so far as reasonably practicable, minimise or eliminate material risks arising from malicious or negligent employees or contractors and from the off-boarding process for outgoing employees and contractors. Suitability assessment may rely on an AusCheck background check; the entity must notify the Secretary if a background check is no longer required for a critical worker, and must consider specified matters (including whether access would be prejudicial to security) in making suitability assessments."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.9"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "personnel-enhanced",
+        "title": "Personnel (enhanced)",
+        "controls": [
+          {
+            "id": "CIRMP-S9A",
+            "title": "Personnel hazards — enhanced requirements",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "For a CI asset specified in subsection 4A(1), the responsible entity must establish and maintain a process or system in its CIRMP to address: unauthorised or unsupervised access to critical components; the compromise or misuse of credentials and privileged access; access to the asset by persons other than critical workers; and incoming and outgoing critical workers. It must permit critical-worker access only where suitably assessed (including via AusCheck background check or holding a relevant security clearance) and proactively monitor developments that may affect ongoing suitability."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.9A"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "physical-security-and-natural-hazards",
+        "title": "Physical security and natural hazards",
+        "controls": [
+          {
+            "id": "CIRMP-S11",
+            "title": "Physical security hazards and natural hazards",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "For physical security hazards and natural hazards, the responsible entity must establish and maintain a process or system in its CIRMP to: identify the physical critical components of the asset; so far as reasonably practicable, minimise or eliminate material risk and mitigate the relevant impact of a physical security hazard on a physical critical component and a natural hazard on the asset; respond to incidents of unauthorised access to a physical critical component; control access to physical critical components (restricting access to critical workers or accompanied visitors); and test the security arrangements to detect, delay, deter, respond to and recover from a breach."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.11"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "physical-security-and-natural-hazards-enhanced",
+        "title": "Physical security and natural hazards (enhanced)",
+        "controls": [
+          {
+            "id": "CIRMP-S11A",
+            "title": "Physical security and natural hazards — enhanced requirements",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "For a CI asset specified in subsection 4A(1), the responsible entity must establish and maintain a process or system in its CIRMP to centrally manage physical security and natural hazards, and so far as reasonably practicable outline and consider the physical security consequences arising from the occurrence of all hazards (including cyber, credential compromise, lateral movement, personal and supply chain hazards). It must outline the location, ownership and nature of the site, the critical components, areas holding business critical data or containing critical components, and related matters."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.11A"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "response-anti-patterns",
+        "title": "RESPONSE Anti-Patterns",
+        "controls": [
+          {
+            "id": "response-ap1",
+            "title": "Critical functions have not been identified",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Critical functions have not been identified"
+              }
+            ]
+          },
+          {
+            "id": "response-ap2",
+            "title": "Services and assets that support the delivery of critical functions have not been identified (IR-AP1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Services and assets that support the delivery of critical functions have not been identified (IR-AP1)"
+              }
+            ]
+          },
+          {
+            "id": "response-ap3",
+            "title": "Incident responders do not know which authorities (including law enforcement) should be contacted or how to contact them",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Incident responders do not know which authorities (including law enforcement) should be contacted or how to contact them"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "risk-anti-patterns",
+        "title": "RISK Anti-Patterns",
+        "controls": [
+          {
+            "id": "risk-ap1",
+            "title": "Identified risks are not periodically reviewed",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identified risks are not periodically reviewed"
+              }
+            ]
+          },
+          {
+            "id": "risk-ap2",
+            "title": "Identified cybersecurity risks remain untreated for long periods of time",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identified cybersecurity risks remain untreated for long periods of time"
+              }
+            ]
+          },
+          {
+            "id": "risk-ap3",
+            "title": "Assets are risk-assessed in isolation. Interdependencies with other assets are not considered",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Assets are risk-assessed in isolation. Interdependencies with other assets are not considered"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reduce-cybersecurity-vulnerabilities",
+        "title": "Reduce Cybersecurity Vulnerabilities",
+        "controls": [
+          {
+            "id": "threat-1a",
+            "title": "Information sources to support cybersecurity vulnerability discovery are identified, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Information sources to support cybersecurity vulnerability discovery are identified, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "threat-1b",
+            "title": "Cybersecurity vulnerability information is gathered and interpreted for the function, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity vulnerability information is gathered and interpreted for the function, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "threat-1c",
+            "title": "Cybersecurity vulnerability assessments are performed, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity vulnerability assessments are performed, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "threat-1d",
+            "title": "Cybersecurity vulnerabilities that are relevant to the delivery of the function are mitigated, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity vulnerabilities that are relevant to the delivery of the function are mitigated, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "threat-1e",
+            "title": "Cybersecurity vulnerability information sources that collectively address higher priority assets are monitored",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity vulnerability information sources that collectively address higher priority assets are monitored"
+              }
+            ]
+          },
+          {
+            "id": "threat-1f",
+            "title": "Cybersecurity vulnerability assessments are performed periodically and according to defined triggers, such as system changes and external events",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity vulnerability assessments are performed periodically and according to defined triggers, such as system changes and external events"
+              }
+            ]
+          },
+          {
+            "id": "threat-1g",
+            "title": "Identified cybersecurity vulnerabilities are analysed and prioritised, and are addressed accordingly",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identified cybersecurity vulnerabilities are analysed and prioritised, and are addressed accordingly"
+              }
+            ]
+          },
+          {
+            "id": "threat-1h",
+            "title": "Operational impact to the function is evaluated prior to deploying patches or other mitigations",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Operational impact to the function is evaluated prior to deploying patches or other mitigations"
+              }
+            ]
+          },
+          {
+            "id": "threat-1i",
+            "title": "Information on discovered cybersecurity vulnerabilities is shared with organisation-defined stakeholders",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Information on discovered cybersecurity vulnerabilities is shared with organisation-defined stakeholders"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "respond-to-cyber-risk",
+        "title": "Respond to Cyber Risk",
+        "controls": [
+          {
+            "id": "risk-4a",
+            "title": "Risk responses (such as mitigate, accept, avoid, or transfer) are implemented to address cyber risks, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Risk responses (such as mitigate, accept, avoid, or transfer) are implemented to address cyber risks, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "risk-4b",
+            "title": "A defined method is used to select and implement risk responses based on analysis and prioritisation",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A defined method is used to select and implement risk responses based on analysis and prioritisation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "respond-to-cybersecurity-incidents",
+        "title": "Respond to Cybersecurity Incidents",
+        "controls": [
+          {
+            "id": "response-3a",
+            "title": "Cybersecurity incident response personnel are identified, and roles are assigned, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity incident response personnel are identified, and roles are assigned, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "response-3b",
+            "title": "Responses to cybersecurity incidents are executed, at least in an ad hoc manner, to limit impact to the function and restore normal operations",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Responses to cybersecurity incidents are executed, at least in an ad hoc manner, to limit impact to the function and restore normal operations"
+              }
+            ]
+          },
+          {
+            "id": "response-3c",
+            "title": "Reporting of incidents is performed (for example, internal reporting, ICS-CERT, relevant ISACs), at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Reporting of incidents is performed (for example, internal reporting, ICS-CERT, relevant ISACs), at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "response-3d",
+            "title": "Cybersecurity incident response plans that address all phases of the incident lifecycle are established and maintained",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity incident response plans that address all phases of the incident lifecycle are established and maintained"
+              }
+            ]
+          },
+          {
+            "id": "response-3e",
+            "title": "Cybersecurity incident response is executed according to defined plans and procedures",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity incident response is executed according to defined plans and procedures"
+              }
+            ]
+          },
+          {
+            "id": "response-3f",
+            "title": "Cybersecurity incident response plans include a communications plan for internal and external stakeholders",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity incident response plans include a communications plan for internal and external stakeholders"
+              }
+            ]
+          },
+          {
+            "id": "response-3g",
+            "title": "Cybersecurity incident response plan exercises are conducted periodically and according to defined triggers, such as system changes and external events",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity incident response plan exercises are conducted periodically and according to defined triggers, such as system changes and external events"
+              }
+            ]
+          },
+          {
+            "id": "response-3h",
+            "title": "Cybersecurity incident lessons-learned activities are performed and corrective actions are taken, including updates to the incident response plan",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity incident lessons-learned activities are performed and corrective actions are taken, including updates to the incident response plan"
+              }
+            ]
+          },
+          {
+            "id": "response-3k",
+            "title": "Cybersecurity incident response personnel participate in joint cybersecurity exercises with other organisations",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity incident response personnel participate in joint cybersecurity exercises with other organisations"
+              }
+            ]
+          },
+          {
+            "id": "response-3l",
+            "title": "Cybersecurity incident responses leverage and trigger predefined states of operation (SITUATION-3g)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity incident responses leverage and trigger predefined states of operation (SITUATION-3g)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "respond-to-threats-and-share-threat-information",
+        "title": "Respond to Threats and Share Threat Information",
+        "controls": [
+          {
+            "id": "threat-2a",
+            "title": "Internal and external information sources to support threat management activities are identified, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Internal and external information sources to support threat management activities are identified, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "threat-2b",
+            "title": "Information about cybersecurity threats is gathered and interpreted for the function, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Information about cybersecurity threats is gathered and interpreted for the function, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "threat-2c",
+            "title": "Threat objectives for the function are identified, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Threat objectives for the function are identified, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "threat-2d",
+            "title": "Threats that are relevant to the delivery of the function are addressed, at least in an ad hoc manner",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Threats that are relevant to the delivery of the function are addressed, at least in an ad hoc manner"
+              }
+            ]
+          },
+          {
+            "id": "threat-2e",
+            "title": "A threat profile for the function is established that includes threat objectives and additional threat characteristics (for example, threat actor types, motives, capabilities, and targets)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "A threat profile for the function is established that includes threat objectives and additional threat characteristics (for example, threat actor types, motives, capabilities, and targets)"
+              }
+            ]
+          },
+          {
+            "id": "threat-2f",
+            "title": "Threat information sources that collectively address all components of the threat profile are prioritised and monitored",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Threat information sources that collectively address all components of the threat profile are prioritised and monitored"
+              }
+            ]
+          },
+          {
+            "id": "threat-2g",
+            "title": "Identified threats are analysed and prioritised and are addressed accordingly",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identified threats are analysed and prioritised and are addressed accordingly"
+              }
+            ]
+          },
+          {
+            "id": "threat-2h",
+            "title": "Threat information is exchanged with stakeholders (for example, executives, operations staff, government, connected organisations, vendors, sector organisations, regulators, Information Sharing and Analysis Centers [ISACs])",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Threat information is exchanged with stakeholders (for example, executives, operations staff, government, connected organisations, vendors, sector organisations, regulators, Information Sharing and Analysis Centers [ISACs])"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "situation-anti-patterns",
+        "title": "SITUATION Anti-Patterns",
+        "controls": [
+          {
+            "id": "situation-ap1",
+            "title": "Operational assets are monitored only for performance and not for cybersecurity events",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Operational assets are monitored only for performance and not for cybersecurity events"
+              }
+            ]
+          },
+          {
+            "id": "situation-ap11",
+            "title": "Indicators of Compromise cannot be added to security monitoring solutions that monitor critical assets",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Indicators of Compromise cannot be added to security monitoring solutions that monitor critical assets"
+              }
+            ]
+          },
+          {
+            "id": "situation-ap2",
+            "title": "Logging data is only monitored when a cybersecurity incident occurs",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logging data is only monitored when a cybersecurity incident occurs"
+              }
+            ]
+          },
+          {
+            "id": "situation-ap3",
+            "title": "Normal asset operation is not sufficiently baselined to support the identification of abnormal asset operation",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Normal asset operation is not sufficiently baselined to support the identification of abnormal asset operation"
+              }
+            ]
+          },
+          {
+            "id": "situation-ap4",
+            "title": "Alerts and alarms are not configured to include security events",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Alerts and alarms are not configured to include security events"
+              }
+            ]
+          },
+          {
+            "id": "situation-ap5",
+            "title": "Logging data is not time synchronised",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logging data is not time synchronised"
+              }
+            ]
+          },
+          {
+            "id": "situation-ap6",
+            "title": "Logging data from critical assets is only stored on the asset and not centralised",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Logging data from critical assets is only stored on the asset and not centralised"
+              }
+            ]
+          },
+          {
+            "id": "situation-ap7",
+            "title": "Identities (users) have edit (write) access to centralised logging data without a confirmed need",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Identities (users) have edit (write) access to centralised logging data without a confirmed need"
+              }
+            ]
+          },
+          {
+            "id": "situation-ap8",
+            "title": "Third party vendors or services have privileged access that is not logged",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Third party vendors or services have privileged access that is not logged"
+              }
+            ]
+          },
+          {
+            "id": "situation-ap9",
+            "title": "Indicators of Compromise (IOCs) are only monitored and considered during or after a cybersecurity incident",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Indicators of Compromise (IOCs) are only monitored and considered during or after a cybersecurity incident"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "supply-chain",
+        "title": "Supply chain",
+        "controls": [
+          {
+            "id": "CIRMP-S10",
+            "title": "Supply chain hazards",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "For supply chain hazards, the responsible entity must establish and maintain in its CIRMP a process or system to, so far as reasonably practicable: minimise or eliminate material risks from unauthorised access, interference or exploitation of the asset's supply chain; misuse of privileged access to the asset by any provider in the supply chain; disruption of the asset due to an issue in the supply chain; threats to people, assets, equipment, products, services, distribution and intellectual property within supply chains; risks arising from major suppliers; and any failure or lowered capacity of other assets and entities in the entity's supply chain; and to mitigate the relevant impact of a supply chain hazard on the asset. It must also have regard to whether the CIRMP lists the entity's major suppliers and describes the relevant supply chain hazards."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.10"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "supply-chain-enhanced",
+        "title": "Supply chain (enhanced)",
+        "controls": [
+          {
+            "id": "CIRMP-S10A",
+            "title": "Supply chain hazards — enhanced requirements",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "For a CI asset specified in subsection 4A(1), the responsible entity must establish and maintain a process or system in its CIRMP to apply the supply chain requirements (including identification of critical components and suppliers, and management of supply-chain material risks) with additional regard to risks arising from dependencies on suppliers and any failure to maintain a secure and resilient supply chain for critical components."
+              },
+              {
+                "name": "citation",
+                "prose": "Rules, s.10A"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "threat-anti-patterns",
+        "title": "THREAT Anti-Patterns",
+        "controls": [
+          {
+            "id": "threat-ap1",
+            "title": "Where technical or business reasons restrict the ability to remediate an identified vulnerability, no mitigating or compensating controls are investigated and applied",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Where technical or business reasons restrict the ability to remediate an identified vulnerability, no mitigating or compensating controls are investigated and applied"
+              }
+            ]
+          },
+          {
+            "id": "threat-ap2",
+            "title": "Internet-facing assets are not periodically assessed for cybersecurity vulnerabilities",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Internet-facing assets are not periodically assessed for cybersecurity vulnerabilities"
+              }
+            ]
+          },
+          {
+            "id": "threat-ap3",
+            "title": "Controls are not updated in response to new and emerging high priority cyber threats",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Controls are not updated in response to new and emerging high priority cyber threats"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "workforce-anti-patterns",
+        "title": "WORKFORCE Anti-Patterns",
+        "controls": [
+          {
+            "id": "workforce-ap1",
+            "title": "Cybersecurity capabilities are dependent on one or two key personnel and no succession plan is in place to ensure retention of critical knowledge",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cybersecurity capabilities are dependent on one or two key personnel and no succession plan is in place to ensure retention of critical knowledge"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

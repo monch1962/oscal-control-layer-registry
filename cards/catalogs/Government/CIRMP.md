@@ -15,7 +15,7 @@ The Critical Infrastructure Risk Management Program (CIRMP) Rules are the princi
 ## Source
 
 - **Official URL:** https://www.legislation.gov.au/Details/F2026C00562
-- **OSCAL (vendored in this repository):** https://github.com/monch1962/oscal-control-layer-registry/blob/main/oscal/cirmp-rules.catalog.json
+- **OSCAL (vendored in this repository):** https://github.com/monch1962/oscal-control-layer-registry/blob/main/oscal/cirmp-rules.catalog.oscal.json
 - **Last Verified:** 2026-12-10
 
 ## Coverage
@@ -40,7 +40,7 @@ The catalogue covers the Part 2 risk-management-program obligation sections of t
 
 ## Notes
 
-No regulator publishes an OSCAL form of the CIRMP Rules. The OSCAL catalogue is **vendored in this repository** at `oscal/cirmp-rules.catalog.json` — an analyst-maintained, unofficial derivation converted from the compiled Rules (pinned compilation id F2026C00562, verified against the Federal Register on 2026-12-10; see `oscal/VERSION-VERIFICATION.md`) and paraphrasing obligations in plain language. It is suitable for planning and cross-walk use, not as the legal basis for an assurance sign-off without counsel review. Verify every obligation against the compiled instrument before relying on it.
+No regulator publishes an OSCAL form of the CIRMP Rules. The OSCAL catalogue is **vendored in this repository** at `oscal/cirmp-rules.catalog.oscal.json` — an analyst-maintained, unofficial derivation converted from the compiled Rules (pinned compilation id F2026C00562, verified against the Federal Register on 2026-12-10; see `oscal/VERSION-VERIFICATION.md`) and paraphrasing obligations in plain language. It is suitable for planning and cross-walk use, not as the legal basis for an assurance sign-off without counsel review. Verify every obligation against the compiled instrument before relying on it.
 
 ---
 

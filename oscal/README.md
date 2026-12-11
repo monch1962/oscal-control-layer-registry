@@ -2,14 +2,14 @@
 
 This directory vendors the **actual OSCAL catalogs** this registry curates, so a
 consumer can pull them from the repo rather than following a link. It is
-deliberately distinct from `catalogs/` (the reference *cards* that describe each
+deliberately distinct from `cards/` (the reference *cards* that describe each
 framework); this is the machine-readable content those cards point to.
 
 | File | Catalog | Status |
 |---|---|---|
-| `cirmp-rules.catalog.json` | CIRMP Rules 2023 (LIN 23/006) obligations | analyst-maintained, unofficial |
-| `soci-act.catalog.json` | SOCI Act 2018 cyber / risk-management obligations | analyst-maintained, unofficial |
-| `aescsf-v2.catalog.json` | AESCSF v2 (AEMO energy-sector framework) — imported by the energy-supplier profiles | community-generated, unofficial (badenh/aescsf-oscal) |
+| `cirmp-rules.catalog.oscal.json` | CIRMP Rules 2023 (LIN 23/006) obligations | analyst-maintained, unofficial |
+| `soci-act.catalog.oscal.json` | SOCI Act 2018 cyber / risk-management obligations | analyst-maintained, unofficial |
+| `aescsf-v2.catalog.oscal.json` | AESCSF v2 (AEMO energy-sector framework) — imported by the energy-supplier profiles | community-generated, unofficial (badenh/aescsf-oscal) |
 | `aescsf-cirmp-crosswalk.py` | Analyst crosswalk CIRMP cyber obligation → AESCSF v2 controls | analyst-maintained, unofficial |
 | `VERSION-VERIFICATION.md` | Record the vendored text was verified against the Federal Register (2026-12-10) | — |
 
@@ -38,6 +38,15 @@ catalog must be re-derived and re-pinned before the vendored copy is updated —
 do not hand-edit the JSON. Regeneration is deterministic from the obligation
 data and structured per the catalog's own generator; update the pin in
 `VERSION-VERIFICATION.md` at the same time.
+
+## Filename convention
+
+A NIST-valid OSCAL document in this repo ends in `.oscal.json`, with the
+OSCAL artifact type as the segment immediately before it:
+`.catalog.oscal.json` (catalog), `.profile.oscal.json` (profile),
+`.resolved-catalog.oscal.json` (resolved-profile Catalog). This marks the file
+as a real OSCAL document (schema-gated by `scripts/validate-oscal.py` /
+`validate-profiles.py`) rather than a loose JSON blob.
 
 **Last updated:** 2026-12-10 — catalogs verified against the Federal Register,
 validated against the NIST OSCAL catalog schema v1.2.3.

@@ -26,7 +26,7 @@
     },
     "imports": [
       {
-        "href": "../oscal/cirmp-rules.catalog.json",
+        "href": "../oscal/cirmp-rules.catalog.oscal.json",
         "include-controls": [
           {
             "with-ids": [
@@ -48,7 +48,7 @@
         ]
       },
       {
-        "href": "../oscal/aescsf-v2.catalog.json",
+        "href": "../oscal/aescsf-v2.catalog.oscal.json",
         "include-controls": [
           {
             "with-ids": [
