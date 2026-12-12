@@ -13,6 +13,7 @@ framework); this is the machine-readable content those cards point to.
 | `cloud-hardening.catalog.oscal.json` | CIS Amazon Web Services Foundations v7.1.0 (94 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source Prowler Apache-2.0) |
 | `gcp-hardening.catalog.oscal.json` | CIS Google Cloud Platform Foundations v5.0.1 (93 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source Prowler Apache-2.0) |
 | `azure-hardening.catalog.oscal.json` | CIS Microsoft Azure Foundations v6.0.0 (127 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source Prowler Apache-2.0) |
+| `m365-hardening.catalog.oscal.json` | CIS Microsoft 365 Foundations v7.0.0 (160 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source Prowler Apache-2.0) |
 | `windows-server-hardening.catalog.oscal.json` | CIS Microsoft Windows Server 2022 (444 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source ansible-lockdown MIT) |
 | `cps-234.catalog.oscal.json` | APRA CPS 234 Information Security (24 controls) | analyst-maintained paraphrase, unofficial (Crown copyright retained; APRA does not publish OSCAL) |
 | `cps-230.catalog.oscal.json` | APRA CPS 230 Operational Risk Management (51 controls, F2026L00475) | analyst-maintained paraphrase, unofficial (Crown copyright retained; APRA does not publish OSCAL) |
