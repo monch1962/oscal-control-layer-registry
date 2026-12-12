@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-12",
   "auNzComplianceMappings": [
     {
       "regulatory": "Australian Information Security Manual (ISM)",
@@ -29,6 +29,24 @@
           "relationship": "complementary",
           "coverage": "Essential 8 are top-priority mitigations; not exhaustive.",
           "notes": "ACSC Essential Eight are top-priority; organizations must implement these plus ISM controls."
+        },
+        {
+          "catalogId": "au-ism-oscal",
+          "relationship": "native-au (official ASD OSCAL, CC-BY-4.0)",
+          "coverage": "100% (1192 controls, ism-####)",
+          "notes": "Official ASD ISM OSCAL (Release 2026.09.4) vendored at oscal/ism.catalog.oscal.json; the machine-verified ISM spine for the APP and PSPF crosswalks."
+        },
+        {
+          "catalogId": "app-ism-crosswalk",
+          "relationship": "complementary",
+          "coverage": "analyst (19/65 APP anchored)",
+          "notes": "APP→ISM crosswalk (data/app_ism_crosswalk.py), machine-verified vs official ISM, contributes-to / not satisfies."
+        },
+        {
+          "catalogId": "pspf-ism-crosswalk",
+          "relationship": "complementary",
+          "coverage": "analyst (158/220 PSPF anchored)",
+          "notes": "PSPF→ISM crosswalk (data/pspf_ism_crosswalk.py), machine-verified vs official ISM, contributes-to / not satisfies."
         }
       ],
       "regulatoryBody": "Australian Cyber Security Centre (ACSC)",
@@ -77,6 +95,18 @@
           "relationship": "complementary",
           "coverage": "80%",
           "notes": "ISO 27001 Privacy practices (A.5.1, A.5.3) align well with Australian Privacy Principles. Coverage is an illustrative analyst estimate, not a regulator-verified mapping."
+        },
+        {
+          "catalogId": "privacy-act-1988-apps",
+          "relationship": "native-au (official-text OSCAL, verbatim statutory text)",
+          "coverage": "100% (65 APPs)",
+          "notes": "Privacy Act Schedule 1 APPs OSCAL catalogue (oscal/privacy-act.catalog.oscal.json)."
+        },
+        {
+          "catalogId": "app-ism-crosswalk",
+          "relationship": "complementary",
+          "coverage": "analyst (19/65 APP anchored)",
+          "notes": "APP→ISM crosswalk."
         }
       ],
       "regulatoryBody": "Office of the Australian Information Commissioner (OAIC)",
@@ -214,6 +244,12 @@
           "relationship": "complementary",
           "coverage": "85%",
           "notes": "NIST CSF provides additional governance and risk management context beyond ISO 27001. Coverage is an illustrative analyst estimate, not a regulator-verified mapping."
+        },
+        {
+          "catalogId": "iso-27701",
+          "relationship": "complementary",
+          "coverage": "index-only (189 controls)",
+          "notes": "ISO/IEC 27701 PIMS control-index catalogue (oscal/iso-27701.catalog.oscal.json), CC0 control ids/titles only."
         }
       ],
       "regulatoryBody": "ISO/IEC (International Organization for Standardization)",

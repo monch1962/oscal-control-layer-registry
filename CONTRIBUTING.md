@@ -37,7 +37,7 @@ This repository is a curated, vendor-neutral registry of NIST OSCAL catalogs and
    **Version:** [version]
    **Published:** [YYYY-MM-DD]
    **Authority:** [official source]
-   **OSCAL Status:** [official OSCAL | vendor mappings | not yet OSCAL]
+   **OSCAL Status:** [official OSCAL | control-index rendering | official-text / analyst rendering | vendor mappings | not yet OSCAL]
    **AU/NZ Relevance:** [High | Medium | Low]
 
    ## Overview
@@ -82,7 +82,7 @@ This repository is a curated, vendor-neutral registry of NIST OSCAL catalogs and
 
 5. **Keep it honest (mandatory):**
    - A reference card describes the framework/artifact and links to official sources. It never asserts an OSCAL publication exists for a framework whose authority has not published one.
-   - State the real `OSCAL Status` (official OSCAL / vendor mapping / not yet OSCAL) for the source — do not fabricate a control list or an OSCAL form for a framework that lacks one.
+   - State the real `OSCAL Status` for the source — `official OSCAL` (authority ships OSCAL), `control-index rendering` (unofficial, control ids/titles only of a sold standard — e.g. the ISO index catalogs), `official-text / analyst rendering` (unofficial OSCAL carrying verbatim statutory text or an analyst paraphrase — e.g. Privacy Act APPs, PSPF), `vendor mapping` (no official OSCAL) or `not yet OSCAL`. Do not fabricate a control list or an OSCAL form for a framework that lacks one.
    - Cite the official URL; do not hand-write a control inventory from memory.
    - After adding the card, run `python scripts/generate-index.py`, `python scripts/validate-catalogs.py`, and (if you vendored OSCAL content) `python scripts/validate-oscal.py` and `python scripts/validate-profiles.py` so the files, index and source links stay consistent.
 
@@ -197,4 +197,4 @@ Currently this registry focuses on **catalogs**. Future expansion to profiles, c
 
 **Thank you for contributing!**
 
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
