@@ -241,9 +241,11 @@ them in `catalog-index.json` as `type: profile`. Full provenance in
 Each `[shipped]` card under `cards/` follows the template in
 `CONTRIBUTING.md`. Every card states its **OSCAL Status** honestly:
 
-- **Official OSCAL** — the authority ships an OSCAL publication (NIST, FedRAMP, ASD/ACSC's E4EIT).
+- **Official OSCAL** — the authority ships an OSCAL publication (NIST, FedRAMP, ASD/ACSC's E4EIT and ISM).
+- **Control-index rendering** — derived, unofficial OSCAL of a sold/copyright standard's control *identifiers and titles* only (ISO/IEC 27017/27701; ISO normative text is not reproduced).
+- **Official-text / analyst rendering** — unofficial OSCAL carrying verbatim statutory text (Australian Privacy Act APPs, copyright-free under s.182A) or an analyst paraphrase of a copyright policy (APRA CPS 234/230, PSPF).
 - **Vendor/community mapping** — no official OSCAL; a mapping exists, labelled as such.
-- **Not yet OSCAL** — no official or maintained OSCAL (ISO, PCI DSS, GLBA today).
+- **Not yet OSCAL** — no official or maintained OSCAL (PCI DSS, GLBA, ISO/IEC 27018 today).
 
 A card that says a framework has no OSCAL publication is stating that as a
 fact about the source — it is not an invitation to guess at one.
@@ -348,6 +350,6 @@ See `CONTRIBUTING.md` for how to add new catalogs, update existing entries, prop
 - **For AU/NZ applicability:** consult the compliance map and each card's notes.
 - **For OSCAL technical details:** see the [NIST OSCAL Project](https://pages.nist.gov/OSCAL/).
 
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Maintainer:** David Mitchell (Mantel Group)
 **License:** CC0 (public domain reference database)

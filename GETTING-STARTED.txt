@@ -194,9 +194,9 @@ REPOSITORY STATUS
 ================================================================================
 
 Initialized:   2026-12-10
-Commits:       36
+Commits:       56
 Catalogs:      38 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation + DSPF + ISO-27018 are indexed-planned / known gaps)
-Size:          ~300K
+Size:          ~30MB (incl. vendored OSCAL catalogs and source data)
 License:       CC0 (public domain reference database)
 Maintainer:    David Mitchell (Mantel Group)
 

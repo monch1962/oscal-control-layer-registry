@@ -104,9 +104,9 @@
    ```
 
 3. **For AU ISM:**
-   - No official OSCAL catalog from ASD
-   - Use this registry's `cards/catalogs/AU-NZ/NIST-to-AU-ISM.md` cross-reference (vendor/analyst-maintained, labelled as such — not regulator-endorsed)
-   - Be aware the source for AU-framework OSCAL itself does not exist yet
+   - Use this registry's vendored **official ASD ISM OSCAL catalog**: `oscal/ism.catalog.oscal.json` (CC-BY-4.0, ISM Release 2026.09.4, 1192 controls, `ism-####` ids)
+   - Crosswalk to the Privacy Act APPs and PSPF: `data/app_ism_crosswalk.py`, `data/pspf_ism_crosswalk.py` (analyst-maintained, machine-verified against the vendored ISM, labelled contributes-to / not satisfies)
+   - Refer to the reference card `cards/catalogs/AU-NZ/Australian-ISM.md` for official links
 
 4. **Validate internal consistency (offline):**
    - `python scripts/validate-catalogs.py`
@@ -156,8 +156,12 @@ oscal-control-layer-registry/
 │   ├── au-nz-compliance-map.json  ← Regulatory → catalog mapping [illustrative]
 │   └── sources.json           ← Source URLs (for validation)
 ├── profiles/                  ← shipped: energy-supplier profiles + E4EIT domain profiles (+ resolved/)
-├── oscal/                     ← shipped: vendored catalogs (e4eit, kubernetes-hardening, cirmp, soci, aescsf)
-├── data/                      ← vendored source data for generated catalogs (k8s-hardening/)
+├── oscal/                     ← shipped: vendored/generated catalogs (e4eit, ism, cirmp, soci, aescsf,
+│                              ←   privacy-act, pspf, cps-234, cps-230, iso-27017, iso-27701,
+│                              ←   k8s/linux/windows/cloud/gcp/azure/m365-hardening)
+├── data/                      ← vendored source data for generated catalogs (k8s-hardening/, linux-hardening/,
+│                              ←   cloud-hardening/ incl. GCP+Azure+M365 Prowler, windows-server-hardening/,
+│                              ←   apra-hardening/, privacy-act/, pspf/, ism-oscal/, iso/, crosswalks)
 ├── components/                ← Future: tool implementations
 ├── assessments/               ← Future: assessment plans/results
 ├── scripts/                   ← validate-catalogs.py + generate-index.py (offline); + generators
@@ -187,7 +191,7 @@ oscal-control-layer-registry/
 ## Common Questions
 
 **Q: Where is the official ISM OSCAL catalog?**
-A: ASD has not published an official OSCAL catalog. The `Australian-ISM.md` card is a reference card describing the ISM and linking to ASD; it does not fabricate an OSCAL form. Vendor mappings (GovReady-Q, RegScale) are maintained by those vendors, not by this registry or by ASD.
+A: ASD/ACSC publishes the ISM in OSCAL (CC-BY-4.0). This registry vendors it at `oscal/ism.catalog.oscal.json` (ISM Release 2026.09.4, OSCAL v1.1.2, 1192 controls, `ism-####` ids); the canonical source is https://github.com/AustralianCyberSecurityCentre/ism-oscal. Proprietary vendor mappings (GovReady-Q, RegScale) are maintained by those vendors, not by ASD.
 
 **Q: Can I use NIST 800-53 alone for Australian compliance?**
 A: NIST 800-53 is excellent for detailed guidance, but Australian Government agencies must use **ISM** (which is mandatory). Use NIST 800-53 as a supplement for detailed control implementation.
@@ -203,6 +207,6 @@ A: Yes — new *reference cards* (not fabricated OSCAL catalogs). See `CONTRIBUT
 
 ---
 
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-12
 **Repository:** https://github.com/monch1962/oscal-control-layer-registry
 **License:** CC0 (public domain)
