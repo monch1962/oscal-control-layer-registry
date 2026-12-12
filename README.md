@@ -35,9 +35,11 @@ oscal-control-layer-registry/
 │   │   │   ├── AI-RMF.md              [shipped] AI risk management
 │   │   │   └── SP-800-218-v1.1.md     [shipped] secure software dev
 │   │   ├── AU-NZ/
-│   │   │   ├── Australian-ISM.md      [shipped] Australian Info Security Manual
+│   │   │   ├── Australian-ISM.md      [shipped] Australia Info Security Manual (official ASD OSCAL, CC-BY, vendored)
 │   │   │   ├── NIST-to-AU-ISM.md      [shipped] NIST ↔ ISM cross-reference
 │   │   │   ├── Essential-Eight.md     [shipped] ASD top-8 mitigations
+│   │   │   ├── APP-to-ISM-Crosswalk.md [shipped] APP ↔ ISM analyst crosswalk (25 ISM controls cited)
+│   │   │   ├── PSPF-to-ISM-Crosswalk.md [shipped] PSPF ↔ ISM analyst crosswalk (151 ISM controls cited)
 │   │   │   ├── E4EIT.md               [shipped] ASD Essentials for Enterprise IT (official OSCAL)
 │   │   │   ├── NZ-ISM.md              [shipped] NZ Information Security Manual
 │   │   │   ├── PCI-DSS-v4.0.1-AU.md   [shipped] PCI DSS + AU/NZ context
@@ -65,6 +67,9 @@ oscal-control-layer-registry/
 │   │       ├── Google-Cloud-CIS-Hardening.md [shipped] CIS GCP Foundations v5.0.1 (rendered OSCAL, 93 controls, Apache-2.0 Prowler source)
 │   │       ├── Microsoft-Azure-CIS-Hardening.md [shipped] CIS Azure Foundations v6.0.0 (rendered OSCAL, 127 controls, Apache-2.0 Prowler source)
 │   │       ├── Microsoft-365-CIS-Hardening.md [shipped] CIS M365 Foundations v7.0.0 (rendered OSCAL, 160 controls, Apache-2.0 Prowler source)
+│   │       ├── ISO-27017.md          [shipped] ISO/IEC 27017:2015 control index (CC0, index-only OSCAL)
+│   │       ├── ISO-27701.md          [shipped] ISO/IEC 27701:2019 control index (CC0, index-only OSCAL)
+│   │       ├── ISO-27018.md          [indexed, planned] no redistributable ISO 27018 encoding exists (paid)
 │   │       ├── Linux-Server-CIS-Hardening.md   [shipped] CIS Dist-Independent Linux 2.0.0 (rendered OSCAL, 353 controls)
 │   │       ├── Linux-Workstation-CIS-Hardening.md [indexed, planned] no distinct CIS Linux desktop benchmark exists
 │   │       ├── Windows-Server-CIS-Hardening.md  [shipped] CIS Windows Server 2022 (rendered OSCAL, 444 controls)
@@ -82,6 +87,7 @@ oscal-control-layer-registry/
 │   └── README.md                        provenance of the vendored profiles
 ├── oscal/
 │   ├── e4eit.catalog.oscal.json            [shipped] vendored official ASD E4EIT catalog
+│   ├── ism.catalog.oscal.json               [shipped] vendored official ASD ISM OSCAL (CC-BY, 1192 controls, ism-####)
 │   ├── kubernetes-hardening.catalog.oscal.json [shipped] CIS Kubernetes Benchmark v2.0.0 (rendered)
 │   ├── linux-hardening.catalog.oscal.json [shipped] CIS Distribution-Independent Linux 2.0.0 (rendered, 353 controls)
 │   ├── cloud-hardening.catalog.oscal.json [shipped] CIS AWS Foundations v7.1.0 (rendered, 94 controls, Apache-2.0 Prowler source)
@@ -96,6 +102,8 @@ oscal-control-layer-registry/
 │   ├── cirmp-rules.catalog.oscal.json       [shipped] vendored CIRMP OSCAL catalog
 │   ├── soci-act.catalog.oscal.json          [shipped] vendored SOCI OSCAL catalog
 │   ├── aescsf-v2.catalog.oscal.json          [shipped] vendored AESCSF v2 catalog (community)
+│   ├── iso-27017.catalog.oscal.json         [shipped] ISO/IEC 27017:2015 control index (CC0, 121 controls, index-only)
+│   ├── iso-27701.catalog.oscal.json         [shipped] ISO/IEC 27701:2019 control index (CC0, 189 controls, index-only)
 │   ├── aescsf-cirmp-crosswalk.py       analyst crosswalk for the composite profiles
 │   ├── VERSION-VERIFICATION.md        Federal Register verification record
 │   └── README.md                      provenance of the vendored catalogs
@@ -109,7 +117,11 @@ oscal-control-layer-registry/
 │   ├── cloud-hardening/prowler-cis-m365-7.0/  vendored Prowler cis_7.0_m365.json for the CIS M365 catalog
 │   ├── apra-hardening/              analyst paraphrase source + pinned PDFs for APRA CPS 234/230
 │   ├── privacy-act/                 pinned FRL statutory XHTML (Comp No. 104) + ADM additions pin for the APPs catalog
-│   └── pspf/                        pinned PSPF Release 2026 PDF + List of Requirements + analyst paraphrase source
+│   ├── pspf/                        pinned PSPF Release 2026 PDF + List of Requirements + analyst paraphrase source
+│   ├── ism-oscal/                   vendored official ASD ISM OSCAL catalog (CC-BY-4.0, pinned release)
+│   ├── iso/                         vendored CC0 control-index sources (MONARC MOSP) for ISO 27017/27701
+│   ├── app_ism_crosswalk.py          analyst APP → ISM crosswalk (65 controls → real ISM ids)
+│   └── pspf_ism_crosswalk.py         analyst PSPF → ISM crosswalk (220 controls → real ISM ids)
 ├── schemas/
 │   └── oscal_catalog_schema.json      pinned NIST OSCAL catalog schema (v1.2.3)
 ├── metadata/
@@ -129,6 +141,7 @@ oscal-control-layer-registry/
     ├── generate-apra-hardening-catalogs.py     rebuild the APRA CPS 234 / CPS 230 catalogs from analyst source
     └── generate-privacy-act-catalog.py     rebuild the Privacy Act APPs catalog from pinned statutory source
     ├── generate-pspf-catalog.py            rebuild the PSPF Release 2026 catalog from pinned analyst source
+    ├── generate-iso-index-catalogs.py      rebuild the ISO 27017/27701 control-index catalogs from CC0 sources
 ```
 
 ## Catalogs Included
@@ -167,6 +180,10 @@ oscal-control-layer-registry/
 - **Australian Privacy Act 1988 APPs** — `[shipped]` — the 13 Australian Privacy Principles (Schedule 1), 65 controls, official-text-based analyst-curated OSCAL catalogue (verbatim statutory text, version-pinned to compilation C2026C00227 + the 10-Dec-2026 ADM additions).
 - **Protective Security Policy Framework (PSPF) Release 2026** — `[shipped]` — the AU Government's protective-security policy spine, 220 requirements across 6 domains / 24 sections, analyst-maintained *paraphrase* OSCAL catalogue (Crown-copyright policy, not statutory → unofficial; generated from pinned PSPF Release 2026 PDF + List of Requirements).
 - **AESCSF v2** — `[shipped]` — AEMO energy-sector framework, community OSCAL catalogue vendored at `oscal/aescsf-v2.catalog.oscal.json`.
+- **Australian Information Security Manual (ISM)** — `[shipped]` — the AU Government's prescriptive security manual as the **official ASD OSCAL catalog** (CC-BY-4.0, 1192 controls, `ism-####` ids), vendored at `oscal/ism.catalog.oscal.json` and used as the machine-verified spine for this registry's AU crosswalks.
+- **ISO/IEC 27017:2015 control index** — `[shipped]` — CC0 control-id/title **index** of the ISO 27017 cloud-security standard's 121 controls (`oscal/iso-27017.catalog.oscal.json`). ISO normative text is copyright and is intentionally not reproduced (edition-pinned to the withdrawn 2015 edition).
+- **ISO/IEC 27701:2019 control index** — `[shipped]` — CC0 control-id/title **index** of the ISO 27701 privacy-information management standard's 189 controls (`oscal/iso-27701.catalog.oscal.json`). Edition-pinned to the withdrawn 2019 edition; normative text not reproduced.
+- **ISO/IEC 27018** — `[indexed, planned]` — no redistributable structured encoding exists; tracked as a gap card (`ISO-27018.md`).
 - **Energy-Supplier Profiles** — `[shipped]` — the composite OSCAL profiles modeling an Australian electricity supplier under SOCI + CIRMP + AESCSF; indexed as `type: profile`.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
 

@@ -51,6 +51,12 @@ jobs:
         run: python scripts/generate-privacy-act-catalog.py --check
       - name: PSPF Release 2026 catalog is not stale
         run: python scripts/generate-pspf-catalog.py --check
+      - name: ISO 27017 control-index catalog is not stale
+        run: python scripts/generate-iso-index-catalogs.py 27017 --check
+      - name: ISO 27701 control-index catalog is not stale
+        run: python scripts/generate-iso-index-catalogs.py 27701 --check
+      - name: Analyst crosswalks resolve against the official ISM catalog
+        run: python scripts/verify-crosswalks.py
       - name: Vendored catalogs valid per NIST OSCAL schema v1.2.3
         run: python scripts/validate-oscal.py
       - name: Vendored profiles valid per NIST schema + imports/id/alters resolve

@@ -1,11 +1,11 @@
 # Australian Information Security Manual (ISM)
 
-**[shipped]** — reference card. This describes the framework and links official sources; it is not itself an OSCAL catalog.
+**[shipped]** — reference card + vendored **official ASD ISM OSCAL catalog** at `oscal/ism.catalog.oscal.json` (CC-BY-4.0).
 
-**Version:** Latest (evolving; linked to ASD guidance)
-**Published:** Ongoing (last major update 2023)
-**Authority:** Australian Signals Directorate (ASD) — Australian Government
-**OSCAL Status:** Native Catalog + Vendor Mapping (vendor mappings to NIST 800-53 available; no official OSCAL yet)
+**Version:** ISM OSCAL release **2026.09.4** (based on the September 2026 ISM; OSCAL v1.1.2)
+**Published:** 2026-09-03 (OSCAL catalog); ISM updated continuously by ASD/ACSC
+**Authority:** Australian Signals Directorate (ASD) — Australian Cyber Security Centre (ACSC)
+**OSCAL Status:** Official OSCAL catalog (ASD publishes the ISM in OSCAL since 2023) — vendored CC-BY-4.0, OSCAL v1.1.2, 1192 controls, ids `ism-####`
 **AU/NZ Relevance:** 🔴 CRITICAL (Australia), 🟡 MEDIUM (New Zealand)
 
 ## Overview
@@ -15,9 +15,10 @@ The Australian Information Security Manual (ISM) is the Australian Government's 
 ## Source
 
 - **Official URL:** https://www.asd.gov.au/information-security-manual
+- **Official OSCAL:** https://www.cyber.gov.au/ism/oscal — mirror: `https://github.com/AustralianCyberSecurityCentre/ism-oscal` (MIT-mirrored; catalog is CC-BY-4.0)
 - **ISM Governance:** Australian Cyber Security Centre (ACSC)
-- **OSCAL Mapping to NIST 800-53:** Community-maintained (not official ISM OSCAL catalog yet)
-- **Last Verified:** 2026-12-10
+- **OSCAL URL:** https://raw.githubusercontent.com/AustralianCyberSecurityCentre/ism-oscal/main/ISM_catalog.json (official ASD ISM OSCAL, CC-BY-4.0, pinned `2026.09.4`); vendored copy at `oscal/ism.catalog.oscal.json`
+- **Last Verified:** 2026-12-12
 - **Update Frequency:** Rolling updates; major guidance changes quarterly
 
 ## Coverage
@@ -79,7 +80,9 @@ The Australian Information Security Manual (ISM) is the Australian Government's 
 - **Essential Eight Priority:** ASD emphasizes top 8 mitigations as highest priority.
 - **Government-Endorsed:** ASD is the official steward; ISM is the baseline for AU government security.
 
-## Notes
+## Notes — official ISM OSCAL
+
+ASD/ACSC publishes the ISM itself as an **official OSCAL catalog** (since 2023, current release **2026.09.4**, OSCAL v1.1.2) with `ism-####` control ids and per-control label/class props, plus illustrative profiles and resolved-profile catalogs for each classification level (NON-CLASSIFIED / OFFICIAL:Sensitive / PROTECTED / SECRET / TOP SECRET) and for **Essential Eight Maturity Levels 1–3**. This registry vendors that official catalog (CC-BY-4.0) at `oscal/ism.catalog.oscal.json` as the machine-verified ISM spine for its AU crosswalks (e.g. the APP→ISM and PSPF→ISM mappings). The catalog text is CC-BY (attribution to ASD); the Coat of Arms and ASD logo are excluded from that licence.
 
 ### For AU Organizations
 - **Government Agencies:** ISM is mandatory. Use in conjunction with agency-specific guidance and RMF processes.

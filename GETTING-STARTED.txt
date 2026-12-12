@@ -38,9 +38,10 @@ metadata/
 ├── au-nz-compliance-map.json      Regulatory → framework mapping
 └── sources.json                   Verification sources
 
-oscal/                      Vendored OSCAL catalogs (e4eit, kubernetes/linux/gcp/azure/m365/cloud/windows-hardening, cps-234, cps-230, privacy-act, pspf, cirmp, soci, aescsf) [shipped]
+oscal/                      Vendored OSCAL catalogs (e4eit, ism, kubernetes/linux/gcp/azure/m365/cloud/windows-hardening, cps-234, cps-230, privacy-act, pspf, iso-27017, iso-27701, cirmp, soci, aescsf) [shipped]
 profiles/                   Vendored OSCAL profiles (energy-supplier composites + E4EIT domains, + resolved/) [shipped]
-data/                       Vendored source data for generated catalogs (k8s-hardening/, linux-hardening/, cloud-hardening/ incl. GCP+Azure+M365 Prowler, windows-server-hardening/, apra-hardening/, privacy-act/, pspf/) [shipped]
+data/                       Vendored source data for generated catalogs (k8s-hardening/, linux-hardening/, cloud-hardening/ incl. GCP+Azure+M365 Prowler, windows-server-hardening/, apra-hardening/, privacy-act/, pspf/, ism-oscal/, iso/) [shipped]
+                            + app_ism_crosswalk.py / pspf_ism_crosswalk.py — analyst APP→ISM & PSPF→ISM crosswalks (verified vs official ISM)
 components/                 OSCAL components (tool implementations) — PLACEHOLDER
 assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
 
@@ -64,6 +65,9 @@ assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
    - APRA CPS 230 Operational Risk Management (51 controls, in force 1 Jul 2026, analyst-maintained OSCAL)
    - Privacy Act 1988 Schedule 1 Australian Privacy Principles (65 controls, official-text-based OSCAL, verbatim statutory text)
    - Protective Security Policy Framework Release 2026 (220 requirements, analyst-maintained OSCAL, Crown-copyright paraphrase)
+   - Australian Info Security Manual (ISM) — official ASD OSCAL catalog vendored (CC-BY, 1192 controls, ism-####)
+   - ISO/IEC 27017:2015 control index (121 controls, CC0 index-only OSCAL)
+   - ISO/IEC 27701:2019 control index (189 controls, CC0 index-only OSCAL)
    - Grundschutz++ (1000 German security controls in OSCAL)
 
 ✅ AU/NZ Specific Content
@@ -191,7 +195,7 @@ REPOSITORY STATUS
 
 Initialized:   2026-12-10
 Commits:       36
-Catalogs:      34 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation + DSPF are indexed-planned / known gaps)
+Catalogs:      38 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation + DSPF + ISO-27018 are indexed-planned / known gaps)
 Size:          ~300K
 License:       CC0 (public domain reference database)
 Maintainer:    David Mitchell (Mantel Group)
