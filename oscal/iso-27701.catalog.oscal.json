@@ -1,0 +1,5717 @@
+{
+  "catalog": {
+    "uuid": "e77f5d90-7504-4a10-8f7b-abffb5d1af73",
+    "metadata": {
+      "title": "ISO/IEC 27701:2019 control index — CC0 control identifiers/titles (not the normative text)",
+      "published": "2019-08-01T00:00:00Z",
+      "last-modified": "2026-12-12T00:00:00Z",
+      "version": "1.0.0",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "status",
+          "value": "unofficial"
+        },
+        {
+          "name": "maintainer",
+          "value": "analyst-maintained"
+        },
+        {
+          "name": "index-only",
+          "value": "true"
+        },
+        {
+          "name": "standard",
+          "value": "ISO/IEC 27701:2019 Privacy information management — Requirements and guidelines (PIMS) (withdrawn edition; superseded by 27701:2025)"
+        },
+        {
+          "name": "category",
+          "value": "ISO/IEC 27701 — privacy information management controls (control index)"
+        },
+        {
+          "name": "benchmark-sources-hash",
+          "value": "bd36532100d6d5c5"
+        },
+        {
+          "name": "verified-at",
+          "value": "2026-12-12"
+        },
+        {
+          "name": "provenance",
+          "value": "ISO/IEC 27701:2019 Privacy information management — Requirements and guidelines (PIMS) (withdrawn edition; superseded by 27701:2025). This catalogue is a CC0 control-INDEX of 189 controls (code + title + category from Jeremy Dannenmuller / MONARC project (CC0 referential)); it intentionally does NOT contain the ISO normative requirement text (that text is ISO/IEC-copyright and is not redistributable). Edition-pinned to the withdrawn 2015/2019 edition; control identifiers change in the current 2026/2025 editions. For planning/crosswalking an ISO-aligned scope only; unofficial, not reviewed by ISO; buy the authoritative standard from iso.org."
+        },
+        {
+          "name": "licence",
+          "value": "Catalog content CC0 (public domain); source index CC0 (MONARC). ISO normative text is ISO/IEC-copyright and is intentionally not reproduced."
+        }
+      ],
+      "links": [
+        {
+          "href": "https://objects.monarc.lu/object/get/5230",
+          "rel": "source"
+        },
+        {
+          "href": "https://www.iso.org/",
+          "rel": "canonical"
+        },
+        {
+          "href": "https://pages.nist.gov/OSCAL/resources/schemas/#oscal-catalog",
+          "rel": "schema"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "iso27701-cat-0",
+        "title": "Access control",
+        "controls": [
+          {
+            "id": "iso27701-6.6.1.1",
+            "title": "Access control policy",
+            "parts": [
+              {
+                "id": "iso27701-6.6.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.6.1.1: Access control policy (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.1.2",
+            "title": "Access to networks and network services",
+            "parts": [
+              {
+                "id": "iso27701-6.6.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.6.1.2: Access to networks and network services (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.2.1",
+            "title": "User registration and de-registration",
+            "parts": [
+              {
+                "id": "iso27701-6.6.2.1-index",
+                "name": "statement",
+                "prose": "Control 6.6.2.1: User registration and de-registration (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.2.2",
+            "title": "User access provisionning",
+            "parts": [
+              {
+                "id": "iso27701-6.6.2.2-index",
+                "name": "statement",
+                "prose": "Control 6.6.2.2: User access provisionning (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.2.3",
+            "title": "Management of privileged access rights",
+            "parts": [
+              {
+                "id": "iso27701-6.6.2.3-index",
+                "name": "statement",
+                "prose": "Control 6.6.2.3: Management of privileged access rights (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.2.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.2.4",
+            "title": "Management of secret authentication information of users",
+            "parts": [
+              {
+                "id": "iso27701-6.6.2.4-index",
+                "name": "statement",
+                "prose": "Control 6.6.2.4: Management of secret authentication information of users (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.2.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.2.5",
+            "title": "Review of user access rights",
+            "parts": [
+              {
+                "id": "iso27701-6.6.2.5-index",
+                "name": "statement",
+                "prose": "Control 6.6.2.5: Review of user access rights (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.2.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.2.6",
+            "title": "Removal or adjustment of access rights",
+            "parts": [
+              {
+                "id": "iso27701-6.6.2.6-index",
+                "name": "statement",
+                "prose": "Control 6.6.2.6: Removal or adjustment of access rights (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.2.6"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.3.1",
+            "title": "Use of secret authentication information",
+            "parts": [
+              {
+                "id": "iso27701-6.6.3.1-index",
+                "name": "statement",
+                "prose": "Control 6.6.3.1: Use of secret authentication information (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.3.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.4.1",
+            "title": "Information access restriction",
+            "parts": [
+              {
+                "id": "iso27701-6.6.4.1-index",
+                "name": "statement",
+                "prose": "Control 6.6.4.1: Information access restriction (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.4.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.4.2",
+            "title": "Secure log-on procedures",
+            "parts": [
+              {
+                "id": "iso27701-6.6.4.2-index",
+                "name": "statement",
+                "prose": "Control 6.6.4.2: Secure log-on procedures (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.4.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.4.3",
+            "title": "Password management system",
+            "parts": [
+              {
+                "id": "iso27701-6.6.4.3-index",
+                "name": "statement",
+                "prose": "Control 6.6.4.3: Password management system (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.4.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.4.4",
+            "title": "Use of privileged utility programs",
+            "parts": [
+              {
+                "id": "iso27701-6.6.4.4-index",
+                "name": "statement",
+                "prose": "Control 6.6.4.4: Use of privileged utility programs (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.4.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.6.4.5",
+            "title": "Access control to program source code",
+            "parts": [
+              {
+                "id": "iso27701-6.6.4.5-index",
+                "name": "statement",
+                "prose": "Control 6.6.4.5: Access control to program source code (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.6.4.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-1",
+        "title": "Actions to address risks and opportunities",
+        "controls": [
+          {
+            "id": "iso27701-5.4.1.1",
+            "title": "Actions to address risks and opportunities - General",
+            "parts": [
+              {
+                "id": "iso27701-5.4.1.1-index",
+                "name": "statement",
+                "prose": "Control 5.4.1.1: Actions to address risks and opportunities - General (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.4.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.4.1.2",
+            "title": "Information Security Risk Assessment",
+            "parts": [
+              {
+                "id": "iso27701-5.4.1.2-index",
+                "name": "statement",
+                "prose": "Control 5.4.1.2: Information Security Risk Assessment (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.4.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.4.1.3",
+            "title": "Information Security Risk Treatment",
+            "parts": [
+              {
+                "id": "iso27701-5.4.1.3-index",
+                "name": "statement",
+                "prose": "Control 5.4.1.3: Information Security Risk Treatment (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.4.1.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-2",
+        "title": "Asset Management",
+        "controls": [
+          {
+            "id": "iso27701-6.5.1.1",
+            "title": "Inventory of Assets",
+            "parts": [
+              {
+                "id": "iso27701-6.5.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.5.1.1: Inventory of Assets (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.5.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.5.1.2",
+            "title": "Ownership of Assets",
+            "parts": [
+              {
+                "id": "iso27701-6.5.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.5.1.2: Ownership of Assets (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.5.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.5.1.3",
+            "title": "Acceptable Use of Assets",
+            "parts": [
+              {
+                "id": "iso27701-6.5.1.3-index",
+                "name": "statement",
+                "prose": "Control 6.5.1.3: Acceptable Use of Assets (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.5.1.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.5.1.4",
+            "title": "Return of Assets",
+            "parts": [
+              {
+                "id": "iso27701-6.5.1.4-index",
+                "name": "statement",
+                "prose": "Control 6.5.1.4: Return of Assets (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.5.1.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.5.2.1",
+            "title": "Classification of information",
+            "parts": [
+              {
+                "id": "iso27701-6.5.2.1-index",
+                "name": "statement",
+                "prose": "Control 6.5.2.1: Classification of information (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.5.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.5.2.2",
+            "title": "Labelling of information",
+            "parts": [
+              {
+                "id": "iso27701-6.5.2.2-index",
+                "name": "statement",
+                "prose": "Control 6.5.2.2: Labelling of information (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.5.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.5.2.3",
+            "title": "Handling of Assets",
+            "parts": [
+              {
+                "id": "iso27701-6.5.2.3-index",
+                "name": "statement",
+                "prose": "Control 6.5.2.3: Handling of Assets (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.5.2.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.5.3.1",
+            "title": "Management of removable media",
+            "parts": [
+              {
+                "id": "iso27701-6.5.3.1-index",
+                "name": "statement",
+                "prose": "Control 6.5.3.1: Management of removable media (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.5.3.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.5.3.2",
+            "title": "Disposal of media",
+            "parts": [
+              {
+                "id": "iso27701-6.5.3.2-index",
+                "name": "statement",
+                "prose": "Control 6.5.3.2: Disposal of media (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.5.3.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.5.3.3",
+            "title": "Physical media transfer",
+            "parts": [
+              {
+                "id": "iso27701-6.5.3.3-index",
+                "name": "statement",
+                "prose": "Control 6.5.3.3: Physical media transfer (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.5.3.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-3",
+        "title": "Communication security",
+        "controls": [
+          {
+            "id": "iso27701-6.10.1.1",
+            "title": "Network controls",
+            "parts": [
+              {
+                "id": "iso27701-6.10.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.10.1.1: Network controls (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.10.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.10.1.2",
+            "title": "Security of network services",
+            "parts": [
+              {
+                "id": "iso27701-6.10.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.10.1.2: Security of network services (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.10.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.10.1.3",
+            "title": "Segregation in networks",
+            "parts": [
+              {
+                "id": "iso27701-6.10.1.3-index",
+                "name": "statement",
+                "prose": "Control 6.10.1.3: Segregation in networks (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.10.1.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.10.2.1",
+            "title": "Information transfer policies and procedures",
+            "parts": [
+              {
+                "id": "iso27701-6.10.2.1-index",
+                "name": "statement",
+                "prose": "Control 6.10.2.1: Information transfer policies and procedures (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.10.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.10.2.2",
+            "title": "Agreements on information transfer",
+            "parts": [
+              {
+                "id": "iso27701-6.10.2.2-index",
+                "name": "statement",
+                "prose": "Control 6.10.2.2: Agreements on information transfer (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.10.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.10.2.3",
+            "title": "Electronic messaging",
+            "parts": [
+              {
+                "id": "iso27701-6.10.2.3-index",
+                "name": "statement",
+                "prose": "Control 6.10.2.3: Electronic messaging (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.10.2.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.10.2.4",
+            "title": "Confidentiality or non-disclosure agreements",
+            "parts": [
+              {
+                "id": "iso27701-6.10.2.4-index",
+                "name": "statement",
+                "prose": "Control 6.10.2.4: Confidentiality or non-disclosure agreements (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.10.2.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-4",
+        "title": "Compliance",
+        "controls": [
+          {
+            "id": "iso27701-6.15.1.1",
+            "title": "Identification of applicable legislation and contractual requirements",
+            "parts": [
+              {
+                "id": "iso27701-6.15.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.15.1.1: Identification of applicable legislation and contractual requirements (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.15.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.15.1.2",
+            "title": "Intellectual property rights",
+            "parts": [
+              {
+                "id": "iso27701-6.15.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.15.1.2: Intellectual property rights (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.15.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.15.1.3",
+            "title": "Protection of records",
+            "parts": [
+              {
+                "id": "iso27701-6.15.1.3-index",
+                "name": "statement",
+                "prose": "Control 6.15.1.3: Protection of records (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.15.1.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.15.1.4",
+            "title": "Privacy and protection of personally identifiable information",
+            "parts": [
+              {
+                "id": "iso27701-6.15.1.4-index",
+                "name": "statement",
+                "prose": "Control 6.15.1.4: Privacy and protection of personally identifiable information (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.15.1.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.15.1.5",
+            "title": "Regulation of cryptographic controls",
+            "parts": [
+              {
+                "id": "iso27701-6.15.1.5-index",
+                "name": "statement",
+                "prose": "Control 6.15.1.5: Regulation of cryptographic controls (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.15.1.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.15.2.1",
+            "title": "Independent review of information security",
+            "parts": [
+              {
+                "id": "iso27701-6.15.2.1-index",
+                "name": "statement",
+                "prose": "Control 6.15.2.1: Independent review of information security (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.15.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.15.2.2",
+            "title": "Compliance with security policies and standards",
+            "parts": [
+              {
+                "id": "iso27701-6.15.2.2-index",
+                "name": "statement",
+                "prose": "Control 6.15.2.2: Compliance with security policies and standards (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.15.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.15.2.3",
+            "title": "Technical compliance review",
+            "parts": [
+              {
+                "id": "iso27701-6.15.2.3-index",
+                "name": "statement",
+                "prose": "Control 6.15.2.3: Technical compliance review (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.15.2.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-5",
+        "title": "Conditions for collection and processing",
+        "controls": [
+          {
+            "id": "iso27701-A.7.2.1",
+            "title": "Identify and document purpose",
+            "parts": [
+              {
+                "id": "iso27701-A.7.2.1-index",
+                "name": "statement",
+                "prose": "Control A.7.2.1: Identify and document purpose (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.2.2",
+            "title": "Identify lawful basis",
+            "parts": [
+              {
+                "id": "iso27701-A.7.2.2-index",
+                "name": "statement",
+                "prose": "Control A.7.2.2: Identify lawful basis (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.2.3",
+            "title": "Determine when and how consent is to be obtained",
+            "parts": [
+              {
+                "id": "iso27701-A.7.2.3-index",
+                "name": "statement",
+                "prose": "Control A.7.2.3: Determine when and how consent is to be obtained (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.2.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.2.4",
+            "title": "Obtain and record consent",
+            "parts": [
+              {
+                "id": "iso27701-A.7.2.4-index",
+                "name": "statement",
+                "prose": "Control A.7.2.4: Obtain and record consent (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.2.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.2.5",
+            "title": "Privacy impactassessment",
+            "parts": [
+              {
+                "id": "iso27701-A.7.2.5-index",
+                "name": "statement",
+                "prose": "Control A.7.2.5: Privacy impactassessment (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.2.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.2.6",
+            "title": "Contracts with PII processors",
+            "parts": [
+              {
+                "id": "iso27701-A.7.2.6-index",
+                "name": "statement",
+                "prose": "Control A.7.2.6: Contracts with PII processors (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.2.6"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.2.7",
+            "title": "Joint PII controller",
+            "parts": [
+              {
+                "id": "iso27701-A.7.2.7-index",
+                "name": "statement",
+                "prose": "Control A.7.2.7: Joint PII controller (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.2.7"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.2.8",
+            "title": "Records related to processing PII",
+            "parts": [
+              {
+                "id": "iso27701-A.7.2.8-index",
+                "name": "statement",
+                "prose": "Control A.7.2.8: Records related to processing PII (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.2.8"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.2.1",
+            "title": "Customer agreement",
+            "parts": [
+              {
+                "id": "iso27701-B.8.2.1-index",
+                "name": "statement",
+                "prose": "Control B.8.2.1: Customer agreement (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.2.2",
+            "title": "Organization's purposes",
+            "parts": [
+              {
+                "id": "iso27701-B.8.2.2-index",
+                "name": "statement",
+                "prose": "Control B.8.2.2: Organization's purposes (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.2.3",
+            "title": "Marketing and advertising use",
+            "parts": [
+              {
+                "id": "iso27701-B.8.2.3-index",
+                "name": "statement",
+                "prose": "Control B.8.2.3: Marketing and advertising use (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.2.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.2.4",
+            "title": "Infringing instruction",
+            "parts": [
+              {
+                "id": "iso27701-B.8.2.4-index",
+                "name": "statement",
+                "prose": "Control B.8.2.4: Infringing instruction (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.2.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.2.5",
+            "title": "Customer obligations",
+            "parts": [
+              {
+                "id": "iso27701-B.8.2.5-index",
+                "name": "statement",
+                "prose": "Control B.8.2.5: Customer obligations (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.2.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.2.6",
+            "title": "Records related to processing PII",
+            "parts": [
+              {
+                "id": "iso27701-B.8.2.6-index",
+                "name": "statement",
+                "prose": "Control B.8.2.6: Records related to processing PII (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.2.6"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-6",
+        "title": "Context of the organization",
+        "controls": [
+          {
+            "id": "iso27701-5.2.1",
+            "title": "Understanding the organization and its context",
+            "parts": [
+              {
+                "id": "iso27701-5.2.1-index",
+                "name": "statement",
+                "prose": "Control 5.2.1: Understanding the organization and its context (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.2.2",
+            "title": "Understanding the needs and expectations of interested parties",
+            "parts": [
+              {
+                "id": "iso27701-5.2.2-index",
+                "name": "statement",
+                "prose": "Control 5.2.2: Understanding the needs and expectations of interested parties (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.2.3",
+            "title": "Determining the scope of the information security management system",
+            "parts": [
+              {
+                "id": "iso27701-5.2.3-index",
+                "name": "statement",
+                "prose": "Control 5.2.3: Determining the scope of the information security management system (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.2.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.2.4",
+            "title": "Information security management system",
+            "parts": [
+              {
+                "id": "iso27701-5.2.4-index",
+                "name": "statement",
+                "prose": "Control 5.2.4: Information security management system (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.2.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-7",
+        "title": "Cryptography",
+        "controls": [
+          {
+            "id": "iso27701-6.7.1.1",
+            "title": "Policy on the use of cryptographic controls",
+            "parts": [
+              {
+                "id": "iso27701-6.7.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.7.1.1: Policy on the use of cryptographic controls (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.7.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.7.1.2",
+            "title": "Key management",
+            "parts": [
+              {
+                "id": "iso27701-6.7.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.7.1.2: Key management (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.7.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-8",
+        "title": "Human resources security",
+        "controls": [
+          {
+            "id": "iso27701-6.4.1.1",
+            "title": "Screening",
+            "parts": [
+              {
+                "id": "iso27701-6.4.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.4.1.1: Screening (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.4.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.4.1.2",
+            "title": "Terms and conditions of employment",
+            "parts": [
+              {
+                "id": "iso27701-6.4.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.4.1.2: Terms and conditions of employment (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.4.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.4.2.1",
+            "title": "Management responsibilities",
+            "parts": [
+              {
+                "id": "iso27701-6.4.2.1-index",
+                "name": "statement",
+                "prose": "Control 6.4.2.1: Management responsibilities (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.4.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.4.2.2",
+            "title": "Information security awareness education and training",
+            "parts": [
+              {
+                "id": "iso27701-6.4.2.2-index",
+                "name": "statement",
+                "prose": "Control 6.4.2.2: Information security awareness education and training (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.4.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.4.2.3",
+            "title": "Disciplinary procedures",
+            "parts": [
+              {
+                "id": "iso27701-6.4.2.3-index",
+                "name": "statement",
+                "prose": "Control 6.4.2.3: Disciplinary procedures (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.4.2.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.4.3.1",
+            "title": "Termination or change of employment responsibilities",
+            "parts": [
+              {
+                "id": "iso27701-6.4.3.1-index",
+                "name": "statement",
+                "prose": "Control 6.4.3.1: Termination or change of employment responsibilities (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.4.3.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-9",
+        "title": "Improvement",
+        "controls": [
+          {
+            "id": "iso27701-5.8.1",
+            "title": "Nonconformity and corrective action",
+            "parts": [
+              {
+                "id": "iso27701-5.8.1-index",
+                "name": "statement",
+                "prose": "Control 5.8.1: Nonconformity and corrective action (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.8.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.8.2",
+            "title": "Continual improvement",
+            "parts": [
+              {
+                "id": "iso27701-5.8.2-index",
+                "name": "statement",
+                "prose": "Control 5.8.2: Continual improvement (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.8.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-10",
+        "title": "Information security aspects of business continuity management",
+        "controls": [
+          {
+            "id": "iso27701-6.14.1.1",
+            "title": "Planning information security continuity",
+            "parts": [
+              {
+                "id": "iso27701-6.14.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.14.1.1: Planning information security continuity (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.14.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.14.1.2",
+            "title": "Implementing information security continuity",
+            "parts": [
+              {
+                "id": "iso27701-6.14.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.14.1.2: Implementing information security continuity (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.14.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.14.1.3",
+            "title": "Verify review and evaluate information security continuity",
+            "parts": [
+              {
+                "id": "iso27701-6.14.1.3-index",
+                "name": "statement",
+                "prose": "Control 6.14.1.3: Verify review and evaluate information security continuity (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.14.1.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.14.2.1",
+            "title": "Availability of information processing facilities",
+            "parts": [
+              {
+                "id": "iso27701-6.14.2.1-index",
+                "name": "statement",
+                "prose": "Control 6.14.2.1: Availability of information processing facilities (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.14.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-11",
+        "title": "Information security incident management",
+        "controls": [
+          {
+            "id": "iso27701-6.13.1.1",
+            "title": "Responsibilities and procedures",
+            "parts": [
+              {
+                "id": "iso27701-6.13.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.13.1.1: Responsibilities and procedures (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.13.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.13.1.2",
+            "title": "Reporting information security events",
+            "parts": [
+              {
+                "id": "iso27701-6.13.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.13.1.2: Reporting information security events (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.13.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.13.1.3",
+            "title": "Reporting information security weaknesses",
+            "parts": [
+              {
+                "id": "iso27701-6.13.1.3-index",
+                "name": "statement",
+                "prose": "Control 6.13.1.3: Reporting information security weaknesses (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.13.1.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.13.1.4",
+            "title": "Assessment of and decision on information security events",
+            "parts": [
+              {
+                "id": "iso27701-6.13.1.4-index",
+                "name": "statement",
+                "prose": "Control 6.13.1.4: Assessment of and decision on information security events (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.13.1.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.13.1.5",
+            "title": "Response to information security incidents",
+            "parts": [
+              {
+                "id": "iso27701-6.13.1.5-index",
+                "name": "statement",
+                "prose": "Control 6.13.1.5: Response to information security incidents (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.13.1.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.13.1.6",
+            "title": "Learning from information security incidents",
+            "parts": [
+              {
+                "id": "iso27701-6.13.1.6-index",
+                "name": "statement",
+                "prose": "Control 6.13.1.6: Learning from information security incidents (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.13.1.6"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.13.1.7",
+            "title": "Collection of evidence",
+            "parts": [
+              {
+                "id": "iso27701-6.13.1.7-index",
+                "name": "statement",
+                "prose": "Control 6.13.1.7: Collection of evidence (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.13.1.7"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-12",
+        "title": "Information security objectives and planning to achieve them",
+        "controls": [
+          {
+            "id": "iso27701-5.4.2",
+            "title": "Information security objectives and planning to achieve them",
+            "parts": [
+              {
+                "id": "iso27701-5.4.2-index",
+                "name": "statement",
+                "prose": "Control 5.4.2: Information security objectives and planning to achieve them (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.4.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-13",
+        "title": "Information security policies",
+        "controls": [
+          {
+            "id": "iso27701-6.2.1.1",
+            "title": "Policies for information security",
+            "parts": [
+              {
+                "id": "iso27701-6.2.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.2.1.1: Policies for information security (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.2.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.2.1.2",
+            "title": "Review of the policies for information security",
+            "parts": [
+              {
+                "id": "iso27701-6.2.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.2.1.2: Review of the policies for information security (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.2.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-14",
+        "title": "Leadership",
+        "controls": [
+          {
+            "id": "iso27701-5.3.1",
+            "title": "Leadership and commitment",
+            "parts": [
+              {
+                "id": "iso27701-5.3.1-index",
+                "name": "statement",
+                "prose": "Control 5.3.1: Leadership and commitment (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.3.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.3.2",
+            "title": "Policy",
+            "parts": [
+              {
+                "id": "iso27701-5.3.2-index",
+                "name": "statement",
+                "prose": "Control 5.3.2: Policy (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.3.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.3.3",
+            "title": "Organizational roles responsibilities and authorities",
+            "parts": [
+              {
+                "id": "iso27701-5.3.3-index",
+                "name": "statement",
+                "prose": "Control 5.3.3: Organizational roles responsibilities and authorities (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.3.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-15",
+        "title": "Obligations to PII principals",
+        "controls": [
+          {
+            "id": "iso27701-A.7.3.1",
+            "title": "Determining and fulfilling obligations to PII principals",
+            "parts": [
+              {
+                "id": "iso27701-A.7.3.1-index",
+                "name": "statement",
+                "prose": "Control A.7.3.1: Determining and fulfilling obligations to PII principals (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.3.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.3.10",
+            "title": "Automated decision making",
+            "parts": [
+              {
+                "id": "iso27701-A.7.3.10-index",
+                "name": "statement",
+                "prose": "Control A.7.3.10: Automated decision making (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.3.10"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.3.2",
+            "title": "Determining information for PII principals",
+            "parts": [
+              {
+                "id": "iso27701-A.7.3.2-index",
+                "name": "statement",
+                "prose": "Control A.7.3.2: Determining information for PII principals (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.3.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.3.3",
+            "title": "Providing information to PII principals",
+            "parts": [
+              {
+                "id": "iso27701-A.7.3.3-index",
+                "name": "statement",
+                "prose": "Control A.7.3.3: Providing information to PII principals (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.3.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.3.4",
+            "title": "Providing mechanism to modify or withdraw consent",
+            "parts": [
+              {
+                "id": "iso27701-A.7.3.4-index",
+                "name": "statement",
+                "prose": "Control A.7.3.4: Providing mechanism to modify or withdraw consent (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.3.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.3.5",
+            "title": "Providing mechanism to object to PIIprocessing",
+            "parts": [
+              {
+                "id": "iso27701-A.7.3.5-index",
+                "name": "statement",
+                "prose": "Control A.7.3.5: Providing mechanism to object to PIIprocessing (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.3.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.3.6",
+            "title": "Access correction and/or erasure",
+            "parts": [
+              {
+                "id": "iso27701-A.7.3.6-index",
+                "name": "statement",
+                "prose": "Control A.7.3.6: Access correction and/or erasure (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.3.6"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.3.7",
+            "title": "PII controllers' obligations to inform third parties",
+            "parts": [
+              {
+                "id": "iso27701-A.7.3.7-index",
+                "name": "statement",
+                "prose": "Control A.7.3.7: PII controllers' obligations to inform third parties (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.3.7"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.3.8",
+            "title": "Providing copy of PII processed",
+            "parts": [
+              {
+                "id": "iso27701-A.7.3.8-index",
+                "name": "statement",
+                "prose": "Control A.7.3.8: Providing copy of PII processed (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.3.8"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.3.9",
+            "title": "Handling requests",
+            "parts": [
+              {
+                "id": "iso27701-A.7.3.9-index",
+                "name": "statement",
+                "prose": "Control A.7.3.9: Handling requests (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.3.9"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.3.1",
+            "title": "Obligations to PII principals",
+            "parts": [
+              {
+                "id": "iso27701-B.8.3.1-index",
+                "name": "statement",
+                "prose": "Control B.8.3.1: Obligations to PII principals (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.3.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-16",
+        "title": "Operation",
+        "controls": [
+          {
+            "id": "iso27701-5.6.1",
+            "title": "Operational planning and control",
+            "parts": [
+              {
+                "id": "iso27701-5.6.1-index",
+                "name": "statement",
+                "prose": "Control 5.6.1: Operational planning and control (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.6.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.6.2",
+            "title": "Information security risk assessment",
+            "parts": [
+              {
+                "id": "iso27701-5.6.2-index",
+                "name": "statement",
+                "prose": "Control 5.6.2: Information security risk assessment (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.6.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.6.3",
+            "title": "Information security risk treatment",
+            "parts": [
+              {
+                "id": "iso27701-5.6.3-index",
+                "name": "statement",
+                "prose": "Control 5.6.3: Information security risk treatment (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.6.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-17",
+        "title": "Operations security",
+        "controls": [
+          {
+            "id": "iso27701-6.9.1.1",
+            "title": "Documented operating procedures",
+            "parts": [
+              {
+                "id": "iso27701-6.9.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.9.1.1: Documented operating procedures (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.1.2",
+            "title": "Change management",
+            "parts": [
+              {
+                "id": "iso27701-6.9.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.9.1.2: Change management (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.1.3",
+            "title": "Capacity management",
+            "parts": [
+              {
+                "id": "iso27701-6.9.1.3-index",
+                "name": "statement",
+                "prose": "Control 6.9.1.3: Capacity management (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.1.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.1.4",
+            "title": "Separation of development testing and operational environments",
+            "parts": [
+              {
+                "id": "iso27701-6.9.1.4-index",
+                "name": "statement",
+                "prose": "Control 6.9.1.4: Separation of development testing and operational environments (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.1.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.2.1",
+            "title": "Controls against malware",
+            "parts": [
+              {
+                "id": "iso27701-6.9.2.1-index",
+                "name": "statement",
+                "prose": "Control 6.9.2.1: Controls against malware (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.3.1",
+            "title": "Information backup",
+            "parts": [
+              {
+                "id": "iso27701-6.9.3.1-index",
+                "name": "statement",
+                "prose": "Control 6.9.3.1: Information backup (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.3.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.4.1",
+            "title": "Event logging",
+            "parts": [
+              {
+                "id": "iso27701-6.9.4.1-index",
+                "name": "statement",
+                "prose": "Control 6.9.4.1: Event logging (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.4.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.4.2",
+            "title": "Protection of log information",
+            "parts": [
+              {
+                "id": "iso27701-6.9.4.2-index",
+                "name": "statement",
+                "prose": "Control 6.9.4.2: Protection of log information (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.4.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.4.3",
+            "title": "Administrator and operator logs",
+            "parts": [
+              {
+                "id": "iso27701-6.9.4.3-index",
+                "name": "statement",
+                "prose": "Control 6.9.4.3: Administrator and operator logs (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.4.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.4.4",
+            "title": "Clock synchronisation",
+            "parts": [
+              {
+                "id": "iso27701-6.9.4.4-index",
+                "name": "statement",
+                "prose": "Control 6.9.4.4: Clock synchronisation (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.4.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.5.1",
+            "title": "Installation of software on operational systems",
+            "parts": [
+              {
+                "id": "iso27701-6.9.5.1-index",
+                "name": "statement",
+                "prose": "Control 6.9.5.1: Installation of software on operational systems (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.5.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.6.1",
+            "title": "Management of technical vulnerabilities",
+            "parts": [
+              {
+                "id": "iso27701-6.9.6.1-index",
+                "name": "statement",
+                "prose": "Control 6.9.6.1: Management of technical vulnerabilities (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.6.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.6.2",
+            "title": "Restrictions on software installation",
+            "parts": [
+              {
+                "id": "iso27701-6.9.6.2-index",
+                "name": "statement",
+                "prose": "Control 6.9.6.2: Restrictions on software installation (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.6.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.9.7.1",
+            "title": "Information systems audit controls",
+            "parts": [
+              {
+                "id": "iso27701-6.9.7.1-index",
+                "name": "statement",
+                "prose": "Control 6.9.7.1: Information systems audit controls (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.9.7.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-18",
+        "title": "Organisation of information security",
+        "controls": [
+          {
+            "id": "iso27701-6.3.1.1",
+            "title": "Information security roles and responsibilities",
+            "parts": [
+              {
+                "id": "iso27701-6.3.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.3.1.1: Information security roles and responsibilities (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.3.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.3.1.2",
+            "title": "Segregation of duties",
+            "parts": [
+              {
+                "id": "iso27701-6.3.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.3.1.2: Segregation of duties (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.3.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.3.1.3",
+            "title": "Contact with authorities",
+            "parts": [
+              {
+                "id": "iso27701-6.3.1.3-index",
+                "name": "statement",
+                "prose": "Control 6.3.1.3: Contact with authorities (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.3.1.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.3.1.4",
+            "title": "Contact with special interest groups",
+            "parts": [
+              {
+                "id": "iso27701-6.3.1.4-index",
+                "name": "statement",
+                "prose": "Control 6.3.1.4: Contact with special interest groups (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.3.1.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.3.1.5",
+            "title": "Information security in project management",
+            "parts": [
+              {
+                "id": "iso27701-6.3.1.5-index",
+                "name": "statement",
+                "prose": "Control 6.3.1.5: Information security in project management (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.3.1.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.3.2.1",
+            "title": "Mobile device policy",
+            "parts": [
+              {
+                "id": "iso27701-6.3.2.1-index",
+                "name": "statement",
+                "prose": "Control 6.3.2.1: Mobile device policy (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.3.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.3.2.2",
+            "title": "Teleworking",
+            "parts": [
+              {
+                "id": "iso27701-6.3.2.2-index",
+                "name": "statement",
+                "prose": "Control 6.3.2.2: Teleworking (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.3.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-19",
+        "title": "PII sharing transfer and disclosure",
+        "controls": [
+          {
+            "id": "iso27701-A.7.5.1",
+            "title": "Identify basis for PII transfer between jurisdictions",
+            "parts": [
+              {
+                "id": "iso27701-A.7.5.1-index",
+                "name": "statement",
+                "prose": "Control A.7.5.1: Identify basis for PII transfer between jurisdictions (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.5.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.5.2",
+            "title": "Countries and international organizations to which PII can be transferred",
+            "parts": [
+              {
+                "id": "iso27701-A.7.5.2-index",
+                "name": "statement",
+                "prose": "Control A.7.5.2: Countries and international organizations to which PII can be transferred (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.5.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.5.3",
+            "title": "Records of transfer of PII",
+            "parts": [
+              {
+                "id": "iso27701-A.7.5.3-index",
+                "name": "statement",
+                "prose": "Control A.7.5.3: Records of transfer of PII (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.5.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.5.4",
+            "title": "Records of PII disclosure to third parties",
+            "parts": [
+              {
+                "id": "iso27701-A.7.5.4-index",
+                "name": "statement",
+                "prose": "Control A.7.5.4: Records of PII disclosure to third parties (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.5.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.5.1",
+            "title": "Basis for PII transfer between jurisdictions",
+            "parts": [
+              {
+                "id": "iso27701-B.8.5.1-index",
+                "name": "statement",
+                "prose": "Control B.8.5.1: Basis for PII transfer between jurisdictions (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.5.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.5.2",
+            "title": "Countries and international organizations to which PII can be transferred",
+            "parts": [
+              {
+                "id": "iso27701-B.8.5.2-index",
+                "name": "statement",
+                "prose": "Control B.8.5.2: Countries and international organizations to which PII can be transferred (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.5.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.5.3",
+            "title": "Records of PII disclosure to third parties",
+            "parts": [
+              {
+                "id": "iso27701-B.8.5.3-index",
+                "name": "statement",
+                "prose": "Control B.8.5.3: Records of PII disclosure to third parties (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.5.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.5.4",
+            "title": "Notification of PII disclosure requests",
+            "parts": [
+              {
+                "id": "iso27701-B.8.5.4-index",
+                "name": "statement",
+                "prose": "Control B.8.5.4: Notification of PII disclosure requests (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.5.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.5.5",
+            "title": "Legally binding PII disclosures",
+            "parts": [
+              {
+                "id": "iso27701-B.8.5.5-index",
+                "name": "statement",
+                "prose": "Control B.8.5.5: Legally binding PII disclosures (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.5.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.5.6",
+            "title": "Disclosure of subcontractors used to process PII",
+            "parts": [
+              {
+                "id": "iso27701-B.8.5.6-index",
+                "name": "statement",
+                "prose": "Control B.8.5.6: Disclosure of subcontractors used to process PII (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.5.6"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.5.7",
+            "title": "Engagement of a subcontractor to process PII",
+            "parts": [
+              {
+                "id": "iso27701-B.8.5.7-index",
+                "name": "statement",
+                "prose": "Control B.8.5.7: Engagement of a subcontractor to process PII (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.5.7"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.5.8",
+            "title": "Change of subcontractor to process PII",
+            "parts": [
+              {
+                "id": "iso27701-B.8.5.8-index",
+                "name": "statement",
+                "prose": "Control B.8.5.8: Change of subcontractor to process PII (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.5.8"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-20",
+        "title": "Performance Evaluation",
+        "controls": [
+          {
+            "id": "iso27701-5.7.1",
+            "title": "Monitoring measurement analysis and evaluation",
+            "parts": [
+              {
+                "id": "iso27701-5.7.1-index",
+                "name": "statement",
+                "prose": "Control 5.7.1: Monitoring measurement analysis and evaluation (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.7.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.7.2",
+            "title": "Internal audit",
+            "parts": [
+              {
+                "id": "iso27701-5.7.2-index",
+                "name": "statement",
+                "prose": "Control 5.7.2: Internal audit (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.7.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.7.3",
+            "title": "Management review",
+            "parts": [
+              {
+                "id": "iso27701-5.7.3-index",
+                "name": "statement",
+                "prose": "Control 5.7.3: Management review (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.7.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-21",
+        "title": "Physical and environment security",
+        "controls": [
+          {
+            "id": "iso27701-6.8.1.1",
+            "title": "Physical security perimeter",
+            "parts": [
+              {
+                "id": "iso27701-6.8.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.8.1.1: Physical security perimeter (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.1.2",
+            "title": "Physical entry controls",
+            "parts": [
+              {
+                "id": "iso27701-6.8.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.8.1.2: Physical entry controls (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.1.3",
+            "title": "Securing offices rooms and facilities",
+            "parts": [
+              {
+                "id": "iso27701-6.8.1.3-index",
+                "name": "statement",
+                "prose": "Control 6.8.1.3: Securing offices rooms and facilities (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.1.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.1.4",
+            "title": "Protecting against external and environmental threats",
+            "parts": [
+              {
+                "id": "iso27701-6.8.1.4-index",
+                "name": "statement",
+                "prose": "Control 6.8.1.4: Protecting against external and environmental threats (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.1.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.1.5",
+            "title": "Working in secure areas",
+            "parts": [
+              {
+                "id": "iso27701-6.8.1.5-index",
+                "name": "statement",
+                "prose": "Control 6.8.1.5: Working in secure areas (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.1.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.1.6",
+            "title": "Delivery and loading areas",
+            "parts": [
+              {
+                "id": "iso27701-6.8.1.6-index",
+                "name": "statement",
+                "prose": "Control 6.8.1.6: Delivery and loading areas (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.1.6"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.2.1",
+            "title": "Equipment siting and protection",
+            "parts": [
+              {
+                "id": "iso27701-6.8.2.1-index",
+                "name": "statement",
+                "prose": "Control 6.8.2.1: Equipment siting and protection (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.2.2",
+            "title": "Supporting utilities",
+            "parts": [
+              {
+                "id": "iso27701-6.8.2.2-index",
+                "name": "statement",
+                "prose": "Control 6.8.2.2: Supporting utilities (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.2.3",
+            "title": "Cabling security",
+            "parts": [
+              {
+                "id": "iso27701-6.8.2.3-index",
+                "name": "statement",
+                "prose": "Control 6.8.2.3: Cabling security (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.2.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.2.4",
+            "title": "Equipment maintenance",
+            "parts": [
+              {
+                "id": "iso27701-6.8.2.4-index",
+                "name": "statement",
+                "prose": "Control 6.8.2.4: Equipment maintenance (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.2.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.2.5",
+            "title": "Removal of assets",
+            "parts": [
+              {
+                "id": "iso27701-6.8.2.5-index",
+                "name": "statement",
+                "prose": "Control 6.8.2.5: Removal of assets (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.2.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.2.6",
+            "title": "Security of equipment and assets off-premises",
+            "parts": [
+              {
+                "id": "iso27701-6.8.2.6-index",
+                "name": "statement",
+                "prose": "Control 6.8.2.6: Security of equipment and assets off-premises (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.2.6"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.2.7",
+            "title": "Secure disposal or re-use of equipment",
+            "parts": [
+              {
+                "id": "iso27701-6.8.2.7-index",
+                "name": "statement",
+                "prose": "Control 6.8.2.7: Secure disposal or re-use of equipment (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.2.7"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.2.8",
+            "title": "Unattended user equipment",
+            "parts": [
+              {
+                "id": "iso27701-6.8.2.8-index",
+                "name": "statement",
+                "prose": "Control 6.8.2.8: Unattended user equipment (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.2.8"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.8.2.9",
+            "title": "Clear desk and clear screen policy",
+            "parts": [
+              {
+                "id": "iso27701-6.8.2.9-index",
+                "name": "statement",
+                "prose": "Control 6.8.2.9: Clear desk and clear screen policy (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.8.2.9"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-22",
+        "title": "Privacy by design and privacy by default",
+        "controls": [
+          {
+            "id": "iso27701-A.7.4.1",
+            "title": "Limit collection",
+            "parts": [
+              {
+                "id": "iso27701-A.7.4.1-index",
+                "name": "statement",
+                "prose": "Control A.7.4.1: Limit collection (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.4.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.4.2",
+            "title": "Limit processing",
+            "parts": [
+              {
+                "id": "iso27701-A.7.4.2-index",
+                "name": "statement",
+                "prose": "Control A.7.4.2: Limit processing (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.4.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.4.3",
+            "title": "Accuracy and quality",
+            "parts": [
+              {
+                "id": "iso27701-A.7.4.3-index",
+                "name": "statement",
+                "prose": "Control A.7.4.3: Accuracy and quality (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.4.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.4.4",
+            "title": "PII minimization objectives",
+            "parts": [
+              {
+                "id": "iso27701-A.7.4.4-index",
+                "name": "statement",
+                "prose": "Control A.7.4.4: PII minimization objectives (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.4.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.4.5",
+            "title": "PII de-identification and deletion at the end of processing",
+            "parts": [
+              {
+                "id": "iso27701-A.7.4.5-index",
+                "name": "statement",
+                "prose": "Control A.7.4.5: PII de-identification and deletion at the end of processing (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.4.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.4.6",
+            "title": "Temporary files",
+            "parts": [
+              {
+                "id": "iso27701-A.7.4.6-index",
+                "name": "statement",
+                "prose": "Control A.7.4.6: Temporary files (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.4.6"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.4.7",
+            "title": "Retention",
+            "parts": [
+              {
+                "id": "iso27701-A.7.4.7-index",
+                "name": "statement",
+                "prose": "Control A.7.4.7: Retention (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.4.7"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.4.8",
+            "title": "Disposal",
+            "parts": [
+              {
+                "id": "iso27701-A.7.4.8-index",
+                "name": "statement",
+                "prose": "Control A.7.4.8: Disposal (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.4.8"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-A.7.4.9",
+            "title": "PII transmission controls",
+            "parts": [
+              {
+                "id": "iso27701-A.7.4.9-index",
+                "name": "statement",
+                "prose": "Control A.7.4.9: PII transmission controls (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "A.7.4.9"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.4.1",
+            "title": "Temporary files",
+            "parts": [
+              {
+                "id": "iso27701-B.8.4.1-index",
+                "name": "statement",
+                "prose": "Control B.8.4.1: Temporary files (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.4.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.4.2",
+            "title": "Return transfer or disposal of PII",
+            "parts": [
+              {
+                "id": "iso27701-B.8.4.2-index",
+                "name": "statement",
+                "prose": "Control B.8.4.2: Return transfer or disposal of PII (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.4.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-B.8.4.3",
+            "title": "PII transmission controls",
+            "parts": [
+              {
+                "id": "iso27701-B.8.4.3-index",
+                "name": "statement",
+                "prose": "Control B.8.4.3: PII transmission controls (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "B.8.4.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-23",
+        "title": "Supplier relationships",
+        "controls": [
+          {
+            "id": "iso27701-6.12.1.1",
+            "title": "Information security policy for supplier relationships",
+            "parts": [
+              {
+                "id": "iso27701-6.12.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.12.1.1: Information security policy for supplier relationships (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.12.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.12.1.2",
+            "title": "Addressing security within supplier agreements",
+            "parts": [
+              {
+                "id": "iso27701-6.12.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.12.1.2: Addressing security within supplier agreements (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.12.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.12.1.3",
+            "title": "Information and communication technology supply chain",
+            "parts": [
+              {
+                "id": "iso27701-6.12.1.3-index",
+                "name": "statement",
+                "prose": "Control 6.12.1.3: Information and communication technology supply chain (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.12.1.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.12.2.1",
+            "title": "Monitoring and review of supplier services",
+            "parts": [
+              {
+                "id": "iso27701-6.12.2.1-index",
+                "name": "statement",
+                "prose": "Control 6.12.2.1: Monitoring and review of supplier services (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.12.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.12.2.2",
+            "title": "Managing changes to supplier services",
+            "parts": [
+              {
+                "id": "iso27701-6.12.2.2-index",
+                "name": "statement",
+                "prose": "Control 6.12.2.2: Managing changes to supplier services (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.12.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-24",
+        "title": "Support",
+        "controls": [
+          {
+            "id": "iso27701-5.5.1",
+            "title": "Resources",
+            "parts": [
+              {
+                "id": "iso27701-5.5.1-index",
+                "name": "statement",
+                "prose": "Control 5.5.1: Resources (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.5.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.5.2",
+            "title": "Competence",
+            "parts": [
+              {
+                "id": "iso27701-5.5.2-index",
+                "name": "statement",
+                "prose": "Control 5.5.2: Competence (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.5.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.5.3",
+            "title": "Awareness",
+            "parts": [
+              {
+                "id": "iso27701-5.5.3-index",
+                "name": "statement",
+                "prose": "Control 5.5.3: Awareness (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.5.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.5.4",
+            "title": "Communication",
+            "parts": [
+              {
+                "id": "iso27701-5.5.4-index",
+                "name": "statement",
+                "prose": "Control 5.5.4: Communication (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.5.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.5.5.1",
+            "title": "General",
+            "parts": [
+              {
+                "id": "iso27701-5.5.5.1-index",
+                "name": "statement",
+                "prose": "Control 5.5.5.1: General (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.5.5.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.5.5.2",
+            "title": "Creating and updating",
+            "parts": [
+              {
+                "id": "iso27701-5.5.5.2-index",
+                "name": "statement",
+                "prose": "Control 5.5.5.2: Creating and updating (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.5.5.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-5.5.5.3",
+            "title": "Control of documented information",
+            "parts": [
+              {
+                "id": "iso27701-5.5.5.3-index",
+                "name": "statement",
+                "prose": "Control 5.5.5.3: Control of documented information (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "5.5.5.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "iso27701-cat-25",
+        "title": "Systems acquisition development and maintenance",
+        "controls": [
+          {
+            "id": "iso27701-6.11.1.1",
+            "title": "Information security requirements analysis and specification",
+            "parts": [
+              {
+                "id": "iso27701-6.11.1.1-index",
+                "name": "statement",
+                "prose": "Control 6.11.1.1: Information security requirements analysis and specification (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.1.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.1.2",
+            "title": "Securing application services on public networks",
+            "parts": [
+              {
+                "id": "iso27701-6.11.1.2-index",
+                "name": "statement",
+                "prose": "Control 6.11.1.2: Securing application services on public networks (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.1.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.1.3",
+            "title": "Protecting application services transactions",
+            "parts": [
+              {
+                "id": "iso27701-6.11.1.3-index",
+                "name": "statement",
+                "prose": "Control 6.11.1.3: Protecting application services transactions (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.1.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.2.1",
+            "title": "Secure development policy",
+            "parts": [
+              {
+                "id": "iso27701-6.11.2.1-index",
+                "name": "statement",
+                "prose": "Control 6.11.2.1: Secure development policy (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.2.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.2.2",
+            "title": "System change control procedures",
+            "parts": [
+              {
+                "id": "iso27701-6.11.2.2-index",
+                "name": "statement",
+                "prose": "Control 6.11.2.2: System change control procedures (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.2.2"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.2.3",
+            "title": "Technical review of applications after operating platform changes",
+            "parts": [
+              {
+                "id": "iso27701-6.11.2.3-index",
+                "name": "statement",
+                "prose": "Control 6.11.2.3: Technical review of applications after operating platform changes (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.2.3"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.2.4",
+            "title": "Restrictions on changes to software packages",
+            "parts": [
+              {
+                "id": "iso27701-6.11.2.4-index",
+                "name": "statement",
+                "prose": "Control 6.11.2.4: Restrictions on changes to software packages (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.2.4"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.2.5",
+            "title": "Secure systems engineering principles",
+            "parts": [
+              {
+                "id": "iso27701-6.11.2.5-index",
+                "name": "statement",
+                "prose": "Control 6.11.2.5: Secure systems engineering principles (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.2.5"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.2.6",
+            "title": "Secure Development Environment",
+            "parts": [
+              {
+                "id": "iso27701-6.11.2.6-index",
+                "name": "statement",
+                "prose": "Control 6.11.2.6: Secure Development Environment (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.2.6"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.2.7",
+            "title": "Outsourced development",
+            "parts": [
+              {
+                "id": "iso27701-6.11.2.7-index",
+                "name": "statement",
+                "prose": "Control 6.11.2.7: Outsourced development (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.2.7"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.2.8",
+            "title": "System security testing",
+            "parts": [
+              {
+                "id": "iso27701-6.11.2.8-index",
+                "name": "statement",
+                "prose": "Control 6.11.2.8: System security testing (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.2.8"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.2.9",
+            "title": "System acceptance testing",
+            "parts": [
+              {
+                "id": "iso27701-6.11.2.9-index",
+                "name": "statement",
+                "prose": "Control 6.11.2.9: System acceptance testing (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.2.9"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          },
+          {
+            "id": "iso27701-6.11.3.1",
+            "title": "Protection of test data",
+            "parts": [
+              {
+                "id": "iso27701-6.11.3.1-index",
+                "name": "statement",
+                "prose": "Control 6.11.3.1: Protection of test data (control index only — ISO normative text not included)"
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "iso-control-code",
+                "value": "6.11.3.1"
+              },
+              {
+                "name": "edition",
+                "value": "27701"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "e77f5d90-7504-4a10-8f7b-abffb5d1af71",
+          "title": "MONARC MOSP object 5230 (CC0) — ISO/IEC 27701 control index",
+          "rlinks": [
+            {
+              "href": "https://objects.monarc.lu/object/get/5230",
+              "media-type": "application/json"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -44,6 +44,26 @@
       }
     },
     {
+      "id": "APP-to-ISM-Crosswalk",
+      "name": "Australian Privacy Act (APP) ↔ ISM control crosswalk",
+      "type": "catalog",
+      "version": "",
+      "published": "",
+      "authority": "",
+      "oscalStatus": "",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/AU-NZ/APP-to-ISM-Crosswalk.md",
+      "source": {
+        "officialUrl": "https://www.legislation.gov.au/C2026C00227 (Privacy Act compilation — source of the APP catalogue",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": "medium",
+        "notes": ""
+      }
+    },
+    {
       "id": "APRA-CPS-230",
       "name": "APRA Prudential Standard CPS 230 Operational Risk Management",
       "type": "catalog — analyst-maintained, unofficial",
@@ -87,15 +107,15 @@
       "id": "Australian-ISM",
       "name": "Australian Information Security Manual (ISM)",
       "type": "catalog",
-      "version": "Latest (evolving; linked to ASD guidance)",
-      "published": "Ongoing (last major update 2023)",
-      "authority": "Australian Signals Directorate (ASD) — Australian Government",
-      "oscalStatus": "Native Catalog + Vendor Mapping (vendor mappings to NIST 800-53 available; no official OSCAL yet)",
+      "version": "ISM OSCAL release **2026.09.4** (based on the September 2026 ISM; OSCAL v1.1.2)",
+      "published": "2026-09-03 (OSCAL catalog); ISM updated continuously by ASD/ACSC",
+      "authority": "Australian Signals Directorate (ASD) — Australian Cyber Security Centre (ACSC)",
+      "oscalStatus": "Official OSCAL catalog (ASD publishes the ISM in OSCAL since 2023) — vendored CC-BY-4.0, OSCAL v1.1.2, 1192 controls, ids `ism-####`",
       "status": "shipped",
       "cardPath": "cards/catalogs/AU-NZ/Australian-ISM.md",
       "source": {
         "officialUrl": "https://www.asd.gov.au/information-security-manual",
-        "oscalUrl": null
+        "oscalUrl": "https://www.cyber.gov.au/ism/oscal — mirror: `https://github.com/AustralianCyberSecurityCentre/ism-oscal` (MIT-mirrored; catalog is CC-BY-4.0"
       },
       "auNzRelevance": {
         "australia": "high",
@@ -384,6 +404,46 @@
       }
     },
     {
+      "id": "ISO-27017",
+      "name": "ISO/IEC 27017 — Cloud service information security controls (OSCAL control index)",
+      "type": "catalog — **control-index only** (unofficial, cc0 source; iso normative text not included)",
+      "version": "ISO/IEC 27017:2015 (withdrawn; superseded by 27017:2026) — OSCAL index catalogue v1.0.0",
+      "published": "original 2015; index rendered 11 Dec 2026",
+      "authority": "ISO/IEC (JTC 1/SC 27)",
+      "oscalStatus": "Community control-index OSCAL rendering (unofficial — see Notes)",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/ISO-27017.md",
+      "source": {
+        "officialUrl": "https://www.iso.org/standard/43757.html (ISO/IEC 27017:2015; now superseded — current edition 27017:2026",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "medium",
+        "newZealand": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ISO-27701",
+      "name": "ISO/IEC 27701 — Privacy information management (OSCAL control index)",
+      "type": "catalog — **control-index only** (unofficial, cc0 source; iso normative text not included)",
+      "version": "ISO/IEC 27701:2019 (withdrawn; superseded by 27701:2025) — OSCAL index catalogue v1.0.0",
+      "published": "original 2019; index rendered 11 Dec 2026",
+      "authority": "ISO/IEC (JTC 1/SC 27)",
+      "oscalStatus": "Community control-index OSCAL rendering (unofficial — see Notes)",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/ISO-27701.md",
+      "source": {
+        "officialUrl": "https://iso.org/standard/85819.html (ISO/IEC 27701:2019; now superseded — current edition 27701:2025",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": "medium",
+        "notes": ""
+      }
+    },
+    {
       "id": "Kubernetes-CIS-Hardening",
       "name": "CIS Kubernetes Benchmark v2.0.0 — Kubernetes Hardening Controls",
       "type": "catalog",
@@ -555,6 +615,26 @@
       "cardPath": "cards/catalogs/Government/PSPF.md",
       "source": {
         "officialUrl": "https://www.protectivesecurity.gov.au/pspf-annual-release (PSPF Release 2026",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": "medium",
+        "notes": ""
+      }
+    },
+    {
+      "id": "PSPF-to-ISM-Crosswalk",
+      "name": "PSPF Release 2026 ↔ ISM control crosswalk",
+      "type": "catalog",
+      "version": "",
+      "published": "",
+      "authority": "",
+      "oscalStatus": "",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/AU-NZ/PSPF-to-ISM-Crosswalk.md",
+      "source": {
+        "officialUrl": "https://www.protectivesecurity.gov.au/pspf-annual-release (PSPF Release 2026 — source of the PSPF catalogue",
         "oscalUrl": null
       },
       "auNzRelevance": {

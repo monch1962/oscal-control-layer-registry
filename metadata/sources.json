@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "sources": [
     {
       "catalogId": "AESCSF",
@@ -18,6 +18,23 @@
         "lastVerified": "2026-12-10"
       },
       "note": "No official OSCAL from AEMO. The linked OSCAL catalog and profiles are community-authored (badenh/aescsf-oscal) and unofficial - verify against the AEMO workbook before relying on them."
+    },
+    {
+      "catalogId": "app-ism-crosswalk",
+      "name": "Australian Privacy Act (APP) to ISM control crosswalk",
+      "officialSource": {
+        "url": "https://www.legislation.gov.au/C2026C00227",
+        "organization": "analyst-maintained (Australian Privacy Act compilation)",
+        "verificationMethod": "APP catalogue + official ISM OSCAL",
+        "lastVerified": "2026-12-12"
+      },
+      "machineReadableArtifact": {
+        "url": "./data/app_ism_crosswalk.py",
+        "format": "Python dict (APP control id -> ISM ism-#### ids + analyst basis)",
+        "verificationMethod": "Machine-verified: every ism id exists in official ISM catalog (ISM Release 2026.09.4); 19 anchored / 46 declared no-anchor",
+        "lastVerified": "2026-12-12"
+      },
+      "note": "Analyst-maintained crosswalk (contributes-to, not satisfies). Script scripts/verify-crosswalks.py is the CI gate."
     },
     {
       "catalogId": "apra-cps-230",
@@ -91,6 +108,29 @@
           "RegScale AU ISM module"
         ]
       }
+    },
+    {
+      "catalogId": "au-ism-oscal",
+      "name": "Australian Signals Directorate Information Security Manual (ISM)",
+      "officialSource": {
+        "url": "https://www.asd.gov.au/information-security-manual",
+        "organization": "Australian Cyber Security Centre (ASD/ACSC)",
+        "verificationMethod": "ISM OSCAL release 2026.09.4 (official OSCAL catalog, CC-BY-4.0)",
+        "lastVerified": "2026-12-12"
+      },
+      "oscalSource": {
+        "url": "./oscal/ism.catalog.oscal.json",
+        "format": "JSON (official ASDF CC-BY-4.0 OSCAL catalog, vendored)",
+        "verificationMethod": "Vendored from AustralianCyberSecurityCentre/ism-oscal (ISM_catalog.json); validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-12"
+      },
+      "machineReadableArtifact": {
+        "url": "https://raw.githubusercontent.com/AustralianCyberSecurityCentre/ism-oscal/main/ISM_catalog.json",
+        "format": "JSON (official ASD OSCAL catalog, CC-BY-4.0)",
+        "verificationMethod": "CC-BY-4.0 (attribution to ASD); catalog has 1192 controls, ids ism-####",
+        "lastVerified": "2026-12-12"
+      },
+      "note": "Official ASD ISM OSCAL catalog (CC-BY-4.0), vendored as the machine-verified ISM spine for AU crosswalks."
     },
     {
       "catalogId": "azure-hardening",
@@ -275,6 +315,52 @@
         "lastVerified": "2026-12-10"
       },
       "note": "ISO does not publish official OSCAL catalogs. Vendor mappings to NIST 800-53 available."
+    },
+    {
+      "catalogId": "iso-27017",
+      "name": "ISO/IEC 27017 cloud-service controls index",
+      "officialSource": {
+        "url": "https://www.iso.org/",
+        "organization": "ISO/IEC",
+        "verificationMethod": "Index only; ISO normative text copyright (not reproduced)",
+        "lastVerified": "2026-12-12"
+      },
+      "oscalSource": {
+        "url": "./oscal/iso-27017.catalog.oscal.json",
+        "format": "JSON (CC0 control-index OSCAL, unofficial)",
+        "verificationMethod": "Generated from MONARC MOSP CC0 referential; validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-12"
+      },
+      "machineReadableArtifact": {
+        "url": "https://objects.monarc.lu/object/view/5233",
+        "format": "JSON (CC0 MONARC MOSP control index)",
+        "verificationMethod": "CC0; control identifiers+titles only, no ISO prose",
+        "lastVerified": "2026-12-12"
+      },
+      "note": "Control-index only (unofficial, CC0); edition-pinned to withdrawn 2015/2019; ISO normative text not reproduced."
+    },
+    {
+      "catalogId": "iso-27701",
+      "name": "ISO/IEC 27701 privacy-information controls index",
+      "officialSource": {
+        "url": "https://www.iso.org/",
+        "organization": "ISO/IEC",
+        "verificationMethod": "Index only; ISO normative text copyright (not reproduced)",
+        "lastVerified": "2026-12-12"
+      },
+      "oscalSource": {
+        "url": "./oscal/iso-27701.catalog.oscal.json",
+        "format": "JSON (CC0 control-index OSCAL, unofficial)",
+        "verificationMethod": "Generated from MONARC MOSP CC0 referential; validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-12"
+      },
+      "machineReadableArtifact": {
+        "url": "https://objects.monarc.lu/object/view/5230",
+        "format": "JSON (CC0 MONARC MOSP control index)",
+        "verificationMethod": "CC0; control identifiers+titles only, no ISO prose",
+        "lastVerified": "2026-12-12"
+      },
+      "note": "Control-index only (unofficial, CC0); edition-pinned to withdrawn 2015/2019; ISO normative text not reproduced."
     },
     {
       "catalogId": "kubernetes-hardening",
@@ -462,6 +548,23 @@
         "lastVerified": "2026-12-11"
       },
       "note": "Crown-copyright policy (not statutory) — analyst paraphrase, not verbatim. Unofficial, for planning/scoping; does not certify compliance; not endorsed by Home Affairs."
+    },
+    {
+      "catalogId": "pspf-ism-crosswalk",
+      "name": "PSPF Release 2026 to ISM control crosswalk",
+      "officialSource": {
+        "url": "https://www.protectivesecurity.gov.au/pspf-annual-release",
+        "organization": "analyst-maintained (PSPF Release 2026)",
+        "verificationMethod": "PSPF catalogue + official ISM OSCAL",
+        "lastVerified": "2026-12-12"
+      },
+      "machineReadableArtifact": {
+        "url": "./data/pspf_ism_crosswalk.py",
+        "format": "Python dict (pspf-XXXX -> ISM ism-#### ids + analyst basis)",
+        "verificationMethod": "Machine-verified: every ism id exists in official ISM catalog (ISM Release 2026.09.4); 158 anchored / 62 declared no-anchor",
+        "lastVerified": "2026-12-12"
+      },
+      "note": "Analyst-maintained crosswalk (contributes-to, not satisfies). Script scripts/verify-crosswalks.py is the CI gate."
     },
     {
       "catalogId": "soci-act",
