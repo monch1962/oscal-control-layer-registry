@@ -38,9 +38,9 @@ metadata/
 ├── au-nz-compliance-map.json      Regulatory → framework mapping
 └── sources.json                   Verification sources
 
-oscal/                      Vendored OSCAL catalogs (e4eit, kubernetes/linux/gcp/azure/cloud/windows-hardening, cps-234, cps-230, privacy-act, cirmp, soci, aescsf) [shipped]
+oscal/                      Vendored OSCAL catalogs (e4eit, kubernetes/linux/gcp/azure/cloud/windows-hardening, cps-234, cps-230, privacy-act, pspf, cirmp, soci, aescsf) [shipped]
 profiles/                   Vendored OSCAL profiles (energy-supplier composites + E4EIT domains, + resolved/) [shipped]
-data/                       Vendored source data for generated catalogs (k8s-hardening/, linux-hardening/, cloud-hardening/ incl. GCP+Azure Prowler, windows-server-hardening/, apra-hardening/, privacy-act/) [shipped]
+data/                       Vendored source data for generated catalogs (k8s-hardening/, linux-hardening/, cloud-hardening/ incl. GCP+Azure Prowler, windows-server-hardening/, apra-hardening/, privacy-act/, pspf/) [shipped]
 components/                 OSCAL components (tool implementations) — PLACEHOLDER
 assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
 
@@ -62,6 +62,7 @@ assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
    - APRA CPS 234 Information Security (24 controls, analyst-maintained OSCAL)
    - APRA CPS 230 Operational Risk Management (51 controls, in force 1 Jul 2026, analyst-maintained OSCAL)
    - Privacy Act 1988 Schedule 1 Australian Privacy Principles (65 controls, official-text-based OSCAL, verbatim statutory text)
+   - Protective Security Policy Framework Release 2026 (220 requirements, analyst-maintained OSCAL, Crown-copyright paraphrase)
    - Grundschutz++ (1000 German security controls in OSCAL)
 
 ✅ AU/NZ Specific Content
@@ -189,7 +190,7 @@ REPOSITORY STATUS
 
 Initialized:   2026-12-10
 Commits:       36
-Catalogs:      32 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation + DSPF are indexed-planned / known gaps)
+Catalogs:      33 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation + DSPF are indexed-planned / known gaps)
 Size:          ~300K
 License:       CC0 (public domain reference database)
 Maintainer:    David Mitchell (Mantel Group)
