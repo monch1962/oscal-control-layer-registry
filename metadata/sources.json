@@ -418,6 +418,29 @@
       "note": "Official-text-based analyst-curated OSCAL rendering of the 13 Australian Privacy Principles. Statements are the VERBATIM statutory text, pinned to FRL compilation C2026C00227 (Compilation No. 104, 4 Jun 2026) + the commenced APP 1.7-1.9 ADM additions. Version-strict: re-verify on any new compilation/enactment (tranche-2 reform is draft-only). Not legal advice."
     },
     {
+      "catalogId": "pspf",
+      "name": "Australian Government Protective Security Policy Framework Release 2026",
+      "officialSource": {
+        "url": "https://www.protectivesecurity.gov.au/pspf-annual-release",
+        "organization": "Australian Government Department of Home Affairs",
+        "verificationMethod": "PSPF Release 2026 (issued 1 July 2026)",
+        "lastVerified": "2026-12-11"
+      },
+      "oscalSource": {
+        "url": "./oscal/pspf.catalog.oscal.json",
+        "format": "JSON (analyst-maintained unofficial paraphrase OSCAL rendering) — generated in this repo",
+        "verificationMethod": "Generator renders analyst source.json (pinned PDF + List of Requirements); validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-11"
+      },
+      "machineReadableArtifact": {
+        "url": "data/pspf/source.json",
+        "format": "JSON (analyst-authored paraphrase)",
+        "verificationMethod": "Crown-copyright policy, no redistributable machine encoding; statements paraphrased from pinned PSPF Release 2026 PDF + List of Requirements; SOURCES.sha256 pins the PDFs",
+        "lastVerified": "2026-12-11"
+      },
+      "note": "Crown-copyright policy (not statutory) — analyst paraphrase, not verbatim. Unofficial, for planning/scoping; does not certify compliance; not endorsed by Home Affairs."
+    },
+    {
       "catalogId": "soci-act",
       "name": "Security of Critical Infrastructure Act 2018 (SOCI Act)",
       "officialSource": {

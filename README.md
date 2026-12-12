@@ -54,6 +54,7 @@ oscal-control-layer-registry/
 │   │   │   ├── APRA-CPS-234.md        [shipped] APRA CPS 234 Information Security (analyst OSCAL)
 │   │   │   ├── APRA-CPS-230.md        [shipped] APRA CPS 230 Operational Risk (analyst OSCAL)
 │   │   │   ├── Australian-Privacy-Act.md [shipped] Privacy Act 1988 APPs (official-text OSCAL)
+│   │   │   ├── PSPF.md                 [shipped] AU Protective Security Policy Framework 2026 (analyst OSCAL, 220 reqs)
 │   │   │   ├── Defence-Security-Principles-Framework.md [indexed, planned] AU DSPF OSCAL not yet vendorable (restricted framework)
 │   │   │   └── AU-Cyber-Strategy.md   [indexed, planned]
 │   │   └── Community/
@@ -89,6 +90,7 @@ oscal-control-layer-registry/
 │   ├── cps-234.catalog.oscal.json          [shipped] APRA CPS 234 Information Security (analyst OSCAL, 24 controls)
 │   ├── cps-230.catalog.oscal.json          [shipped] APRA CPS 230 Operational Risk (analyst OSCAL, 51 controls)
 │   ├── privacy-act.catalog.oscal.json      [shipped] Privacy Act 1988 Schedule 1 APPs (official-text OSCAL, 65 controls)
+│   ├── pspf.catalog.oscal.json             [shipped] PSPF Release 2026 (analyst OSCAL, 220 requirements)
 │   ├── cirmp-rules.catalog.oscal.json       [shipped] vendored CIRMP OSCAL catalog
 │   ├── soci-act.catalog.oscal.json          [shipped] vendored SOCI OSCAL catalog
 │   ├── aescsf-v2.catalog.oscal.json          [shipped] vendored AESCSF v2 catalog (community)
@@ -103,7 +105,8 @@ oscal-control-layer-registry/
 │   ├── cloud-hardening/prowler-cis-gcp-5.0/   vendored Prowler cis_5.0_gcp.json for the CIS GCP catalog
 │   ├── cloud-hardening/prowler-cis-azure-6.0/ vendored Prowler cis_6.0_azure.json for the CIS Azure catalog
 │   ├── apra-hardening/              analyst paraphrase source + pinned PDFs for APRA CPS 234/230
-│   └── privacy-act/                 pinned FRL statutory XHTML (Comp No. 104) + ADM additions pin for the APPs catalog
+│   ├── privacy-act/                 pinned FRL statutory XHTML (Comp No. 104) + ADM additions pin for the APPs catalog
+│   └── pspf/                        pinned PSPF Release 2026 PDF + List of Requirements + analyst paraphrase source
 ├── schemas/
 │   └── oscal_catalog_schema.json      pinned NIST OSCAL catalog schema (v1.2.3)
 ├── metadata/
@@ -121,6 +124,7 @@ oscal-control-layer-registry/
     ├── generate-cloud-hardening-gcp-azure-catalogs.py  rebuild the CIS GCP / Azure Foundations catalogs from vendored data
     ├── generate-apra-hardening-catalogs.py     rebuild the APRA CPS 234 / CPS 230 catalogs from analyst source
     └── generate-privacy-act-catalog.py     rebuild the Privacy Act APPs catalog from pinned statutory source
+    ├── generate-pspf-catalog.py            rebuild the PSPF Release 2026 catalog from pinned analyst source
 ```
 
 ## Catalogs Included
@@ -157,6 +161,7 @@ oscal-control-layer-registry/
 - **APRA CPS 234** — `[shipped]` — information-security prudential standard (banks/super/insurers), 24 controls, analyst-maintained unofficial OSCAL catalogue.
 - **APRA CPS 230** — `[shipped]` — operational risk/resilience + service-provider management (in force 1 Jul 2026), 51 controls, analyst-maintained unofficial OSCAL catalogue.
 - **Australian Privacy Act 1988 APPs** — `[shipped]` — the 13 Australian Privacy Principles (Schedule 1), 65 controls, official-text-based analyst-curated OSCAL catalogue (verbatim statutory text, version-pinned to compilation C2026C00227 + the 10-Dec-2026 ADM additions).
+- **Protective Security Policy Framework (PSPF) Release 2026** — `[shipped]` — the AU Government's protective-security policy spine, 220 requirements across 6 domains / 24 sections, analyst-maintained *paraphrase* OSCAL catalogue (Crown-copyright policy, not statutory → unofficial; generated from pinned PSPF Release 2026 PDF + List of Requirements).
 - **AESCSF v2** — `[shipped]` — AEMO energy-sector framework, community OSCAL catalogue vendored at `oscal/aescsf-v2.catalog.oscal.json`.
 - **Energy-Supplier Profiles** — `[shipped]` — the composite OSCAL profiles modeling an Australian electricity supplier under SOCI + CIRMP + AESCSF; indexed as `type: profile`.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
