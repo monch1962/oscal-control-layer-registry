@@ -424,6 +424,26 @@
       }
     },
     {
+      "id": "Microsoft-365-CIS-Hardening",
+      "name": "Microsoft 365 — CIS M365 Foundations Benchmark (OSCAL)",
+      "type": "catalog — unofficial, analyst-maintained rendering (machine-vendored source, prowler apache-2.0)",
+      "version": "CIS Microsoft 365 Foundations Benchmark **v7.0.0** — OSCAL catalogue v1.0.0",
+      "published": "benchmark released 2025; catalog rendered 11 Dec 2026",
+      "authority": "Center for Internet Security (CIS)",
+      "oscalStatus": "[Analyst-maintained OSCAL rendering (official OSCAL status — see Notes)]",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/Microsoft-365-CIS-Hardening.md",
+      "source": {
+        "officialUrl": "https://www.cisecurity.org/benchmark/microsoft_365 (CIS WorkBench / SecureSuite — paid",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": "medium",
+        "notes": ""
+      }
+    },
+    {
       "id": "Microsoft-Azure-CIS-Hardening",
       "name": "Microsoft Azure — CIS Azure Foundations Benchmark (OSCAL)",
       "type": "catalog — unofficial, analyst-maintained rendering (machine-vendored source, prowler apache-2.0)",

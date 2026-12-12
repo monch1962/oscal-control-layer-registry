@@ -323,6 +323,29 @@
       "note": "CIS does not publish OSCAL for the Distribution-Independent Linux benchmark (machine-readable XCCDF/OVAL is gated behind paid CIS SecureSuite/CIS-CAT). This repository VENDORS an analyst-maintained, unofficial OSCAL rendering (353 controls) generated from the Apache-2.0 linux-bench cfg/2.0.0 encoding. Control text copyright CIS; audit/remediation labelling per linux-bench (Apache-2.0). No distinct CIS Linux-workstation benchmark exists — this catalogue (and the distro editions) is the closest for both roles. For hardening planning/scoping — does not certify compliance and is not CIS-reviewed."
     },
     {
+      "catalogId": "m365-hardening",
+      "name": "CIS Microsoft 365 Foundations Benchmark v7.0.0",
+      "officialSource": {
+        "url": "https://www.cisecurity.org/benchmark/microsoft_365",
+        "organization": "Center for Internet Security",
+        "verificationMethod": "Microsoft 365 Foundations v7.0.0",
+        "lastVerified": "2026-12-11"
+      },
+      "oscalSource": {
+        "url": "./oscal/m365-hardening.catalog.oscal.json",
+        "format": "JSON (unofficial analyst-maintained OSCAL rendering) — generated in this repo",
+        "verificationMethod": "Generator parses vendored Prowler JSON (Apache-2.0) deterministically; validated against pinned NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-11"
+      },
+      "machineReadableArtifact": {
+        "url": "https://github.com/prowler-cloud/prowler/blob/5.54.0/prowler/compliance/m365/cis_7.0_m365.json",
+        "format": "JSON (Prowler Apache-2.0 framework file)",
+        "verificationMethod": "CIS text is CIS-copyright; structure vendored under Prowler Apache-2.0 @ tag 5.54.0 (pinned commit dc8ad4a). SOURCES.sha256 pins the file.",
+        "lastVerified": "2026-12-11"
+      },
+      "note": "Unofficial analyst-maintained OSCAL rendering of the CIS M365 Foundations Benchmark for hardening planning/scoping. Not CIS-verified, does not certify compliance."
+    },
+    {
       "catalogId": "nist-800-171-rev3",
       "name": "NIST SP 800-171 Revision 3",
       "officialSource": {

@@ -64,6 +64,7 @@ oscal-control-layer-registry/
 │   │       ├── Cloud-CIS-Hardening.md [shipped] CIS AWS Foundations v7.1.0 (rendered OSCAL, 94 controls, Apache-2.0 Prowler source)
 │   │       ├── Google-Cloud-CIS-Hardening.md [shipped] CIS GCP Foundations v5.0.1 (rendered OSCAL, 93 controls, Apache-2.0 Prowler source)
 │   │       ├── Microsoft-Azure-CIS-Hardening.md [shipped] CIS Azure Foundations v6.0.0 (rendered OSCAL, 127 controls, Apache-2.0 Prowler source)
+│   │       ├── Microsoft-365-CIS-Hardening.md [shipped] CIS M365 Foundations v7.0.0 (rendered OSCAL, 160 controls, Apache-2.0 Prowler source)
 │   │       ├── Linux-Server-CIS-Hardening.md   [shipped] CIS Dist-Independent Linux 2.0.0 (rendered OSCAL, 353 controls)
 │   │       ├── Linux-Workstation-CIS-Hardening.md [indexed, planned] no distinct CIS Linux desktop benchmark exists
 │   │       ├── Windows-Server-CIS-Hardening.md  [shipped] CIS Windows Server 2022 (rendered OSCAL, 444 controls)
@@ -86,6 +87,7 @@ oscal-control-layer-registry/
 │   ├── cloud-hardening.catalog.oscal.json [shipped] CIS AWS Foundations v7.1.0 (rendered, 94 controls, Apache-2.0 Prowler source)
 │   ├── gcp-hardening.catalog.oscal.json   [shipped] CIS GCP Foundations v5.0.1 (rendered, 93 controls, Apache-2.0 Prowler source)
 │   ├── azure-hardening.catalog.oscal.json [shipped] CIS Azure Foundations v6.0.0 (rendered, 127 controls, Apache-2.0 Prowler source)
+│   ├── m365-hardening.catalog.oscal.json  [shipped] CIS M365 Foundations v7.0.0 (rendered, 160 controls, Apache-2.0 Prowler source)
 │   ├── windows-server-hardening.catalog.oscal.json [shipped] CIS Windows Server 2022 (rendered, 444 controls)
 │   ├── cps-234.catalog.oscal.json          [shipped] APRA CPS 234 Information Security (analyst OSCAL, 24 controls)
 │   ├── cps-230.catalog.oscal.json          [shipped] APRA CPS 230 Operational Risk (analyst OSCAL, 51 controls)
@@ -104,6 +106,7 @@ oscal-control-layer-registry/
 │   ├── cloud-hardening/prowler-cis-7.0/   vendored Prowler cis_7.0_aws.json for the CIS AWS catalog
 │   ├── cloud-hardening/prowler-cis-gcp-5.0/   vendored Prowler cis_5.0_gcp.json for the CIS GCP catalog
 │   ├── cloud-hardening/prowler-cis-azure-6.0/ vendored Prowler cis_6.0_azure.json for the CIS Azure catalog
+│   ├── cloud-hardening/prowler-cis-m365-7.0/  vendored Prowler cis_7.0_m365.json for the CIS M365 catalog
 │   ├── apra-hardening/              analyst paraphrase source + pinned PDFs for APRA CPS 234/230
 │   ├── privacy-act/                 pinned FRL statutory XHTML (Comp No. 104) + ADM additions pin for the APPs catalog
 │   └── pspf/                        pinned PSPF Release 2026 PDF + List of Requirements + analyst paraphrase source
@@ -122,6 +125,7 @@ oscal-control-layer-registry/
     ├── generate-windows-server-hardening-catalog.py  rebuild the CIS Windows Server catalog from vendored data
     ├── generate-cloud-hardening-catalog.py     rebuild the CIS AWS Foundations catalog from vendored data
     ├── generate-cloud-hardening-gcp-azure-catalogs.py  rebuild the CIS GCP / Azure Foundations catalogs from vendored data
+    ├── generate-m365-hardening-catalog.py  rebuild the CIS Microsoft 365 Foundations catalog from vendored data
     ├── generate-apra-hardening-catalogs.py     rebuild the APRA CPS 234 / CPS 230 catalogs from analyst source
     └── generate-privacy-act-catalog.py     rebuild the Privacy Act APPs catalog from pinned statutory source
     ├── generate-pspf-catalog.py            rebuild the PSPF Release 2026 catalog from pinned analyst source
@@ -207,6 +211,7 @@ them in `catalog-index.json` as `type: profile`. Full provenance in
 - **CIS Amazon Web Services Foundations Benchmark v7.1.0** — the full 94-control AWS cloud-hardening catalogue rendered as OSCAL (`oscal/cloud-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_7.0_aws.json` encoding.
 - **CIS Google Cloud Platform Foundations Benchmark v5.0.1** — the 93-control GCP cloud-hardening catalogue rendered as OSCAL (`oscal/gcp-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_5.0_gcp.json`.
 - **CIS Microsoft Azure Foundations Benchmark v6.0.0** — the 127-control Azure cloud-hardening catalogue rendered as OSCAL (`oscal/azure-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_6.0_azure.json`.
+- **CIS Microsoft 365 Foundations Benchmark v7.0.0** — the 160-control M365 hardening catalogue rendered as OSCAL (`oscal/m365-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_7.0_m365.json`. Covers Entra ID identity (which moved out of Azure v6.0.0), Exchange, SharePoint, Teams, Fabric, Defender, Purview and Intune.
 - **CIS Distribution-Independent Linux Benchmark 2.0.0** — the full 353-control Linux server-hardening catalogue rendered as OSCAL (`oscal/linux-hardening.catalog.oscal.json`), generated from linux-bench's Apache-2.0 `cfg/2.0.0` encoding. No distinct CIS Linux-workstation benchmark exists; this is the baseline for both roles.
 - **CIS Microsoft Windows Server 2022 Benchmark** — the full 444-control Windows server-hardening catalogue rendered as OSCAL (`oscal/windows-server-hardening.catalog.oscal.json`), generated from the MIT-licensed ansible-lockdown `Windows-2022-CIS` encoding.
 - **Windows 11 workstation hardening** — `[indexed, planned]`: no redistributable machine-readable CIS source exists (paid CIS-CAT); OSCAL rendering is not yet vendorable. Tracked as the card `Windows-Workstation-CIS-Hardening.md`.
