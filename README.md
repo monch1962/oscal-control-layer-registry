@@ -41,6 +41,8 @@ oscal-control-layer-registry/
 │   │   │   ├── Essential-Eight.md     [shipped] ASD top-8 mitigations
 │   │   │   ├── APP-to-ISM-Crosswalk.md [shipped] APP ↔ ISM analyst crosswalk (25 ISM controls cited)
 │   │   │   ├── PSPF-to-ISM-Crosswalk.md [shipped] PSPF ↔ ISM analyst crosswalk (151 ISM controls cited)
+│   │   │   ├── WSTG-to-ISM-Crosswalk.md [shipped] WSTG ↔ ISM analyst crosswalk (102 ISM controls cited)
+│   │   │   ├── MASVS-to-ISM-Crosswalk.md [shipped] MASVS ↔ ISM analyst crosswalk (43 ISM controls cited)
 │   │   │   ├── E4EIT.md               [shipped] ASD Essentials for Enterprise IT (official OSCAL)
 │   │   │   ├── NZ-ISM.md              [shipped] NZ Information Security Manual
 │   │   │   ├── PCI-DSS-v4.0.1-AU.md   [shipped] PCI DSS + AU/NZ context
@@ -74,7 +76,8 @@ oscal-control-layer-registry/
 │   │       ├── OWASP-WSTG-Security-Testing.md [shipped] web-app security testing catalogue (134 procedures)
 │   │       ├── OWASP-MASVS-Mobile-Security-Testing.md [shipped] mobile-app security testing catalogue (24 controls)
 │   │       ├── PTES.md               [indexed, planned] process standard — not compiled to OSCAL
-│   │       └── OSSTMM.md             [indexed, planned] licence-blocked from OSCAL (CC BY-NC-ND)
+│   │       ├── OSSTMM.md             [indexed, planned] licence-blocked from OSCAL (CC BY-NC-ND)
+│   │       └── MITRE-CAPEC.md        [indexed, planned] non-web attack-pattern dictionary — not a control set
 │   │       ├── Linux-Server-CIS-Hardening.md   [shipped] CIS Dist-Independent Linux 2.0.0 (rendered OSCAL, 353 controls)
 │   │       ├── Linux-Workstation-CIS-Hardening.md [indexed, planned] no distinct CIS Linux desktop benchmark exists
 │   │       ├── Windows-Server-CIS-Hardening.md  [shipped] CIS Windows Server 2022 (rendered OSCAL, 444 controls)
@@ -129,6 +132,8 @@ oscal-control-layer-registry/
 │   ├── iso/                         vendored CC0 control-index sources (MONARC MOSP) for ISO 27017/27701
 │   ├── app_ism_crosswalk.py          analyst APP → ISM crosswalk (65 controls → real ISM ids)
 │   ├── pspf_ism_crosswalk.py         analyst PSPF → ISM crosswalk (220 controls → real ISM ids)
+│   ├── wstg_ism_crosswalk.py         analyst WSTG → ISM crosswalk (134 tests → real ISM ids)
+│   ├── masvs_ism_crosswalk.py        analyst MASVS → ISM crosswalk (24 controls → real ISM ids)
 │   ├── wstg/                        vendored WSTG v5.0 checklist.json (checksum-pinned, CC BY-SA 4.0)
 │   └── masvs/                       vendored MASVS v2.1.0 cdx.json + MASWE v1.0.0 yaml + MASTG v2 test front-matter (CC BY-SA)
 ├── schemas/
@@ -197,6 +202,8 @@ oscal-control-layer-registry/
 - **ISO/IEC 27018** — `[indexed, planned]` — no redistributable encoding exists; tracked as a gap card (`ISO-27018.md`).
 - **OWASP WSTG v5.0 security testing** — `[shipped]` — the 134 web-application security **test procedures** from the OWASP Web Security Testing Guide rendered as a testing catalogue (`oscal/wstg.catalog.oscal.json`) under **CC BY-SA 4.0** (share-alike; the WSTG's tests, not a compliance-obligation set). PTES and OSSTMM are reference/gap cards: PTES is a process standard (not compiled) and OSSTMM is **licence-blocked** (CC BY-NC-ND).
 - **OWASP MASVS v2.1.0 mobile security** — `[shipped]` — the **24 MASVS verification controls** across 8 groups (incl. MASVS-PRIVACY), each linked to its **MASWE weaknesses** (v1.0.0) and **MASTG v2 tests** (346 links, 202 distinct tests) — the full OWASP MAS chain in one catalogue (`oscal/masvs.catalog.oscal.json`), CC BY-SA 4.0. The non-web sibling of the WSTG catalogue.
+- **Analyst crosswalks onto ISM** — `[shipped]` — four machine-verified mappings from external frameworks onto the ISM spine (`scripts/verify-crosswalks.py` is the CI gate; every cited `ism-####` id resolves against the vendored official ISM catalog): **APP → ISM** (65 mapped / 25 cited), **PSPF → ISM** (220 / 151), **WSTG → ISM** (134 web tests / 102 cited) and **MASVS → ISM** (24 mobile controls / 43 cited). All analyst-maintained, unofficial, contributes-to (never satisfies).
+- **MITRE CAPEC** — `[indexed, planned]` — the non-web pen-testing reference layer: an attack-pattern *dictionary* (559 patterns), not a verification-control set, so it stays a reference card rather than an OSCAL catalogue (PTES and OSSTMM are the other non-web cards: PTES a process standard, OSSTMM licence-blocked).
 - **Energy-Supplier Profiles** — `[shipped]` — the composite OSCAL profiles modeling an Australian electricity supplier under SOCI + CIRMP + AESCSF; indexed as `type: profile`.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
 

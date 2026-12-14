@@ -3,7 +3,8 @@
 against the vendored official ASD ISM OSCAL catalog.
 
 The ISM is the registry's control spine. Crosswalks (APP→ISM, PSPF→ISM,
-AESCSF↔CIRMP) link an external framework's controls to real ISM control ids;
+WSTG→ISM, MASVS→ISM, AESCSF↔CIRMP) link an external framework's controls to
+real ISM control ids;
 this gate re-checks every referenced id literally exists in the vendored
 official ISM catalog (data/ism-oscal/ISM_catalog.json vendored as
 oscal/ism.catalog.oscal.json), so a stale/renamed ISM control fails the build
@@ -87,6 +88,28 @@ def main() -> int:
         if entry.get("no_direct_ism_anchor") and entry.get("ism"):
             problems.append("PSPF: %s both flagged no-anchor and carries ism ids" % pid)
 
+    # --- WSTG → ISM (web-app security testing layer) ---
+    wstg = load_module("wstg_ism", os.path.join(REPO_ROOT, "data", "wstg_ism_crosswalk.py"))
+    wstg_ids = catalog_control_ids("oscal/wstg.catalog.oscal.json")
+    for wid, entry in wstg.WSTG_ISM_CROSSWALK.items():
+        if wid not in wstg_ids:
+            problems.append("WSTG: %s not in wstg catalog" % wid)
+    problems += wstg.verify_crosswalk_against_catalog(ism)
+    for wid, entry in wstg.WSTG_ISM_CROSSWALK.items():
+        if entry.get("no_direct_ism_anchor") and entry.get("ism"):
+            problems.append("WSTG: %s both flagged no-anchor and carries ism ids" % wid)
+
+    # --- MASVS → ISM (mobile-app security testing layer) ---
+    masvs = load_module("masvs_ism", os.path.join(REPO_ROOT, "data", "masvs_ism_crosswalk.py"))
+    masvs_ids = catalog_control_ids("oscal/masvs.catalog.oscal.json")
+    for mid, entry in masvs.MASVS_ISM_CROSSWALK.items():
+        if mid not in masvs_ids:
+            problems.append("MASVS: %s not in masvs catalog" % mid)
+    problems += masvs.verify_crosswalk_against_catalog(ism)
+    for mid, entry in masvs.MASVS_ISM_CROSSWALK.items():
+        if entry.get("no_direct_ism_anchor") and entry.get("ism"):
+            problems.append("MASVS: %s both flagged no-anchor and carries ism ids" % mid)
+
     if problems:
         print("verify-crosswalks: FAILED")
         for p in problems[:50]:
@@ -100,11 +123,17 @@ def main() -> int:
                sum(1 for v in xw.values() if v.get("no_direct_ism_anchor"))
     a_an, a_na = split(app.APP_ISM_CROSSWALK)
     p_an, p_na = split(pspf.PSPF_ISM_CROSSWALK)
+    w_an, w_na = split(wstg.WSTG_ISM_CROSSWALK)
+    m_an, m_na = split(masvs.MASVS_ISM_CROSSWALK)
     print("verify-crosswalks: OK")
-    print("  APP -> ISM:  %d mapped, %d declared no-anchor, %d ISM controls cited"
+    print("  APP   -> ISM:  %d mapped, %d declared no-anchor, %d ISM controls cited"
           % (len(app.APP_ISM_CROSSWALK), a_na, len({i for v in app.APP_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
-    print("  PSPF -> ISM: %d mapped, %d declared no-anchor, %d ISM controls cited"
+    print("  PSPF  -> ISM:  %d mapped, %d declared no-anchor, %d ISM controls cited"
           % (len(pspf.PSPF_ISM_CROSSWALK), p_na, len({i for v in pspf.PSPF_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
+    print("  WSTG  -> ISM:  %d mapped, %d declared no-anchor, %d ISM controls cited"
+          % (len(wstg.WSTG_ISM_CROSSWALK), w_na, len({i for v in wstg.WSTG_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
+    print("  MASVS -> ISM:  %d mapped, %d declared no-anchor, %d ISM controls cited"
+          % (len(masvs.MASVS_ISM_CROSSWALK), m_na, len({i for v in masvs.MASVS_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
     return 0
 
 
