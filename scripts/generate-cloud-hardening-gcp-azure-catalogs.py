@@ -19,7 +19,7 @@ licence props / back-matter). Prowler's Apache-2.0 license covers the framework
 file (the machine-readable structure), not the benchmark prose itself. These
 catalogs are unofficial, analyst-maintained renderings for hardening planning;
 they do not certify compliance and CIS has not reviewed them. Same provenance
-basis as the existing AWS catalog (oscal/cloud-hardening.catalog.oscal.json).
+basis as the existing AWS catalog (oscal/aws-hardening.catalog.oscal.json).
 
 Usage:
     python scripts/generate-cloud-hardening-gcp-azure-catalogs.py gcp     # GCP

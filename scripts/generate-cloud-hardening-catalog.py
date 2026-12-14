@@ -42,7 +42,7 @@ import sys
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_DIR = os.path.join(REPO_ROOT, "data", "cloud-hardening", "prowler-cis-7.0")
-OUT_PATH = os.path.join(REPO_ROOT, "oscal", "cloud-hardening.catalog.oscal.json")
+OUT_PATH = os.path.join(REPO_ROOT, "oscal", "aws-hardening.catalog.oscal.json")
 SCHEMA_PIN = "https://pages.nist.gov/OSCAL/resources/schemas/#oscal-catalog"
 
 FACTS = {
@@ -297,14 +297,14 @@ def main() -> int:
             have = ""
         ok = have == want
         print(
-            ("OK: cloud-hardening catalog matches vendored CIS AWS Foundations v7.1.0 data."
+            ("OK: aws-hardening catalog matches vendored CIS AWS Foundations v7.1.0 data."
              if ok
-             else "ERROR: cloud-hardening catalog is stale. Run: python scripts/generate-cloud-hardening-catalog.py")
+             else "ERROR: aws-hardening catalog is stale. Run: python scripts/generate-cloud-hardening-catalog.py")
         )
         return 0 if ok else 1
     with io.open(OUT_PATH, "w", encoding="utf-8") as f:
         f.write(want)
-    print("Wrote oscal/cloud-hardening.catalog.oscal.json (CIS AWS Foundations v7.1.0).")
+    print("Wrote oscal/aws-hardening.catalog.oscal.json (CIS AWS Foundations v7.1.0).")
     return 0
 
 

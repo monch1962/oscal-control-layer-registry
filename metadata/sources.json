@@ -204,7 +204,7 @@
         "lastVerified": "2026-12-11"
       },
       "oscalSource": {
-        "url": "./oscal/cloud-hardening.catalog.oscal.json",
+        "url": "./oscal/aws-hardening.catalog.oscal.json",
         "format": "JSON (analyst-maintained OSCAL catalog, unofficial rendering of CIS AWS Foundations v7.1.0) — vendored in this repository",
         "verificationMethod": "Generated deterministically from Prowler cis_7.0_aws.json (prowler-cloud/prowler v5.54.0, Apache-2.0) vendored at data/cloud-hardening/prowler-cis-7.0/ (SOURCES.sha256 pinned); 94 controls; validated against pinned NIST catalog schema v1.2.3",
         "lastVerified": "2026-12-11"

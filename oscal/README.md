@@ -10,7 +10,7 @@ framework); this is the machine-readable content those cards point to.
 | `e4eit.catalog.oscal.json` | ASD Essentials for Enterprise IT (E4EIT) v2026.10.15 | **Official** ASD OSCAL — vendored as-shipped (see card `cards/catalogs/AU-NZ/E4EIT.md`; sha256 `29b602fb…`) |
 | `kubernetes-hardening.catalog.oscal.json` | CIS Kubernetes Benchmark v2.0.0 (131 controls) | analyst-maintained rendering, unofficial (CIS retains copyright) |
 | `linux-hardening.catalog.oscal.json` | CIS Distribution-Independent Linux 2.0.0 (353 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source linux-bench Apache-2.0) |
-| `cloud-hardening.catalog.oscal.json` | CIS Amazon Web Services Foundations v7.1.0 (94 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source Prowler Apache-2.0) |
+| `aws-hardening.catalog.oscal.json` | CIS Amazon Web Services Foundations v7.1.0 (94 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source Prowler Apache-2.0) |
 | `gcp-hardening.catalog.oscal.json` | CIS Google Cloud Platform Foundations v5.0.1 (93 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source Prowler Apache-2.0) |
 | `azure-hardening.catalog.oscal.json` | CIS Microsoft Azure Foundations v6.0.0 (127 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source Prowler Apache-2.0) |
 | `m365-hardening.catalog.oscal.json` | CIS Microsoft 365 Foundations v7.0.0 (160 controls) | analyst-maintained rendering, unofficial (CIS retains copyright; source Prowler Apache-2.0) |

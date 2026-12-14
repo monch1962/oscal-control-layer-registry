@@ -42,7 +42,7 @@ A reference OSCAL catalog encoding the **127 controls** of the CIS Microsoft Azu
 
 **Regenerate:** `python scripts/generate-cloud-hardening-gcp-azure-catalogs.py azure` (deterministic; `--check` is the CI freshness gate).
 
-**Provenance / honesty:** The control TEXT is CIS benchmark content (CIS retains copyright). The machine-readable structure is vendored under Prowler's Apache-2.0 framework licence (the same redistribution basis as the AWS catalog). This catalogue is an **unofficial, analyst-maintained** rendering for hardening planning and assessment scoping — it does not certify compliance, is not reviewed by CIS, and each remediation should be re-verified against the current benchmark edition before acting. It completes the multi-cloud hardening view alongside AWS (`cloud-hardening.catalog.oscal.json`) and GCP (`gcp-hardening.catalog.oscal.json`).
+**Provenance / honesty:** The control TEXT is CIS benchmark content (CIS retains copyright). The machine-readable structure is vendored under Prowler's Apache-2.0 framework licence (the same redistribution basis as the AWS catalog). This catalogue is an **unofficial, analyst-maintained** rendering for hardening planning and assessment scoping — it does not certify compliance, is not reviewed by CIS, and each remediation should be re-verified against the current benchmark edition before acting. It completes the multi-cloud hardening view alongside AWS (`aws-hardening.catalog.oscal.json`) and GCP (`gcp-hardening.catalog.oscal.json`).
 
 ---
 

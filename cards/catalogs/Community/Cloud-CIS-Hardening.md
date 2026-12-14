@@ -1,6 +1,6 @@
 # CIS Amazon Web Services Foundations Benchmark v7.1.0 — Cloud Hardening Controls
 
-**[shipped]** — reference card + vendored OSCAL catalog at `oscal/cloud-hardening.catalog.oscal.json`.
+**[shipped]** — reference card + vendored OSCAL catalog at `oscal/aws-hardening.catalog.oscal.json`.
 **Version:** CIS Amazon Web Services Foundations Benchmark v7.1.0 (OSCAL catalog v1.0.0)
 **Published:** Oct 2025-line CIS edition (rendered 11 Dec 2026); Prowler framework file @ v5.54.0
 **Authority:** Center for Internet Security (CIS)
@@ -28,7 +28,7 @@ Each control carries its CIS statement (a `statement` part), a **rationale** gui
 ## Source
 
 - **Official URL:** https://www.cisecurity.org/benchmark/amazon_web_services
-- **OSCAL URL:** `oscal/cloud-hardening.catalog.oscal.json` (vendored, generated)
+- **OSCAL URL:** `oscal/aws-hardening.catalog.oscal.json` (vendored, generated)
 - **Source data:** `data/cloud-hardening/prowler-cis-7.0/` — Prowler `cis_7.0_aws.json` (https://github.com/prowler-cloud/prowler/tree/main/prowler/compliance/aws), Apache-2.0
 - **Last Verified:** 2026-12-11
 
@@ -52,7 +52,7 @@ Each control carries its CIS statement (a `statement` part), a **rationale** gui
 
 **Licence / provenance honesty (important):** CIS retains copyright over the benchmark control text. This catalog is an **unofficial, analyst-maintained rendering** for hardening planning and assessment scoping — CIS has not reviewed it and it does not certify compliance. Prowler's Apache-2.0 licence covers the machine-readable framework file (the structure, sectioning and check ids) used to build this catalog; the benchmark prose itself remains CIS-copyright. Cloud benchmarks move quickly — CIS publishes new major editions ~yearly, so verify each control and the current edition (AWS Foundations v7.x) before acting. The catalog's metadata `provenance` prop states the same use-gate and separates source-release from render date, so it survives into any consumer.
 
-Regenerate with `python scripts/generate-cloud-hardening-catalog.py` (deterministic; `--check` is a CI freshness gate). The official CIS benchmark PDF requires a CIS account (access.cis.org); CIS machine-readable XCCDF is SecureSuite-only, so this catalogue is built from the redistributable Apache-2.0 Prowler encoding instead.
+Regenerate with `python scripts/generate-cloud-hardening-catalog.py` (deterministic; `--check` is a CI freshness gate; output `oscal/aws-hardening.catalog.oscal.json`). The official CIS benchmark PDF requires a CIS account (access.cis.org); CIS machine-readable XCCDF is SecureSuite-only, so this catalogue is built from the redistributable Apache-2.0 Prowler encoding instead.
 
 ---
 
