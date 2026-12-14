@@ -40,14 +40,25 @@ SRC = os.path.join(REPO_ROOT, "data", "shield-ai", "shield-ai-control-schema.jso
 OUT = os.path.join(REPO_ROOT, "oscal", "shield-ai.catalog.oscal.json")
 SCHEMA_PIN = "https://pages.nist.gov/OSCAL/resources/schemas/#oscal-catalog"
 
-FRAMEWORK_VER = "1.27"
-SHIELD_AI_COMMIT = "3e00bd2f7f7963e1865759979cf76efc87e47b5b"
+
+def read_pin() -> str:
+    """Read the shield-ai commit pin from data/shield-ai/SOURCES.sha256 so a
+    weekly re-vendor (which rewrites that file) is picked up automatically."""
+    p = os.path.join(REPO_ROOT, "data", "shield-ai", "SOURCES.sha256")
+    try:
+        line = io.open(p, encoding="utf-8").readline()
+    except OSError:
+        return "unknown"
+    # "<sha>  monch1962/shield-ai@<commit> assets/..."
+    parts = line.split("monch1962/shield-ai@")
+    return parts[1].split()[0] if len(parts) > 1 else "unknown"
 
 
 def build() -> str:
     src = json.load(io.open(SRC, encoding="utf-8"))
     meta = src["meta"]
-    assert meta["version"] == FRAMEWORK_VER, "schema version drift: %s" % meta["version"]
+    framework_ver = meta["version"]
+    shield_ai_commit = read_pin()
 
     src_sha = hashlib.sha256(io.open(SRC, "rb").read()).hexdigest()
     digest = hashlib.sha256(src_sha.encode()).hexdigest()
@@ -105,17 +116,19 @@ def build() -> str:
         })
 
     provenance = (
-        "SHIELD-AI v%(ver)s (2026-12): %(cc)d controls across %(pc)d pillars. Author-shipped "
+        "SHIELD-AI v%(ver)s (%(date)s): %(cc)d controls across %(pc)d pillars. Author-shipped "
         "official-text OSCAL rendering by the framework owner (monch1962/shield-ai@%(commit)s), "
         "released CC0 1.0 by the author's explicit choice. Every 'ism' prop is a real ism-#### / "
         "ism-principle-* id from the official ASD ISM OSCAL (vendored at oscal/ism.catalog.oscal.json); "
         "scripts/verify-crosswalks.py machine-verifies all of them (currently 101 distinct ids resolve). "
         "Contributes-to, never satisfies."
-    ) % {"ver": meta["version"], "cc": meta["control_count"], "pc": meta["pillar_count"],
-         "commit": SHIELD_AI_COMMIT[:7]}
+    ) % {"ver": framework_ver, "date": meta.get("date", "?"),
+         "cc": meta["control_count"], "pc": meta["pillar_count"],
+         "commit": shield_ai_commit[:7]}
 
     metadata = {
-        "title": "SHIELD-AI v1.27 — Sovereign Australian Framework for Secure Agentic AI Deployment (OSCAL)",
+        "title": "SHIELD-AI v%s — Sovereign Australian Framework for Secure Agentic AI Deployment (OSCAL)"
+                  % framework_ver,
         "published": "2026-12-01T00:00:00Z",
         "last-modified": "2026-12-14T00:00:00Z",
         "version": "1.0.0",
@@ -140,7 +153,7 @@ def build() -> str:
     }
     resources = [{
         "uuid": rsrc1,
-        "title": "SHIELD-AI control schema v1.27 (checksum-pinned, vendored)",
+        "title": "SHIELD-AI control schema v%s (checksum-pinned, vendored)" % framework_ver,
         "rlinks": [{"href": "https://raw.githubusercontent.com/monch1962/shield-ai/refs/heads/main/assets/shield-ai-control-schema.json",
                     "media-type": "application/json"}],
     }]
@@ -166,8 +179,10 @@ def main() -> int:
         f.write(want)
     doc = json.loads(want)
     n = sum(len(g["controls"]) for g in doc["catalog"]["groups"])
+    doc_meta = doc["catalog"]["metadata"]["props"]
+    fv = next((p["value"] for p in doc_meta if p["name"] == "framework-version"), "?")
     print("Wrote oscal/%s (SHIELD-AI v%s, %d controls across %d groups)."
-          % (os.path.basename(OUT), FRAMEWORK_VER, n, len(doc["catalog"]["groups"])))
+          % (os.path.basename(OUT), fv, n, len(doc["catalog"]["groups"])))
     return 0
 
 
