@@ -484,6 +484,26 @@
       }
     },
     {
+      "id": "MASVS-to-ISM-Crosswalk",
+      "name": "OWASP MASVS v2.1.0 ↔ ISM control crosswalk",
+      "type": "catalog",
+      "version": "",
+      "published": "",
+      "authority": "",
+      "oscalStatus": "",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/AU-NZ/MASVS-to-ISM-Crosswalk.md",
+      "source": {
+        "officialUrl": "https://mas.owasp.org/MASVS (OWASP Mobile Application Security Verification Standard v2.1.0",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": "high",
+        "notes": ""
+      }
+    },
+    {
       "id": "Microsoft-365-CIS-Hardening",
       "name": "Microsoft 365 — CIS M365 Foundations Benchmark (OSCAL)",
       "type": "catalog — unofficial, analyst-maintained rendering (machine-vendored source, prowler apache-2.0)",
@@ -796,6 +816,26 @@
       "source": {
         "officialUrl": "https://csrc.nist.gov/publications/detail/sp/800-53/rev-5",
         "oscalUrl": "https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev5"
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": "high",
+        "notes": ""
+      }
+    },
+    {
+      "id": "WSTG-to-ISM-Crosswalk",
+      "name": "OWASP WSTG v5.0 ↔ ISM control crosswalk",
+      "type": "catalog",
+      "version": "",
+      "published": "",
+      "authority": "",
+      "oscalStatus": "",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/AU-NZ/WSTG-to-ISM-Crosswalk.md",
+      "source": {
+        "officialUrl": "https://wstg.owasp.org (OWASP Web Security Testing Guide v5.0",
+        "oscalUrl": null
       },
       "auNzRelevance": {
         "australia": "high",

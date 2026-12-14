@@ -41,7 +41,8 @@ metadata/
 oscal/                      Vendored OSCAL catalogs (e4eit, ism, kubernetes/linux/gcp/azure/m365/cloud/windows-hardening, cps-234, cps-230, privacy-act, pspf, iso-27017, iso-27701, wstg, masvs, cirmp, soci, aescsf) [shipped]
 profiles/                   Vendored OSCAL profiles (energy-supplier composites + E4EIT domains, + resolved/) [shipped]
 data/                       Vendored source data for generated catalogs (k8s-hardening/, linux-hardening/, cloud-hardening/ incl. GCP+Azure+M365 Prowler, windows-server-hardening/, apra-hardening/, privacy-act/, pspf/, ism-oscal/, iso/, wstg/, masvs/) [shipped]
-                            + app_ism_crosswalk.py / pspf_ism_crosswalk.py — analyst APP→ISM & PSPF→ISM crosswalks (verified vs official ISM)
+                            + app_ism_crosswalk.py / pspf_ism_crosswalk.py / wstg_ism_crosswalk.py / masvs_ism_crosswalk.py
+                              — analyst APP→ISM / PSPF→ISM / WSTG→ISM / MASVS→ISM crosswalks (machine-verified vs official ISM; CI-gated)
 components/                 OSCAL components (tool implementations) — PLACEHOLDER
 assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
 
@@ -70,6 +71,7 @@ assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
    - ISO/IEC 27701:2019 control index (189 controls, CC0 index-only OSCAL)
    - OWASP WSTG v5.0 web-app security testing (134 procedures, CC BY-SA 4.0 test catalogue)
    - OWASP MASVS v2.1.0 mobile-app security verification (24 controls / 8 groups, linked to MASTG v2 tests + MASWE, CC BY-SA)
+   - MITRE CAPEC non-web attack-pattern dictionary (reference card — not a control set, no OSCAL catalogue)
    - Grundschutz++ (1000 German security controls in OSCAL)
 
 ✅ AU/NZ Specific Content
@@ -197,7 +199,7 @@ REPOSITORY STATUS
 
 Initialized:   2026-12-10
 Commits:       64
-Catalogs:      41 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation + DSPF + ISO-27018 + PTES + OSSTMM are indexed-planned / known gaps)
+Catalogs:      43 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation + DSPF + ISO-27018 + PTES + OSSTMM + MITRE-CAPEC are indexed-planned / known gaps)
 Size:          ~30MB (incl. vendored OSCAL catalogs and source data)
 License:       CC0 (public domain reference database)
 Maintainer:    David Mitchell (Mantel Group)

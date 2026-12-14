@@ -483,6 +483,40 @@
       }
     },
     {
+      "catalogId": "masvs-ism-crosswalk",
+      "name": "MASVS v2.1.0 to ISM control crosswalk",
+      "officialSource": {
+        "url": "https://mas.owasp.org/MASVS",
+        "organization": "analyst-maintained (OWASP MASVS v2.1.0)",
+        "verificationMethod": "MASVS catalogue + official ISM OSCAL",
+        "lastVerified": "2026-12-12"
+      },
+      "machineReadableArtifact": {
+        "url": "./data/masvs_ism_crosswalk.py",
+        "format": "Python dict (masvs-<group>-N -> ISM ism-#### ids + analyst basis)",
+        "verificationMethod": "Machine-verified: every ism id exists in official ISM catalog (ISM Release 2026.09.4); 20 anchored / 4 declared no-anchor",
+        "lastVerified": "2026-12-12"
+      },
+      "note": "Analyst-maintained crosswalk (contributes-to, not satisfies). Script scripts/verify-crosswalks.py is the CI gate. Companion to the MASVS mobile-app verification catalogue."
+    },
+    {
+      "catalogId": "mitre-capec",
+      "name": "MITRE CAPEC (Common Attack Pattern Enumeration and Classification)",
+      "officialSource": {
+        "url": "https://capec.mitre.org",
+        "organization": "The MITRE Corporation",
+        "verificationMethod": "CAPEC 3.9+, 559 attack patterns (Mechanisms of Attack view CAPEC-1000); free terms of use",
+        "lastVerified": "2026-12-12"
+      },
+      "machineReadableArtifact": {
+        "url": "https://capec.mitre.org/data/csv/1000.csv.zip",
+        "format": "CSV/XML views (free download)",
+        "verificationMethod": "Machine-encodable but not rendered to OSCAL: attack-pattern dictionary, not a verification-control set",
+        "lastVerified": "2026-12-12"
+      },
+      "note": "Non-web pen-testing reference layer; MITRE lists penetration testing as a CAPEC use case. Indexed-planned (reference card only) — not compiled to OSCAL per provenance rules."
+    },
+    {
       "catalogId": "nz-ism",
       "name": "New Zealand Information Security Manual",
       "officialSource": {
@@ -657,6 +691,23 @@
         "lastVerified": "2026-12-11"
       },
       "note": "CIS does not publish OSCAL for the Windows Server 2022 benchmark (machine-readable XCCDF/OVAL is gated behind paid CIS SecureSuite/CIS-CAT). This repository VENDORS an analyst-maintained, unofficial OSCAL rendering (444 controls) generated from the MIT-licensed ansible-lockdown/Windows-2022-CIS encoding. Control text copyright CIS; the Ansible encoding may trail a newer CIS edition. For hardening planning/scoping — does not certify compliance and is not CIS-reviewed."
+    },
+    {
+      "catalogId": "wstg-ism-crosswalk",
+      "name": "WSTG v5.0 to ISM control crosswalk",
+      "officialSource": {
+        "url": "https://wstg.owasp.org",
+        "organization": "analyst-maintained (OWASP WSTG v5.0)",
+        "verificationMethod": "WSTG catalogue + official ISM OSCAL",
+        "lastVerified": "2026-12-12"
+      },
+      "machineReadableArtifact": {
+        "url": "./data/wstg_ism_crosswalk.py",
+        "format": "Python dict (wstg-<cat>-NN -> ISM ism-#### ids + analyst basis)",
+        "verificationMethod": "Machine-verified: every ism id exists in official ISM catalog (ISM Release 2026.09.4); 116 anchored / 18 declared no-anchor",
+        "lastVerified": "2026-12-12"
+      },
+      "note": "Analyst-maintained crosswalk (contributes-to, not satisfies). Script scripts/verify-crosswalks.py is the CI gate. Companion to the WSTG web-app security testing catalogue."
     }
   ],
   "verificationNotes": {
