@@ -98,7 +98,7 @@ oscal-control-layer-registry/
 │   ├── ism.catalog.oscal.json               [shipped] vendored official ASD ISM OSCAL (CC-BY, 1192 controls, ism-####)
 │   ├── kubernetes-hardening.catalog.oscal.json [shipped] CIS Kubernetes Benchmark v2.0.0 (rendered)
 │   ├── linux-hardening.catalog.oscal.json [shipped] CIS Distribution-Independent Linux 2.0.0 (rendered, 353 controls)
-│   ├── cloud-hardening.catalog.oscal.json [shipped] CIS AWS Foundations v7.1.0 (rendered, 94 controls, Apache-2.0 Prowler source)
+│   ├── aws-hardening.catalog.oscal.json [shipped] CIS AWS Foundations v7.1.0 (rendered, 94 controls, Apache-2.0 Prowler source)
 │   ├── gcp-hardening.catalog.oscal.json   [shipped] CIS GCP Foundations v5.0.1 (rendered, 93 controls, Apache-2.0 Prowler source)
 │   ├── azure-hardening.catalog.oscal.json [shipped] CIS Azure Foundations v6.0.0 (rendered, 127 controls, Apache-2.0 Prowler source)
 │   ├── m365-hardening.catalog.oscal.json  [shipped] CIS M365 Foundations v7.0.0 (rendered, 160 controls, Apache-2.0 Prowler source)
@@ -245,7 +245,7 @@ them in `catalog-index.json` as `type: profile`. Full provenance in
 ### Community & International — `[shipped]`
 
 - **CIS Kubernetes Benchmark v2.0.0** — the full 131-control hardening catalogue rendered as OSCAL (`oscal/kubernetes-hardening.catalog.oscal.json`), generated deterministically from kube-bench's cis-2.0 encoding.
-- **CIS Amazon Web Services Foundations Benchmark v7.1.0** — the full 94-control AWS cloud-hardening catalogue rendered as OSCAL (`oscal/cloud-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_7.0_aws.json` encoding.
+- **CIS Amazon Web Services Foundations Benchmark v7.1.0** — the full 94-control AWS cloud-hardening catalogue rendered as OSCAL (`oscal/aws-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_7.0_aws.json` encoding.
 - **CIS Google Cloud Platform Foundations Benchmark v5.0.1** — the 93-control GCP cloud-hardening catalogue rendered as OSCAL (`oscal/gcp-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_5.0_gcp.json`.
 - **CIS Microsoft Azure Foundations Benchmark v6.0.0** — the 127-control Azure cloud-hardening catalogue rendered as OSCAL (`oscal/azure-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_6.0_azure.json`.
 - **CIS Microsoft 365 Foundations Benchmark v7.0.0** — the 160-control M365 hardening catalogue rendered as OSCAL (`oscal/m365-hardening.catalog.oscal.json`), generated from Prowler's Apache-2.0 `cis_7.0_m365.json`. Covers Entra ID identity (which moved out of Azure v6.0.0), Exchange, SharePoint, Teams, Fabric, Defender, Purview and Intune.
