@@ -24,6 +24,7 @@ framework); this is the machine-readable content those cards point to.
 | `iso-27701.catalog.oscal.json` | ISO/IEC 27701:2019 (189 controls, control index) | unofficial control-index rendering, CC0 (ISO normative text copyright, not reproduced) |
 | `wstg.catalog.oscal.json` | OWASP WSTG v5.0 (134 web-app security test procedures, 13 categories) | unofficial test-procedure catalogue, **CC BY-SA 4.0** (OWASP; share-alike — not CC0) |
 | `masvs.catalog.oscal.json` | OWASP MASVS v2.1.0 (24 mobile-app verification controls, 8 groups; linked to MASWE v1.0.0 + MASTG v2 tests) | unofficial verification catalogue, **CC BY-SA 4.0** (OWASP; share-alike — not CC0) |
+| `shield-ai.catalog.oscal.json` | SHIELD-AI v1.27 (71 agentic-AI controls, 7 pillars; statement/objective/assessment/maturity L1–L4 + 101 machine-verified ISM id props) | **official-text (author-shipped)**, **CC0 1.0** by the author's explicit choice |
 | `cirmp-rules.catalog.oscal.json` | CIRMP Rules 2023 (LIN 23/006) obligations | analyst-maintained, unofficial |
 | `soci-act.catalog.oscal.json` | SOCI Act 2018 cyber / risk-management obligations | analyst-maintained, unofficial |
 | `aescsf-v2.catalog.oscal.json` | AESCSF v2 (AEMO energy-sector framework) — imported by the energy-supplier profiles | community-generated, unofficial (badenh/aescsf-oscal) |

@@ -44,6 +44,7 @@ oscal-control-layer-registry/
 │   │   │   ├── WSTG-to-ISM-Crosswalk.md [shipped] WSTG ↔ ISM analyst crosswalk (102 ISM controls cited)
 │   │   │   ├── MASVS-to-ISM-Crosswalk.md [shipped] MASVS ↔ ISM analyst crosswalk (43 ISM controls cited)
 │   │   │   ├── E4EIT.md               [shipped] ASD Essentials for Enterprise IT (official OSCAL)
+│   │   │   ├── SHIELD-AI.md           [shipped] agentic-AI security framework (author-shipped, CC0, 71 controls)
 │   │   │   ├── NZ-ISM.md              [shipped] NZ Information Security Manual
 │   │   │   ├── PCI-DSS-v4.0.1-AU.md   [shipped] PCI DSS + AU/NZ context
 │   │   │   └── GLBA-AU-Equivalents.md [shipped] GLBA ↔ AU Privacy equivalence
@@ -114,6 +115,7 @@ oscal-control-layer-registry/
 │   ├── iso-27701.catalog.oscal.json         [shipped] ISO/IEC 27701:2019 control index (CC0, 189 controls, index-only)
 │   ├── wstg.catalog.oscal.json              [shipped] OWASP WSTG v5.0 web-app security testing (134 procedures, CC BY-SA)
 │   ├── masvs.catalog.oscal.json             [shipped] OWASP MASVS v2.1.0 mobile verification (24 controls, CC BY-SA)
+│   ├── shield-ai.catalog.oscal.json         [shipped] SHIELD-AI agentic-AI framework (71 controls, author-shipped, CC0)
 │   ├── aescsf-cirmp-crosswalk.py       analyst crosswalk for the composite profiles
 │   ├── VERSION-VERIFICATION.md        Federal Register verification record
 │   └── README.md                      provenance of the vendored catalogs
@@ -135,7 +137,8 @@ oscal-control-layer-registry/
 │   ├── wstg_ism_crosswalk.py         analyst WSTG → ISM crosswalk (134 tests → real ISM ids)
 │   ├── masvs_ism_crosswalk.py        analyst MASVS → ISM crosswalk (24 controls → real ISM ids)
 │   ├── wstg/                        vendored WSTG v5.0 checklist.json (checksum-pinned, CC BY-SA 4.0)
-│   └── masvs/                       vendored MASVS v2.1.0 cdx.json + MASWE v1.0.0 yaml + MASTG v2 test front-matter (CC BY-SA)
+│   ├── masvs/                       vendored MASVS v2.1.0 cdx.json + MASWE v1.0.0 yaml + MASTG v2 test front-matter (CC BY-SA)
+│   └── shield-ai/                   vendored SHIELD-AI control schema v1.27 (checksum-pinned, author-released CC0)
 ├── schemas/
 │   └── oscal_catalog_schema.json      pinned NIST OSCAL catalog schema (v1.2.3)
 ├── metadata/
@@ -158,6 +161,7 @@ oscal-control-layer-registry/
     ├── generate-iso-index-catalogs.py      rebuild the ISO 27017/27701 control-index catalogs from CC0 sources
     ├── generate-wstg-catalog.py            rebuild the OWASP WSTG security-testing catalog from vendored checklist
     ├── generate-masvs-catalog.py           rebuild the OWASP MASVS mobile verification catalog from vendored sources
+    ├── generate-shield-ai-catalog.py       rebuild the SHIELD-AI agentic-AI catalog from the vendored schema
 ```
 
 ## Catalogs Included
@@ -204,6 +208,7 @@ oscal-control-layer-registry/
 - **OWASP MASVS v2.1.0 mobile security** — `[shipped]` — the **24 MASVS verification controls** across 8 groups (incl. MASVS-PRIVACY), each linked to its **MASWE weaknesses** (v1.0.0) and **MASTG v2 tests** (346 links, 202 distinct tests) — the full OWASP MAS chain in one catalogue (`oscal/masvs.catalog.oscal.json`), CC BY-SA 4.0. The non-web sibling of the WSTG catalogue.
 - **Analyst crosswalks onto ISM** — `[shipped]` — four machine-verified mappings from external frameworks onto the ISM spine (`scripts/verify-crosswalks.py` is the CI gate; every cited `ism-####` id resolves against the vendored official ISM catalog): **APP → ISM** (65 mapped / 25 cited), **PSPF → ISM** (220 / 151), **WSTG → ISM** (134 web tests / 102 cited) and **MASVS → ISM** (24 mobile controls / 43 cited). All analyst-maintained, unofficial, contributes-to (never satisfies).
 - **MITRE CAPEC** — `[indexed, planned]` — the non-web pen-testing reference layer: an attack-pattern *dictionary* (559 patterns), not a verification-control set, so it stays a reference card rather than an OSCAL catalogue (PTES and OSSTMM are the other non-web cards: PTES a process standard, OSSTMM licence-blocked).
+- **SHIELD-AI agentic-AI framework** — `[shipped]` — the 71-control, 7-pillar "Sovereign Australian Framework for Secure Agentic AI Deployment" rendered as an **author-shipped, official-text** OSCAL catalogue (`oscal/shield-ai.catalog.oscal.json`), **CC0 1.0 by the author's explicit choice**. Every control carries its statement, objective, assessment questions, L1–L4 maturity rubrics and machine props, including **101 real ISM ids** (numeric + principle) — all machine-verified against the vendored official ISM catalog by `verify-crosswalks.py`. The first agentic-AI framework in the registry; re-ingested weekly after the SHIELD-AI Monday schema update.
 - **Energy-Supplier Profiles** — `[shipped]` — the composite OSCAL profiles modeling an Australian electricity supplier under SOCI + CIRMP + AESCSF; indexed as `type: profile`.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
 

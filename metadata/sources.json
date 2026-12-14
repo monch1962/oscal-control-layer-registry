@@ -647,6 +647,29 @@
       "note": "Analyst-maintained crosswalk (contributes-to, not satisfies). Script scripts/verify-crosswalks.py is the CI gate."
     },
     {
+      "catalogId": "shield-ai",
+      "name": "SHIELD-AI — Sovereign Australian Framework for Secure Agentic AI Deployment",
+      "officialSource": {
+        "url": "https://github.com/monch1962/shield-ai",
+        "organization": "SHIELD-AI (David Mitchell) — author-owned framework",
+        "verificationMethod": "SHIELD-AI v1.27 (2026-12), 7 pillars, 71 controls; author released the OSCAL catalogue CC0 1.0 by explicit choice",
+        "lastVerified": "2026-12-14"
+      },
+      "oscalSource": {
+        "url": "./oscal/shield-ai.catalog.oscal.json",
+        "format": "JSON (official-text OSCAL catalog, author-shipped)",
+        "verificationMethod": "Generated deterministically from data/shield-ai/shield-ai-control-schema.json (checksum-pinned, shield-ai@3e00bd2f); validated against pinned NIST catalog schema v1.2.3; 71 controls, 101 ism props machine-verified against vendored official ISM catalog",
+        "lastVerified": "2026-12-14"
+      },
+      "machineReadableArtifact": {
+        "url": "https://raw.githubusercontent.com/monch1962/shield-ai/refs/heads/main/assets/shield-ai-control-schema.json",
+        "format": "JSON (SHIELD-AI control schema v1.27)",
+        "verificationMethod": "Author-owned; released CC0 1.0 by the author for this registry",
+        "lastVerified": "2026-12-14"
+      },
+      "note": "Author-shipped official-text rendering — the same person owns the source schema and the OSCAL form; not an analyst paraphrase of third-party text. Framework version moves weekly (schema updated Mondays); a scheduled job re-ingests after each weekly update. Contributes-to, never satisfies."
+    },
+    {
       "catalogId": "soci-act",
       "name": "Security of Critical Infrastructure Act 2018 (SOCI Act)",
       "officialSource": {

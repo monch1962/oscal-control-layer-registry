@@ -3,8 +3,8 @@
 against the vendored official ASD ISM OSCAL catalog.
 
 The ISM is the registry's control spine. Crosswalks (APP→ISM, PSPF→ISM,
-WSTG→ISM, MASVS→ISM, AESCSF↔CIRMP) link an external framework's controls to
-real ISM control ids;
+WSTG→ISM, MASVS→ISM, AESCSF↔CIRMP) and the SHIELD-AI framework's ism props
+link external frameworks' controls to real ISM control ids;
 this gate re-checks every referenced id literally exists in the vendored
 official ISM catalog (data/ism-oscal/ISM_catalog.json vendored as
 oscal/ism.catalog.oscal.json), so a stale/renamed ISM control fails the build
@@ -59,6 +59,10 @@ def ism_ids(cat_ids):
     return {i for i in cat_ids if re.match(r"^ism-[0-9]{4}$", i)}
 
 
+def all_ism_ids(cat_ids):
+    return {i for i in cat_ids if re.match(r"^ism-(?:[0-9]{4}|principle-[a-z]{3}-[0-9]{2})$", i)}
+
+
 def main() -> int:
     problems = []
 
@@ -110,6 +114,24 @@ def main() -> int:
         if entry.get("no_direct_ism_anchor") and entry.get("ism"):
             problems.append("MASVS: %s both flagged no-anchor and carries ism ids" % mid)
 
+    # --- SHIELD-AI → ISM (agentic-AI framework; ism props in the OSCAL catalog) ---
+    # SHIELD-AI cites both numeric ism-#### and ism-principle-* ids, so the
+    # full eligible ISM set (not the numeric-only crosswalk set) is used.
+    ism_full = all_ism_ids(catalog_control_ids("oscal/ism.catalog.oscal.json"))
+    schema_path = os.path.join(REPO_ROOT, "data", "shield-ai", "shield-ai-control-schema.json")
+    schema_doc = json.load(io.open(schema_path, encoding="utf-8"))
+    schema_ism_ids = set()
+    for cid, c in schema_doc["controls"].items():
+        if not re.match(r"^[A-Z]{2,3}-\d{2}$", cid):
+            problems.append("SHIELD-AI: malformed control id %s" % cid)
+        for o in c.get("oscal_ids", []):
+            schema_ism_ids.add(o["ism_id"])
+    missing_sa = sorted(schema_ism_ids - ism_full)
+    if missing_sa:
+        problems.append("SHIELD-AI: ism ids not in catalogue: %s" % missing_sa)
+    if problems:
+        pass  # fall through to the common failure printer
+
     if problems:
         print("verify-crosswalks: FAILED")
         for p in problems[:50]:
@@ -134,6 +156,8 @@ def main() -> int:
           % (len(wstg.WSTG_ISM_CROSSWALK), w_na, len({i for v in wstg.WSTG_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
     print("  MASVS -> ISM:  %d mapped, %d declared no-anchor, %d ISM controls cited"
           % (len(masvs.MASVS_ISM_CROSSWALK), m_na, len({i for v in masvs.MASVS_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
+    print("  SHIELD-AI -> ISM: %d ism props resolve against the official ISM catalog"
+          % len(schema_ism_ids))
     return 0
 
 
