@@ -564,6 +564,26 @@
       }
     },
     {
+      "id": "OWASP-MASVS-Mobile-Security-Testing",
+      "name": "OWASP MASVS / MASTG / MASWE — mobile application security testing (OSCAL)",
+      "type": "catalog",
+      "version": "MASVS **v2.1.0** / MASWE **v1.0.0** / MASTG **v2** — OSCAL catalogue v1.0.0",
+      "published": "MASVS ongoing; catalog rendered 12 Dec 2026",
+      "authority": "OWASP Foundation",
+      "oscalStatus": "Unofficial analyst-maintained rendering (official OSCAL not published by OWASP) — MASVS control text reproduced from OWASP under **CC BY-SA 4.0**",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/OWASP-MASVS-Mobile-Security-Testing.md",
+      "source": {
+        "officialUrl": "https://mas.owasp.org/MASVS (MASVS) · https://mas.owasp.org/MASTG (MASTG) · https://mas.owasp.org/MASWE (MASWE",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": "high",
+        "notes": ""
+      }
+    },
+    {
       "id": "OWASP-WSTG-Security-Testing",
       "name": "OWASP Web Security Testing Guide (WSTG) — web-application security testing (OSCAL)",
       "type": "catalog",

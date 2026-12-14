@@ -53,6 +53,12 @@
           "relationship": "complementary",
           "coverage": "testing layer (134 web-app procedures)",
           "notes": "OWASP WSTG v5.0 web-application security testing catalogue (oscal/wstg.catalog.oscal.json) operationalises ISM pentest/vulnerability-assessment requirements. CC BY-SA 4.0."
+        },
+        {
+          "catalogId": "owasp-masvs",
+          "relationship": "complementary",
+          "coverage": "testing layer (24 mobile verification controls)",
+          "notes": "OWASP MASVS v2.1.0 mobile verification catalogue (oscal/masvs.catalog.oscal.json) supports ISM mobile-security requirements. CC BY-SA 4.0."
         }
       ],
       "regulatoryBody": "Australian Cyber Security Centre (ACSC)",

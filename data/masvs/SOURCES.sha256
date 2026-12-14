@@ -1,0 +1,4 @@
+abedfcdf6cbd38ffa30a2ae6fc9f98ad7cddff59f0ad35932117559a2a27e0ae  OWASP/masvs@v2.1.0 OWASP_MASVS.cdx.json (CC BY-SA 4.0, OWASP Mobile Application Security Verification Standard v2.1.0)
+55288b0ff60003691a877a693f28f07455a5352d5c0f9163b434b5a9e4b563d7  OWASP/maswe@v1.0.0 OWASP_MASWE.yaml (CC BY-SA 4.0, OWASP Mobile Application Security Weakness Enumeration v1.0.0)
+1175fe92ddb846c327b48f8efbd3fcb0148397cfb1ae0bb5a06f8c169e5e34a8  OWASP/masvs@v2.1.0 OWASP_MASVS.yaml (CC BY-SA 4.0, MASVS v2.1.0; kept for reference)
+1bc97b64218db14688b3b6834aed2e2dfde648bd55517a373db2c8345b816d14  OWASP/mastg@master-da1333837c23fa3b3d334d5d18b446426c53f754 tests-beta/ front-matter (CC BY-SA 4.0, MASTG v2, 202 tests; vendored via fetch_mastg_frontmatter.py)

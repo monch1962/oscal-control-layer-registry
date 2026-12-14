@@ -1,0 +1,2499 @@
+{
+ "MASTG-TEST-0200": {
+  "id": "MASTG-TEST-0200",
+  "maswe": [
+   "MASWE-0002"
+  ],
+  "platform": "android",
+  "title": "Files Written to External Storage",
+  "type": [
+   "dynamic",
+   "filesystem",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0201": {
+  "id": "MASTG-TEST-0201",
+  "maswe": [
+   "MASWE-0002"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of APIs to Access External Storage",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0202": {
+  "id": "MASTG-TEST-0202",
+  "maswe": [
+   "MASWE-0002"
+  ],
+  "platform": "android",
+  "title": "References to APIs and Permissions for Accessing External Storage",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0203": {
+  "id": "MASTG-TEST-0203",
+  "maswe": [
+   "MASWE-0005"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Logging APIs",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0204": {
+  "id": "MASTG-TEST-0204",
+  "maswe": [
+   "MASWE-0012"
+  ],
+  "platform": "android",
+  "title": "Insecure Random API Usage",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0205": {
+  "id": "MASTG-TEST-0205",
+  "maswe": [
+   "MASWE-0012"
+  ],
+  "platform": "android",
+  "title": "Non-random Sources Usage",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0206": {
+  "id": "MASTG-TEST-0206",
+  "maswe": [
+   "MASWE-0073"
+  ],
+  "platform": "android",
+  "title": "Undeclared PII in Network Traffic Capture",
+  "type": [
+   "dynamic",
+   "network"
+  ]
+ },
+ "MASTG-TEST-0207": {
+  "id": "MASTG-TEST-0207",
+  "maswe": [
+   "MASWE-0001"
+  ],
+  "platform": "android",
+  "title": "Runtime Storage of Unencrypted Data in the App Sandbox",
+  "type": [
+   "dynamic",
+   "filesystem"
+  ]
+ },
+ "MASTG-TEST-0208": {
+  "id": "MASTG-TEST-0208",
+  "maswe": [
+   "MASWE-0013"
+  ],
+  "platform": "android",
+  "title": "Insufficient Key Sizes",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0209": {
+  "id": "MASTG-TEST-0209",
+  "maswe": [
+   "MASWE-0013"
+  ],
+  "platform": "ios",
+  "title": "Insufficient Key Sizes",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0210": {
+  "id": "MASTG-TEST-0210",
+  "maswe": [
+   "MASWE-0007"
+  ],
+  "platform": "ios",
+  "title": "Broken Symmetric Encryption Algorithms",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0211": {
+  "id": "MASTG-TEST-0211",
+  "maswe": [
+   "MASWE-0008"
+  ],
+  "platform": "ios",
+  "title": "Broken Hashing Algorithms",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0212": {
+  "id": "MASTG-TEST-0212",
+  "maswe": [
+   "MASWE-0003"
+  ],
+  "platform": "android",
+  "title": "Use of Hardcoded Cryptographic Keys in Code",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0213": {
+  "id": "MASTG-TEST-0213",
+  "maswe": [
+   "MASWE-0003"
+  ],
+  "platform": "ios",
+  "title": "Use of Hardcoded Cryptographic Keys in Code",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0214": {
+  "id": "MASTG-TEST-0214",
+  "maswe": [
+   "MASWE-0003"
+  ],
+  "platform": "ios",
+  "title": "Hardcoded Cryptographic Keys in Files",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0215": {
+  "id": "MASTG-TEST-0215",
+  "maswe": [
+   "MASWE-0006"
+  ],
+  "platform": "ios",
+  "title": "Sensitive Data Not Marked For Backup Exclusion",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0216": {
+  "id": "MASTG-TEST-0216",
+  "maswe": [
+   "MASWE-0006"
+  ],
+  "platform": "android",
+  "title": "Sensitive Data Not Excluded From Backup",
+  "type": [
+   "dynamic",
+   "filesystem"
+  ]
+ },
+ "MASTG-TEST-0217": {
+  "id": "MASTG-TEST-0217",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "android",
+  "title": "Insecure TLS Protocols Explicitly Allowed in Code",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0218": {
+  "id": "MASTG-TEST-0218",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "android",
+  "title": "Insecure TLS Protocols in Network Traffic",
+  "type": [
+   "dynamic",
+   "network"
+  ]
+ },
+ "MASTG-TEST-0219": {
+  "id": "MASTG-TEST-0219",
+  "maswe": [
+   "MASWE-0061"
+  ],
+  "platform": "ios",
+  "title": "Testing for Debugging Symbols",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0220": {
+  "id": "MASTG-TEST-0220",
+  "maswe": [
+   "MASWE-0056"
+  ],
+  "platform": "ios",
+  "title": "Usage of Outdated Code Signature Format",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0221": {
+  "id": "MASTG-TEST-0221",
+  "maswe": [
+   "MASWE-0007"
+  ],
+  "platform": "android",
+  "title": "Broken Symmetric Encryption Algorithms",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0222": {
+  "id": "MASTG-TEST-0222",
+  "maswe": [
+   "MASWE-0045"
+  ],
+  "platform": "android",
+  "title": "Position Independent Code (PIC) Not Enabled",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0223": {
+  "id": "MASTG-TEST-0223",
+  "maswe": [
+   "MASWE-0045"
+  ],
+  "platform": "android",
+  "title": "Stack Canaries Not Enabled",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0224": {
+  "id": "MASTG-TEST-0224",
+  "maswe": [
+   "MASWE-0056"
+  ],
+  "platform": "android",
+  "title": "Usage of Insecure APK Signature Version",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0225": {
+  "id": "MASTG-TEST-0225",
+  "maswe": [
+   "MASWE-0056"
+  ],
+  "platform": "android",
+  "title": "Usage of Insecure APK Signature Key Size",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0226": {
+  "id": "MASTG-TEST-0226",
+  "maswe": [
+   "MASWE-0063"
+  ],
+  "platform": "android",
+  "title": "Debuggable Flag Enabled in the AndroidManifest",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0227": {
+  "id": "MASTG-TEST-0227",
+  "maswe": [
+   "MASWE-0063"
+  ],
+  "platform": "android",
+  "title": "Debugging Enabled for WebViews",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0228": {
+  "id": "MASTG-TEST-0228",
+  "maswe": [
+   "MASWE-0045"
+  ],
+  "platform": "ios",
+  "title": "Position Independent Code (PIC) not Enabled",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0229": {
+  "id": "MASTG-TEST-0229",
+  "maswe": [
+   "MASWE-0045"
+  ],
+  "platform": "ios",
+  "title": "Stack Canaries Not enabled",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0230": {
+  "id": "MASTG-TEST-0230",
+  "maswe": [
+   "MASWE-0045"
+  ],
+  "platform": "ios",
+  "title": "Automatic Reference Counting (ARC) not enabled",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0231": {
+  "id": "MASTG-TEST-0231",
+  "maswe": [
+   "MASWE-0005"
+  ],
+  "platform": "android",
+  "title": "References to Logging APIs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0232": {
+  "id": "MASTG-TEST-0232",
+  "maswe": [
+   "MASWE-0007"
+  ],
+  "platform": "android",
+  "title": "Broken Symmetric Encryption Modes",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0233": {
+  "id": "MASTG-TEST-0233",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "android",
+  "title": "Hardcoded HTTP URLs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0234": {
+  "id": "MASTG-TEST-0234",
+  "maswe": [
+   "MASWE-0027"
+  ],
+  "platform": "android",
+  "title": "Missing Implementation of Server Hostname Verification with SSLSockets",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0235": {
+  "id": "MASTG-TEST-0235",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "android",
+  "title": "Android App Configurations Allowing Cleartext Traffic",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0236": {
+  "id": "MASTG-TEST-0236",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "android",
+  "title": "Cleartext Traffic Observed on the Network",
+  "type": [
+   "dynamic",
+   "network"
+  ]
+ },
+ "MASTG-TEST-0237": {
+  "id": "MASTG-TEST-0237",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "android",
+  "title": "Cross-Platform Framework Configurations Allowing Cleartext Traffic",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0238": {
+  "id": "MASTG-TEST-0238",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Network APIs Transmitting Cleartext Traffic",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0239": {
+  "id": "MASTG-TEST-0239",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "android",
+  "title": "Using low-level APIs (e.g. Socket) to set up a custom HTTP connection",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0240": {
+  "id": "MASTG-TEST-0240",
+  "maswe": [
+   "MASWE-0051"
+  ],
+  "platform": "ios",
+  "title": "Jailbreak Detection in Code",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0241": {
+  "id": "MASTG-TEST-0241",
+  "maswe": [
+   "MASWE-0051"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use of Jailbreak Detection Techniques",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0242": {
+  "id": "MASTG-TEST-0242",
+  "maswe": [
+   "MASWE-0028"
+  ],
+  "platform": "android",
+  "title": "Missing Certificate Pinning in Network Security Configuration",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0243": {
+  "id": "MASTG-TEST-0243",
+  "maswe": [
+   "MASWE-0028"
+  ],
+  "platform": "android",
+  "title": "Expired Certificate Pins in the Network Security Configuration",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0244": {
+  "id": "MASTG-TEST-0244",
+  "maswe": [
+   "MASWE-0028"
+  ],
+  "platform": "android",
+  "title": "Missing Certificate Pinning in Network Traffic",
+  "type": [
+   "dynamic",
+   "network"
+  ]
+ },
+ "MASTG-TEST-0245": {
+  "id": "MASTG-TEST-0245",
+  "maswe": [
+   "MASWE-0041"
+  ],
+  "platform": "android",
+  "title": "References to Platform Version APIs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0246": {
+  "id": "MASTG-TEST-0246",
+  "maswe": [
+   "MASWE-0017"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use of Secure Screen Lock Detection APIs",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0247": {
+  "id": "MASTG-TEST-0247",
+  "maswe": [
+   "MASWE-0017"
+  ],
+  "platform": "android",
+  "title": "References to APIs for Detecting Secure Screen Lock",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0248": {
+  "id": "MASTG-TEST-0248",
+  "maswe": [
+   "MASWE-0017"
+  ],
+  "platform": "ios",
+  "title": "References to APIs for Detecting Secure Screen Lock",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0249": {
+  "id": "MASTG-TEST-0249",
+  "maswe": [
+   "MASWE-0017"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Secure Screen Lock Detection APIs",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0250": {
+  "id": "MASTG-TEST-0250",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "android",
+  "title": "References to Content Provider Access in WebViews",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0251": {
+  "id": "MASTG-TEST-0251",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Content Provider Access APIs in WebViews",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0252": {
+  "id": "MASTG-TEST-0252",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "android",
+  "title": "References to Local File Access in WebViews",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0253": {
+  "id": "MASTG-TEST-0253",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Local File Access APIs in WebViews",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0254": {
+  "id": "MASTG-TEST-0254",
+  "maswe": [
+   "MASWE-0066"
+  ],
+  "platform": "android",
+  "title": "Dangerous App Permissions",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0255": {
+  "id": "MASTG-TEST-0255",
+  "maswe": [
+   "MASWE-0066"
+  ],
+  "platform": "android",
+  "title": "Permission Requests Not Minimized",
+  "type": []
+ },
+ "MASTG-TEST-0256": {
+  "id": "MASTG-TEST-0256",
+  "maswe": [
+   "MASWE-0066"
+  ],
+  "platform": "android",
+  "title": "Missing Permission Rationale",
+  "type": []
+ },
+ "MASTG-TEST-0257": {
+  "id": "MASTG-TEST-0257",
+  "maswe": [
+   "MASWE-0066"
+  ],
+  "platform": "android",
+  "title": "Not Resetting Unused Permissions",
+  "type": []
+ },
+ "MASTG-TEST-0258": {
+  "id": "MASTG-TEST-0258",
+  "maswe": [
+   "MASWE-0036"
+  ],
+  "platform": "android",
+  "title": "References to Keyboard Caching Attributes in UI Elements",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0261": {
+  "id": "MASTG-TEST-0261",
+  "maswe": [
+   "MASWE-0063"
+  ],
+  "platform": "ios",
+  "title": "Debuggable Entitlement Enabled in the entitlements.plist",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0262": {
+  "id": "MASTG-TEST-0262",
+  "maswe": [
+   "MASWE-0006"
+  ],
+  "platform": "android",
+  "title": "References to Backup Configurations Not Excluding Sensitive Data",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0263": {
+  "id": "MASTG-TEST-0263",
+  "maswe": [
+   "MASWE-0061"
+  ],
+  "platform": "android",
+  "title": "Logging of StrictMode Violations",
+  "type": [
+   "dynamic",
+   "logs"
+  ]
+ },
+ "MASTG-TEST-0264": {
+  "id": "MASTG-TEST-0264",
+  "maswe": [
+   "MASWE-0061"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of StrictMode APIs",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0265": {
+  "id": "MASTG-TEST-0265",
+  "maswe": [
+   "MASWE-0061"
+  ],
+  "platform": "android",
+  "title": "References to StrictMode APIs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0266": {
+  "id": "MASTG-TEST-0266",
+  "maswe": [
+   "MASWE-0020"
+  ],
+  "platform": "ios",
+  "title": "References to APIs for Event-Bound Biometric Authentication",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0267": {
+  "id": "MASTG-TEST-0267",
+  "maswe": [
+   "MASWE-0020"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use Of Event-Bound Biometric Authentication",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0268": {
+  "id": "MASTG-TEST-0268",
+  "maswe": [
+   "MASWE-0021"
+  ],
+  "platform": "ios",
+  "title": "References to APIs Allowing Fallback to Non-Biometric Authentication",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0269": {
+  "id": "MASTG-TEST-0269",
+  "maswe": [
+   "MASWE-0021"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use Of APIs Allowing Fallback to Non-Biometric Authentication",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0270": {
+  "id": "MASTG-TEST-0270",
+  "maswe": [
+   "MASWE-0022"
+  ],
+  "platform": "ios",
+  "title": "References to APIs Detecting Biometric Enrollment Changes",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0271": {
+  "id": "MASTG-TEST-0271",
+  "maswe": [
+   "MASWE-0022"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use Of APIs Detecting Biometric Enrollment Changes",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0272": {
+  "id": "MASTG-TEST-0272",
+  "maswe": [
+   "MASWE-0044"
+  ],
+  "platform": "android",
+  "title": "Identify Dependencies with Known Vulnerabilities in the Android Project",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0273": {
+  "id": "MASTG-TEST-0273",
+  "maswe": [
+   "MASWE-0044"
+  ],
+  "platform": "ios",
+  "title": "Identify Dependencies with Known Vulnerabilities by Scanning Dependency Managers Artifacts",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0274": {
+  "id": "MASTG-TEST-0274",
+  "maswe": [
+   "MASWE-0044"
+  ],
+  "platform": "android",
+  "title": "Dependencies with Known Vulnerabilities in the App's SBOM",
+  "type": [
+   "static",
+   "developer"
+  ]
+ },
+ "MASTG-TEST-0275": {
+  "id": "MASTG-TEST-0275",
+  "maswe": [
+   "MASWE-0044"
+  ],
+  "platform": "ios",
+  "title": "Dependencies with Known Vulnerabilities in the App's SBOM",
+  "type": [
+   "static",
+   "developer"
+  ]
+ },
+ "MASTG-TEST-0276": {
+  "id": "MASTG-TEST-0276",
+  "maswe": [
+   "MASWE-0036"
+  ],
+  "platform": "ios",
+  "title": "Use of the iOS General Pasteboard",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0277": {
+  "id": "MASTG-TEST-0277",
+  "maswe": [
+   "MASWE-0036"
+  ],
+  "platform": "ios",
+  "title": "Sensitive Data in the iOS General Pasteboard at Runtime",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0278": {
+  "id": "MASTG-TEST-0278",
+  "maswe": [
+   "MASWE-0036"
+  ],
+  "platform": "ios",
+  "title": "Pasteboard Contents Not Cleared After Use",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0279": {
+  "id": "MASTG-TEST-0279",
+  "maswe": [
+   "MASWE-0036"
+  ],
+  "platform": "ios",
+  "title": "Pasteboard Contents Not Expiring",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0280": {
+  "id": "MASTG-TEST-0280",
+  "maswe": [
+   "MASWE-0036"
+  ],
+  "platform": "ios",
+  "title": "Pasteboard Contents Not Restricted to Local Device",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0281": {
+  "id": "MASTG-TEST-0281",
+  "maswe": [
+   "MASWE-0074"
+  ],
+  "platform": "ios",
+  "title": "Undeclared Known Tracking Domains",
+  "type": [
+   "static",
+   "dynamic"
+  ]
+ },
+ "MASTG-TEST-0282": {
+  "id": "MASTG-TEST-0282",
+  "maswe": [
+   "MASWE-0027"
+  ],
+  "platform": "android",
+  "title": "Unsafe Custom Trust Evaluation",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0283": {
+  "id": "MASTG-TEST-0283",
+  "maswe": [
+   "MASWE-0027"
+  ],
+  "platform": "android",
+  "title": "Incorrect Implementation of Server Hostname Verification",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0284": {
+  "id": "MASTG-TEST-0284",
+  "maswe": [
+   "MASWE-0027"
+  ],
+  "platform": "android",
+  "title": "Incorrect SSL Error Handling in WebViews",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0285": {
+  "id": "MASTG-TEST-0285",
+  "maswe": [
+   "MASWE-0027"
+  ],
+  "platform": "android",
+  "title": "Outdated Android Version Allowing Trust in User-Provided CAs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0286": {
+  "id": "MASTG-TEST-0286",
+  "maswe": [
+   "MASWE-0027"
+  ],
+  "platform": "android",
+  "title": "Network Security Configuration Allowing Trust in User-Provided CAs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0287": {
+  "id": "MASTG-TEST-0287",
+  "maswe": [
+   "MASWE-0001"
+  ],
+  "platform": "android",
+  "title": "Runtime Storage of Unencrypted Data via the SharedPreferences API",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0288": {
+  "id": "MASTG-TEST-0288",
+  "maswe": [
+   "MASWE-0061"
+  ],
+  "platform": "android",
+  "title": "Debugging Symbols in Native Binaries",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0289": {
+  "id": "MASTG-TEST-0289",
+  "maswe": [
+   "MASWE-0038"
+  ],
+  "platform": "android",
+  "title": "Runtime Verification of Sensitive Content Exposure in Screenshots During App Backgrounding",
+  "type": [
+   "dynamic",
+   "filesystem",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0290": {
+  "id": "MASTG-TEST-0290",
+  "maswe": [
+   "MASWE-0038"
+  ],
+  "platform": "ios",
+  "title": "Runtime Verification of Sensitive Content Exposure in Screenshots During App Backgrounding",
+  "type": [
+   "dynamic",
+   "filesystem"
+  ]
+ },
+ "MASTG-TEST-0291": {
+  "id": "MASTG-TEST-0291",
+  "maswe": [
+   "MASWE-0038"
+  ],
+  "platform": "android",
+  "title": "References to Screen Capturing Prevention APIs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0292": {
+  "id": "MASTG-TEST-0292",
+  "maswe": [
+   "MASWE-0038"
+  ],
+  "platform": "android",
+  "title": "`setRecentsScreenshotEnabled` Not Used to Prevent Screenshots When Backgrounded",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0293": {
+  "id": "MASTG-TEST-0293",
+  "maswe": [
+   "MASWE-0038"
+  ],
+  "platform": "android",
+  "title": "`setSecure` Not Used to Prevent Screenshots in SurfaceViews",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0294": {
+  "id": "MASTG-TEST-0294",
+  "maswe": [
+   "MASWE-0038"
+  ],
+  "platform": "android",
+  "title": "`SecureOn` Not Used to Prevent Screenshots in Compose Dialogs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0295": {
+  "id": "MASTG-TEST-0295",
+  "maswe": [
+   "MASWE-0027"
+  ],
+  "platform": "android",
+  "title": "GMS Security Provider Not Updated",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0296": {
+  "id": "MASTG-TEST-0296",
+  "maswe": [
+   "MASWE-0005"
+  ],
+  "platform": "ios",
+  "title": "Sensitive Data Exposure in Logs",
+  "type": [
+   "dynamic",
+   "logs"
+  ]
+ },
+ "MASTG-TEST-0297": {
+  "id": "MASTG-TEST-0297",
+  "maswe": [
+   "MASWE-0005"
+  ],
+  "platform": "ios",
+  "title": "Sensitive Data Exposure Through Logging APIs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0298": {
+  "id": "MASTG-TEST-0298",
+  "maswe": [
+   "MASWE-0006"
+  ],
+  "platform": "ios",
+  "title": "Runtime Monitoring of Files Eligible for Backup",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0299": {
+  "id": "MASTG-TEST-0299",
+  "maswe": [
+   "MASWE-0001"
+  ],
+  "platform": "ios",
+  "title": "Data Protection Classes for Files in Private Storage",
+  "type": [
+   "dynamic",
+   "filesystem"
+  ]
+ },
+ "MASTG-TEST-0300": {
+  "id": "MASTG-TEST-0300",
+  "maswe": [
+   "MASWE-0001"
+  ],
+  "platform": "ios",
+  "title": "References to APIs for Storing Unencrypted Data in Private Storage",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0301": {
+  "id": "MASTG-TEST-0301",
+  "maswe": [
+   "MASWE-0001"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use of APIs for Storing Unencrypted Data in Private Storage",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0302": {
+  "id": "MASTG-TEST-0302",
+  "maswe": [
+   "MASWE-0001"
+  ],
+  "platform": "ios",
+  "title": "Sensitive Data Unencrypted in Private Storage Files",
+  "type": [
+   "dynamic",
+   "filesystem"
+  ]
+ },
+ "MASTG-TEST-0303": {
+  "id": "MASTG-TEST-0303",
+  "maswe": [
+   "MASWE-0002"
+  ],
+  "platform": "ios",
+  "title": "References to APIs for Storing Unencrypted Data in Shared Storage",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0304": {
+  "id": "MASTG-TEST-0304",
+  "maswe": [
+   "MASWE-0001"
+  ],
+  "platform": "android",
+  "title": "References to Sensitive Data Unencrypted via Android Room Database",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0305": {
+  "id": "MASTG-TEST-0305",
+  "maswe": [
+   "MASWE-0001"
+  ],
+  "platform": "android",
+  "title": "Sensitive Data Stored Unencrypted via DataStore",
+  "type": [
+   "static",
+   "dynamic"
+  ]
+ },
+ "MASTG-TEST-0306": {
+  "id": "MASTG-TEST-0306",
+  "maswe": [
+   "MASWE-0001"
+  ],
+  "platform": "android",
+  "title": "References to Sensitive Data Stored Unencrypted via Android Room DB",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0307": {
+  "id": "MASTG-TEST-0307",
+  "maswe": [
+   "MASWE-0007"
+  ],
+  "platform": "android",
+  "title": "References to Asymmetric Key Pairs Used For Multiple Purposes",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0308": {
+  "id": "MASTG-TEST-0308",
+  "maswe": [
+   "MASWE-0007"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Asymmetric Key Pairs Used For Multiple Purposes",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0309": {
+  "id": "MASTG-TEST-0309",
+  "maswe": [
+   "MASWE-0007"
+  ],
+  "platform": "android",
+  "title": "References to Reused Initialization Vectors in Symmetric Encryption",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0310": {
+  "id": "MASTG-TEST-0310",
+  "maswe": [
+   "MASWE-0007"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Reused Initialization Vectors in Symmetric Encryption",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0311": {
+  "id": "MASTG-TEST-0311",
+  "maswe": [
+   "MASWE-0012"
+  ],
+  "platform": "ios",
+  "title": "Insecure Random API Usage",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0312": {
+  "id": "MASTG-TEST-0312",
+  "maswe": [
+   "MASWE-0007"
+  ],
+  "platform": "android",
+  "title": "References to Explicit Security Provider in Cryptographic APIs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0313": {
+  "id": "MASTG-TEST-0313",
+  "maswe": [
+   "MASWE-0036"
+  ],
+  "platform": "ios",
+  "title": "References to APIs for Preventing Keyboard Caching of Text Fields",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0314": {
+  "id": "MASTG-TEST-0314",
+  "maswe": [
+   "MASWE-0036"
+  ],
+  "platform": "ios",
+  "title": "Runtime Monitoring of Text Fields Eligible for Keyboard Caching",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0315": {
+  "id": "MASTG-TEST-0315",
+  "maswe": [
+   "MASWE-0037"
+  ],
+  "platform": "android",
+  "title": "Sensitive Data Exposed via Notifications",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0316": {
+  "id": "MASTG-TEST-0316",
+  "maswe": [
+   "MASWE-0036",
+   "MASWE-0040"
+  ],
+  "platform": "android",
+  "title": "App Exposing User Authentication Data in Text Input Fields",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0317": {
+  "id": "MASTG-TEST-0317",
+  "maswe": [
+   "MASWE-0007"
+  ],
+  "platform": "ios",
+  "title": "Broken Symmetric Encryption Modes",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0318": {
+  "id": "MASTG-TEST-0318",
+  "maswe": [
+   "MASWE-0073"
+  ],
+  "platform": "android",
+  "title": "References to SDK APIs Known to Handle Sensitive User Data",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0319": {
+  "id": "MASTG-TEST-0319",
+  "maswe": [
+   "MASWE-0073"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of SDK APIs Known to Handle Sensitive User Data",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0320": {
+  "id": "MASTG-TEST-0320",
+  "maswe": [
+   "MASWE-0001"
+  ],
+  "platform": "android",
+  "title": "WebViews Not Cleaning Up Sensitive Data",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0321": {
+  "id": "MASTG-TEST-0321",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "ios",
+  "title": "Hardcoded HTTP URLs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0322": {
+  "id": "MASTG-TEST-0322",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "ios",
+  "title": "App Transport Security Configurations Allowing Cleartext Traffic",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0323": {
+  "id": "MASTG-TEST-0323",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "ios",
+  "title": "Uses of Low-Level Networking APIs for Cleartext Traffic",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0324": {
+  "id": "MASTG-TEST-0324",
+  "maswe": [
+   "MASWE-0051"
+  ],
+  "platform": "android",
+  "title": "References to Root Detection Mechanisms",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0325": {
+  "id": "MASTG-TEST-0325",
+  "maswe": [
+   "MASWE-0051"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Root Detection Techniques",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0326": {
+  "id": "MASTG-TEST-0326",
+  "maswe": [
+   "MASWE-0021"
+  ],
+  "platform": "android",
+  "title": "References to APIs Allowing Fallback to Non-Biometric Authentication",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0327": {
+  "id": "MASTG-TEST-0327",
+  "maswe": [
+   "MASWE-0020"
+  ],
+  "platform": "android",
+  "title": "References to APIs for Event-Bound Biometric Authentication",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0328": {
+  "id": "MASTG-TEST-0328",
+  "maswe": [
+   "MASWE-0022"
+  ],
+  "platform": "android",
+  "title": "References to APIs Detecting Biometric Enrollment Changes",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0329": {
+  "id": "MASTG-TEST-0329",
+  "maswe": [
+   "MASWE-0020"
+  ],
+  "platform": "android",
+  "title": "References to APIs Enforcing Authentication without Explicit User Action",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0330": {
+  "id": "MASTG-TEST-0330",
+  "maswe": [
+   "MASWE-0020"
+  ],
+  "platform": "android",
+  "title": "References to APIs for Keys used in Biometric Authentication with Extended Validity Duration",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0331": {
+  "id": "MASTG-TEST-0331",
+  "maswe": [
+   "MASWE-0035"
+  ],
+  "platform": "ios",
+  "title": "Use of Deprecated WebView APIs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0332": {
+  "id": "MASTG-TEST-0332",
+  "maswe": [
+   "MASWE-0035"
+  ],
+  "platform": "ios",
+  "title": "Attacker-Controlled URI in WebViews",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0333": {
+  "id": "MASTG-TEST-0333",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "ios",
+  "title": "Overly Broad File Read Access in WebViews",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0334": {
+  "id": "MASTG-TEST-0334",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "android",
+  "title": "Native Code Exposed Through WebViews",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0335": {
+  "id": "MASTG-TEST-0335",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "ios",
+  "title": "WebView File Origin Access Relaxed by Configuration",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0336": {
+  "id": "MASTG-TEST-0336",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "ios",
+  "title": "Runtime Setting of Relaxed WebView File Origin Policies",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0337": {
+  "id": "MASTG-TEST-0337",
+  "maswe": [
+   "MASWE-0050"
+  ],
+  "platform": "android",
+  "title": "References to Object Deserialization of Untrusted Data",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0338": {
+  "id": "MASTG-TEST-0338",
+  "maswe": [
+   "MASWE-0057"
+  ],
+  "platform": "android",
+  "title": "References to Storage Integrity Check APIs",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0339": {
+  "id": "MASTG-TEST-0339",
+  "maswe": [
+   "MASWE-0050"
+  ],
+  "platform": "android",
+  "title": "SQL Injection in Content Providers",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0340": {
+  "id": "MASTG-TEST-0340",
+  "maswe": [
+   "MASWE-0036"
+  ],
+  "platform": "android",
+  "title": "References to Overlay Attack Protections",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0341": {
+  "id": "MASTG-TEST-0341",
+  "maswe": [
+   "MASWE-0058"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Hook Detection Techniques",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0342": {
+  "id": "MASTG-TEST-0342",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "ios",
+  "title": "References to Weak ATS TLS Policy Exceptions in Info.plist",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0343": {
+  "id": "MASTG-TEST-0343",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "ios",
+  "title": "URLSession TLS Protocol Configuration",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0344": {
+  "id": "MASTG-TEST-0344",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "ios",
+  "title": "Network.framework TLS Protocol Configuration",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0345": {
+  "id": "MASTG-TEST-0345",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "ios",
+  "title": "Embedded or Third-party TLS Stack Configuration",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0346": {
+  "id": "MASTG-TEST-0346",
+  "maswe": [
+   "MASWE-0036"
+  ],
+  "platform": "ios",
+  "title": "References to APIs Hiding Sensitive Data in Text Input Fields",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0347": {
+  "id": "MASTG-TEST-0347",
+  "maswe": [
+   "MASWE-0036"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use of APIs Hiding Sensitive Data in Text Input Fields",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0348": {
+  "id": "MASTG-TEST-0348",
+  "maswe": [
+   "MASWE-0026"
+  ],
+  "platform": "ios",
+  "title": "Insecure TLS Protocols in Network Traffic",
+  "type": [
+   "dynamic",
+   "network"
+  ]
+ },
+ "MASTG-TEST-0349": {
+  "id": "MASTG-TEST-0349",
+  "maswe": [
+   "MASWE-0012"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use of Insecure Random APIs",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0350": {
+  "id": "MASTG-TEST-0350",
+  "maswe": [
+   "MASWE-0007"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Broken Symmetric Encryption Modes",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0351": {
+  "id": "MASTG-TEST-0351",
+  "maswe": [
+   "MASWE-0053"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Emulator Detection Techniques",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0352": {
+  "id": "MASTG-TEST-0352",
+  "maswe": [
+   "MASWE-0064"
+  ],
+  "platform": "android",
+  "title": "References to Debugging Detection APIs",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0353": {
+  "id": "MASTG-TEST-0353",
+  "maswe": [
+   "MASWE-0064"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Debugging Detection APIs",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0354": {
+  "id": "MASTG-TEST-0354",
+  "maswe": [
+   "MASWE-0058"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use of Hook Detection Techniques",
+  "type": [
+   "dynamic",
+   "hooks"
+  ]
+ },
+ "MASTG-TEST-0355": {
+  "id": "MASTG-TEST-0355",
+  "maswe": [
+   "MASWE-0018"
+  ],
+  "platform": "android",
+  "title": "References to Unauthorized Database Access through Content Providers",
+  "type": [
+   "static",
+   "config",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0356": {
+  "id": "MASTG-TEST-0356",
+  "maswe": [
+   "MASWE-0018"
+  ],
+  "platform": "android",
+  "title": "Runtime Verification of Unauthorized Database Access through Content Providers",
+  "type": [
+   "dynamic",
+   "filesystem",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0357": {
+  "id": "MASTG-TEST-0357",
+  "maswe": [
+   "MASWE-0018"
+  ],
+  "platform": "android",
+  "title": "References to Oversharing of File-Based Content Providers",
+  "type": [
+   "static",
+   "config",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0358": {
+  "id": "MASTG-TEST-0358",
+  "maswe": [
+   "MASWE-0061"
+  ],
+  "platform": "ios",
+  "title": "Implementation Details Exposure Through Logging APIs",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0359": {
+  "id": "MASTG-TEST-0359",
+  "maswe": [
+   "MASWE-0061"
+  ],
+  "platform": "ios",
+  "title": "Implementation Details Exposure in Logs",
+  "type": [
+   "dynamic",
+   "logs"
+  ]
+ },
+ "MASTG-TEST-0360": {
+  "id": "MASTG-TEST-0360",
+  "maswe": [
+   "MASWE-0066"
+  ],
+  "platform": "ios",
+  "title": "Purpose String Accuracy for Reachable Protected Resource Access",
+  "type": [
+   "static",
+   "config",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0361": {
+  "id": "MASTG-TEST-0361",
+  "maswe": [
+   "MASWE-0066"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use of Protected Resource APIs Without Accurate Purpose Strings",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0362": {
+  "id": "MASTG-TEST-0362",
+  "maswe": [
+   "MASWE-0066"
+  ],
+  "platform": "ios",
+  "title": "Entitlements for Unjustified Capability Exposure",
+  "type": [
+   "static",
+   "package",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0363": {
+  "id": "MASTG-TEST-0363",
+  "maswe": [
+   "MASWE-0066"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use of Entitlement-Backed APIs for Unjustified Capability Exposure",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0364": {
+  "id": "MASTG-TEST-0364",
+  "maswe": [
+   "MASWE-0018"
+  ],
+  "platform": "android",
+  "title": "Exported And Unprotected Activities That Expose Sensitive Functionality",
+  "type": [
+   "static",
+   "config",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0365": {
+  "id": "MASTG-TEST-0365",
+  "maswe": [
+   "MASWE-0018"
+  ],
+  "platform": "android",
+  "title": "Exported And Unprotected Services That Expose Sensitive Functionality",
+  "type": [
+   "static",
+   "config",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0366": {
+  "id": "MASTG-TEST-0366",
+  "maswe": [
+   "MASWE-0018"
+  ],
+  "platform": "android",
+  "title": "Exported And Unprotected Broadcast Receivers That Expose Sensitive Functionality",
+  "type": [
+   "static",
+   "config",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0367": {
+  "id": "MASTG-TEST-0367",
+  "maswe": [
+   "MASWE-0053"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use of Virtual Device Detection Techniques",
+  "type": [
+   "dynamic"
+  ]
+ },
+ "MASTG-TEST-0368": {
+  "id": "MASTG-TEST-0368",
+  "maswe": [
+   "MASWE-0059"
+  ],
+  "platform": "android",
+  "title": "Insufficient Obfuscation of Security-Relevant Java/Kotlin Code",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0369": {
+  "id": "MASTG-TEST-0369",
+  "maswe": [
+   "MASWE-0059"
+  ],
+  "platform": "android",
+  "title": "Insufficient Obfuscation of Security-Relevant Native Code",
+  "type": [
+   "static",
+   "package",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0370": {
+  "id": "MASTG-TEST-0370",
+  "maswe": [
+   "MASWE-0029"
+  ],
+  "platform": "ios",
+  "title": "Missing Input Validation in Custom URL Scheme Handlers",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0371": {
+  "id": "MASTG-TEST-0371",
+  "maswe": [
+   "MASWE-0029"
+  ],
+  "platform": "ios",
+  "title": "Missing Source Validation in Custom URL Scheme Handlers",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0372": {
+  "id": "MASTG-TEST-0372",
+  "maswe": [
+   "MASWE-0032"
+  ],
+  "platform": "android",
+  "title": "Implicit Intents Used for Internal App Communication",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0374": {
+  "id": "MASTG-TEST-0374",
+  "maswe": [
+   "MASWE-0032"
+  ],
+  "platform": "android",
+  "title": "References to Implicit Intents Carrying Sensitive Extras",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0375": {
+  "id": "MASTG-TEST-0375",
+  "maswe": [
+   "MASWE-0050"
+  ],
+  "platform": "android",
+  "title": "Missing Validation of Data Returned from Implicit Intents",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0376": {
+  "id": "MASTG-TEST-0376",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "ios",
+  "title": "References to Native Bridge APIs in WebViews",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0377": {
+  "id": "MASTG-TEST-0377",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "ios",
+  "title": "References to `evaluateJavaScript` Used as Bridge Reply in `WKScriptMessageHandler`",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0378": {
+  "id": "MASTG-TEST-0378",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "ios",
+  "title": "References to Password Fields in WebView-Loaded HTML",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0379": {
+  "id": "MASTG-TEST-0379",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "ios",
+  "title": "References to `evaluateJavaScript` Without Content World Isolation",
+  "type": [
+   "static",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0380": {
+  "id": "MASTG-TEST-0380",
+  "maswe": [
+   "MASWE-0034"
+  ],
+  "platform": "ios",
+  "title": "References to `evaluateJavaScript` Writing Sensitive Data into WebView DOM",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0381": {
+  "id": "MASTG-TEST-0381",
+  "maswe": [
+   "MASWE-0032"
+  ],
+  "platform": "android",
+  "title": "References to Insecure PendingIntent Creation",
+  "type": [
+   "static"
+  ]
+ },
+ "MASTG-TEST-0382": {
+  "id": "MASTG-TEST-0382",
+  "maswe": [
+   "MASWE-0043"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of Enforced Updating APIs",
+  "type": [
+   "dynamic",
+   "network",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0383": {
+  "id": "MASTG-TEST-0383",
+  "maswe": [
+   "MASWE-0043"
+  ],
+  "platform": "ios",
+  "title": "References to Enforced Updating APIs",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0384": {
+  "id": "MASTG-TEST-0384",
+  "maswe": [
+   "MASWE-0043"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use of Enforced Updating APIs",
+  "type": [
+   "dynamic",
+   "network",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0385": {
+  "id": "MASTG-TEST-0385",
+  "maswe": [
+   "MASWE-0028"
+  ],
+  "platform": "ios",
+  "title": "Missing Certificate Pinning in ATS",
+  "type": [
+   "static"
+  ]
+ },
+ "MASTG-TEST-0386": {
+  "id": "MASTG-TEST-0386",
+  "maswe": [
+   "MASWE-0050"
+  ],
+  "platform": "ios",
+  "title": "References to Object Deserialization of Untrusted Data",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0387": {
+  "id": "MASTG-TEST-0387",
+  "maswe": [
+   "MASWE-0057"
+  ],
+  "platform": "ios",
+  "title": "References to Storage Integrity Check APIs",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0388": {
+  "id": "MASTG-TEST-0388",
+  "maswe": [
+   "MASWE-0001"
+  ],
+  "platform": "ios",
+  "title": "References to Sensitive Data Stored Unprotected in Shared App Group Containers",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0389": {
+  "id": "MASTG-TEST-0389",
+  "maswe": [
+   "MASWE-0031"
+  ],
+  "platform": "ios",
+  "title": "References to the App-Wide Restriction of Custom Keyboards",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0390": {
+  "id": "MASTG-TEST-0390",
+  "maswe": [
+   "MASWE-0066"
+  ],
+  "platform": "ios",
+  "title": "Full Access Requested by a Custom Keyboard Extension",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0391": {
+  "id": "MASTG-TEST-0391",
+  "maswe": [
+   "MASWE-0059"
+  ],
+  "platform": "ios",
+  "title": "Insufficient Obfuscation of Security-Relevant Native Code",
+  "type": [
+   "static",
+   "package",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0392": {
+  "id": "MASTG-TEST-0392",
+  "maswe": [
+   "MASWE-0043"
+  ],
+  "platform": "android",
+  "title": "References to Enforced Updating APIs",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0393": {
+  "id": "MASTG-TEST-0393",
+  "maswe": [
+   "MASWE-0029"
+  ],
+  "platform": "android",
+  "title": "Use of Unverified App Links",
+  "type": [
+   "static",
+   "config"
+  ]
+ },
+ "MASTG-TEST-0394": {
+  "id": "MASTG-TEST-0394",
+  "maswe": [
+   "MASWE-0029"
+  ],
+  "platform": "android",
+  "title": "Missing Input Validation in Custom URL Scheme Handlers",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0395": {
+  "id": "MASTG-TEST-0395",
+  "maswe": [
+   "MASWE-0029"
+  ],
+  "platform": "ios",
+  "title": "Missing Input Validation in Universal Link Handlers",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0396": {
+  "id": "MASTG-TEST-0396",
+  "maswe": [
+   "MASWE-0027"
+  ],
+  "platform": "ios",
+  "title": "References to URLSessionDelegate Bypassing Certificate Validation",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0397": {
+  "id": "MASTG-TEST-0397",
+  "maswe": [
+   "MASWE-0027"
+  ],
+  "platform": "ios",
+  "title": "References to WKNavigationDelegate Bypassing Certificate Validation",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0398": {
+  "id": "MASTG-TEST-0398",
+  "maswe": [
+   "MASWE-0035"
+  ],
+  "platform": "android",
+  "title": "References to WebViewClient URL Loading Handlers",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0399": {
+  "id": "MASTG-TEST-0399",
+  "maswe": [
+   "MASWE-0035"
+  ],
+  "platform": "android",
+  "title": "SafeBrowsing Disabled",
+  "type": [
+   "static",
+   "config",
+   "code"
+  ]
+ },
+ "MASTG-TEST-0400": {
+  "id": "MASTG-TEST-0400",
+  "maswe": [
+   "MASWE-0035"
+  ],
+  "platform": "android",
+  "title": "Runtime Use of WebViewClient URL Loading Handlers",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0401": {
+  "id": "MASTG-TEST-0401",
+  "maswe": [
+   "MASWE-0064"
+  ],
+  "platform": "ios",
+  "title": "References to Debugging Detection APIs",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0402": {
+  "id": "MASTG-TEST-0402",
+  "maswe": [
+   "MASWE-0064"
+  ],
+  "platform": "ios",
+  "title": "Runtime Use of Debugging Detection APIs",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0403": {
+  "id": "MASTG-TEST-0403",
+  "maswe": [
+   "MASWE-0040"
+  ],
+  "platform": "android",
+  "title": "References to Accessibility Data Sensitivity APIs",
+  "type": [
+   "static",
+   "code",
+   "manual"
+  ]
+ },
+ "MASTG-TEST-0404": {
+  "id": "MASTG-TEST-0404",
+  "maswe": [
+   "MASWE-0040"
+  ],
+  "platform": "android",
+  "title": "Runtime Verification of Accessibility Data Sensitivity",
+  "type": [
+   "dynamic",
+   "hooks",
+   "manual"
+  ]
+ }
+}
