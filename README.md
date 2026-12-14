@@ -33,7 +33,8 @@ oscal-control-layer-registry/
 │   │   │   ├── SP-800-172-rev3.md     [shipped] enhanced CUI
 │   │   │   ├── CSF-2.0.md             [shipped] cybersecurity framework
 │   │   │   ├── AI-RMF.md              [shipped] AI risk management
-│   │   │   └── SP-800-218-v1.1.md     [shipped] secure software dev
+│   │   │   ├── SP-800-218-v1.1.md     [shipped] secure software dev
+│   │   │   └── SP-800-115.md          [shipped] security testing & assessment (reference card)
 │   │   ├── AU-NZ/
 │   │   │   ├── Australian-ISM.md      [shipped] Australia Info Security Manual (official ASD OSCAL, CC-BY, vendored)
 │   │   │   ├── NIST-to-AU-ISM.md      [shipped] NIST ↔ ISM cross-reference
@@ -70,6 +71,9 @@ oscal-control-layer-registry/
 │   │       ├── ISO-27017.md          [shipped] ISO/IEC 27017:2015 control index (CC0, index-only OSCAL)
 │   │       ├── ISO-27701.md          [shipped] ISO/IEC 27701:2019 control index (CC0, index-only OSCAL)
 │   │       ├── ISO-27018.md          [indexed, planned] no redistributable ISO 27018 encoding exists (paid)
+│   │       ├── OWASP-WSTG-Security-Testing.md [shipped] web-app security testing catalogue (134 procedures)
+│   │       ├── PTES.md               [indexed, planned] process standard — not compiled to OSCAL
+│   │       └── OSSTMM.md             [indexed, planned] licence-blocked from OSCAL (CC BY-NC-ND)
 │   │       ├── Linux-Server-CIS-Hardening.md   [shipped] CIS Dist-Independent Linux 2.0.0 (rendered OSCAL, 353 controls)
 │   │       ├── Linux-Workstation-CIS-Hardening.md [indexed, planned] no distinct CIS Linux desktop benchmark exists
 │   │       ├── Windows-Server-CIS-Hardening.md  [shipped] CIS Windows Server 2022 (rendered OSCAL, 444 controls)
@@ -104,6 +108,7 @@ oscal-control-layer-registry/
 │   ├── aescsf-v2.catalog.oscal.json          [shipped] vendored AESCSF v2 catalog (community)
 │   ├── iso-27017.catalog.oscal.json         [shipped] ISO/IEC 27017:2015 control index (CC0, 121 controls, index-only)
 │   ├── iso-27701.catalog.oscal.json         [shipped] ISO/IEC 27701:2019 control index (CC0, 189 controls, index-only)
+│   ├── wstg.catalog.oscal.json              [shipped] OWASP WSTG v5.0 web-app security testing (134 procedures, CC BY-SA)
 │   ├── aescsf-cirmp-crosswalk.py       analyst crosswalk for the composite profiles
 │   ├── VERSION-VERIFICATION.md        Federal Register verification record
 │   └── README.md                      provenance of the vendored catalogs
@@ -121,7 +126,8 @@ oscal-control-layer-registry/
 │   ├── ism-oscal/                   vendored official ASD ISM OSCAL catalog (CC-BY-4.0, pinned release)
 │   ├── iso/                         vendored CC0 control-index sources (MONARC MOSP) for ISO 27017/27701
 │   ├── app_ism_crosswalk.py          analyst APP → ISM crosswalk (65 controls → real ISM ids)
-│   └── pspf_ism_crosswalk.py         analyst PSPF → ISM crosswalk (220 controls → real ISM ids)
+│   ├── pspf_ism_crosswalk.py         analyst PSPF → ISM crosswalk (220 controls → real ISM ids)
+│   └── wstg/                        vendored WSTG v5.0 checklist.json (checksum-pinned, CC BY-SA 4.0)
 ├── schemas/
 │   └── oscal_catalog_schema.json      pinned NIST OSCAL catalog schema (v1.2.3)
 ├── metadata/
@@ -142,6 +148,7 @@ oscal-control-layer-registry/
     └── generate-privacy-act-catalog.py     rebuild the Privacy Act APPs catalog from pinned statutory source
     ├── generate-pspf-catalog.py            rebuild the PSPF Release 2026 catalog from pinned analyst source
     ├── generate-iso-index-catalogs.py      rebuild the ISO 27017/27701 control-index catalogs from CC0 sources
+    ├── generate-wstg-catalog.py            rebuild the OWASP WSTG security-testing catalog from vendored checklist
 ```
 
 ## Catalogs Included
@@ -183,7 +190,8 @@ oscal-control-layer-registry/
 - **Australian Information Security Manual (ISM)** — `[shipped]` — the AU Government's prescriptive security manual as the **official ASD OSCAL catalog** (CC-BY-4.0, 1192 controls, `ism-####` ids), vendored at `oscal/ism.catalog.oscal.json` and used as the machine-verified spine for this registry's AU crosswalks.
 - **ISO/IEC 27017:2015 control index** — `[shipped]` — CC0 control-id/title **index** of the ISO 27017 cloud-security standard's 121 controls (`oscal/iso-27017.catalog.oscal.json`). ISO normative text is copyright and is intentionally not reproduced (edition-pinned to the withdrawn 2015 edition).
 - **ISO/IEC 27701:2019 control index** — `[shipped]` — CC0 control-id/title **index** of the ISO 27701 privacy-information management standard's 189 controls (`oscal/iso-27701.catalog.oscal.json`). Edition-pinned to the withdrawn 2019 edition; normative text not reproduced.
-- **ISO/IEC 27018** — `[indexed, planned]` — no redistributable structured encoding exists; tracked as a gap card (`ISO-27018.md`).
+- **ISO/IEC 27018** — `[indexed, planned]` — no redistributable encoding exists; tracked as a gap card (`ISO-27018.md`).
+- **OWASP WSTG v5.0 security testing** — `[shipped]` — the 134 web-application security **test procedures** from the OWASP Web Security Testing Guide rendered as a testing catalogue (`oscal/wstg.catalog.oscal.json`) under **CC BY-SA 4.0** (share-alike; the WSTG's tests, not a compliance-obligation set). PTES and OSSTMM are reference/gap cards: PTES is a process standard (not compiled) and OSSTMM is **licence-blocked** (CC BY-NC-ND).
 - **Energy-Supplier Profiles** — `[shipped]` — the composite OSCAL profiles modeling an Australian electricity supplier under SOCI + CIRMP + AESCSF; indexed as `type: profile`.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
 
