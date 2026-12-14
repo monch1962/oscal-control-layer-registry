@@ -564,6 +564,26 @@
       }
     },
     {
+      "id": "OWASP-WSTG-Security-Testing",
+      "name": "OWASP Web Security Testing Guide (WSTG) — web-application security testing (OSCAL)",
+      "type": "catalog",
+      "version": "OWASP WSTG **v5.0** (2025) — OSCAL catalogue v1.0.0",
+      "published": "WSTG ongoing; catalog rendered 12 Dec 2026",
+      "authority": "OWASP Foundation",
+      "oscalStatus": "Unofficial analyst-maintained rendering (official OSCAL not published by OWASP) — test names/objectives reproduced from WSTG under **CC BY-SA 4.0**",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/OWASP-WSTG-Security-Testing.md",
+      "source": {
+        "officialUrl": "https://wstg.owasp.org/",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "high",
+        "newZealand": "high",
+        "notes": ""
+      }
+    },
+    {
       "id": "PCI-DSS-v4.0.1",
       "name": "PCI DSS v4.0.1",
       "type": "catalog",
@@ -660,6 +680,26 @@
       "auNzRelevance": {
         "australia": "high",
         "newZealand": "low",
+        "notes": ""
+      }
+    },
+    {
+      "id": "SP-800-115",
+      "name": "NIST SP 800-115 — Technical Guide to Information Security Testing and Assessment",
+      "type": "catalog (reference card only)",
+      "version": "SP 800-115 (2008)",
+      "published": "2008",
+      "authority": "NIST (U.S. National Institute of Standards and Technology)",
+      "oscalStatus": "No official OSCAL from NIST; not compiled in this registry.",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/NIST/SP-800-115.md",
+      "source": {
+        "officialUrl": "https://csrc.nist.gov/pubs/sp/800/115/final",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": "medium",
+        "newZealand": "medium",
         "notes": ""
       }
     },

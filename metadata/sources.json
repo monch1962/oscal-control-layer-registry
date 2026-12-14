@@ -493,6 +493,29 @@
       }
     },
     {
+      "catalogId": "owasp-wstg",
+      "name": "OWASP Web Security Testing Guide (WSTG)",
+      "officialSource": {
+        "url": "https://wstg.owasp.org/",
+        "organization": "OWASP Foundation",
+        "verificationMethod": "WSTG v5.0",
+        "lastVerified": "2026-12-12"
+      },
+      "oscalSource": {
+        "url": "./oscal/wstg.catalog.oscal.json",
+        "format": "JSON (test-procedure catalog, unofficial)",
+        "verificationMethod": "Generated from checksum-pinned WSTG v5.0 checklist.json; validated against NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-12"
+      },
+      "machineReadableArtifact": {
+        "url": "https://github.com/OWASP/wstg/blob/master/checklists/checklist.json",
+        "format": "JSON (WSTG v5.0, 134 tests)",
+        "verificationMethod": "CC BY-SA 4.0 (share-alike); NOT relicensable CC0",
+        "lastVerified": "2026-12-12"
+      },
+      "note": "Web-application security TESTING catalogue (134 procedures). Ships CC BY-SA 4.0 (derivative of WSTG). Companion to ISM/PCI/E8 compliance spine."
+    },
+    {
       "catalogId": "pci-dss-v4.0.1",
       "name": "PCI DSS v4.0.1",
       "officialSource": {

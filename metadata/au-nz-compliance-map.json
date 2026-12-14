@@ -47,6 +47,12 @@
           "relationship": "complementary",
           "coverage": "analyst (158/220 PSPF anchored)",
           "notes": "PSPF→ISM crosswalk (data/pspf_ism_crosswalk.py), machine-verified vs official ISM, contributes-to / not satisfies."
+        },
+        {
+          "catalogId": "owasp-wstg",
+          "relationship": "complementary",
+          "coverage": "testing layer (134 web-app procedures)",
+          "notes": "OWASP WSTG v5.0 web-application security testing catalogue (oscal/wstg.catalog.oscal.json) operationalises ISM pentest/vulnerability-assessment requirements. CC BY-SA 4.0."
         }
       ],
       "regulatoryBody": "Australian Cyber Security Centre (ACSC)",
@@ -162,6 +168,12 @@
           "relationship": "detailed-mapping",
           "coverage": "90%",
           "notes": "Detailed control-level mapping for organizations implementing PCI DSS as part of broader security program. Coverage is an illustrative analyst estimate, not a regulator-verified mapping."
+        },
+        {
+          "catalogId": "owasp-wstg",
+          "relationship": "complementary",
+          "coverage": "testing layer (134 web-app procedures)",
+          "notes": "WSTG test catalogue supports PCI DSS Req 11 pentest/ASV scoping."
         }
       ],
       "regulatoryBody": "PCI Security Standards Council",
