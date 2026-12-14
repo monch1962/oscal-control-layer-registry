@@ -493,6 +493,29 @@
       }
     },
     {
+      "catalogId": "owasp-masvs",
+      "name": "OWASP MASVS / MASTG / MASWE (mobile application security)",
+      "officialSource": {
+        "url": "https://mas.owasp.org/MASVS",
+        "organization": "OWASP Foundation",
+        "verificationMethod": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2",
+        "lastVerified": "2026-12-12"
+      },
+      "oscalSource": {
+        "url": "./oscal/masvs.catalog.oscal.json",
+        "format": "JSON (verification-control catalog, unofficial)",
+        "verificationMethod": "Generated from checksum-pinned OWASP cdx/yaml/front-matter; validated against NIST catalog schema v1.2.3",
+        "lastVerified": "2026-12-12"
+      },
+      "machineReadableArtifact": {
+        "url": "https://github.com/OWASP/masvs/releases/download/v2.1.0/OWASP_MASVS.cdx.json",
+        "format": "JSON (MASVS v2.1.0, 24 controls) + OWASP_MASWE.yaml + MASTG v2 tests-beta front-matter",
+        "verificationMethod": "CC BY-SA 4.0 (share-alike); NOT relicensable CC0",
+        "lastVerified": "2026-12-12"
+      },
+      "note": "Mobile-app security VERIFICATION catalogue (24 MASVS controls, 8 groups), linked to MASWE weaknesses and MASTG v2 tests. Ships CC BY-SA 4.0. Sibling of the WSTG testing catalogue."
+    },
+    {
       "catalogId": "owasp-wstg",
       "name": "OWASP Web Security Testing Guide (WSTG)",
       "officialSource": {

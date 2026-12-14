@@ -72,6 +72,7 @@ oscal-control-layer-registry/
 │   │       ├── ISO-27701.md          [shipped] ISO/IEC 27701:2019 control index (CC0, index-only OSCAL)
 │   │       ├── ISO-27018.md          [indexed, planned] no redistributable ISO 27018 encoding exists (paid)
 │   │       ├── OWASP-WSTG-Security-Testing.md [shipped] web-app security testing catalogue (134 procedures)
+│   │       ├── OWASP-MASVS-Mobile-Security-Testing.md [shipped] mobile-app security testing catalogue (24 controls)
 │   │       ├── PTES.md               [indexed, planned] process standard — not compiled to OSCAL
 │   │       └── OSSTMM.md             [indexed, planned] licence-blocked from OSCAL (CC BY-NC-ND)
 │   │       ├── Linux-Server-CIS-Hardening.md   [shipped] CIS Dist-Independent Linux 2.0.0 (rendered OSCAL, 353 controls)
@@ -109,6 +110,7 @@ oscal-control-layer-registry/
 │   ├── iso-27017.catalog.oscal.json         [shipped] ISO/IEC 27017:2015 control index (CC0, 121 controls, index-only)
 │   ├── iso-27701.catalog.oscal.json         [shipped] ISO/IEC 27701:2019 control index (CC0, 189 controls, index-only)
 │   ├── wstg.catalog.oscal.json              [shipped] OWASP WSTG v5.0 web-app security testing (134 procedures, CC BY-SA)
+│   ├── masvs.catalog.oscal.json             [shipped] OWASP MASVS v2.1.0 mobile verification (24 controls, CC BY-SA)
 │   ├── aescsf-cirmp-crosswalk.py       analyst crosswalk for the composite profiles
 │   ├── VERSION-VERIFICATION.md        Federal Register verification record
 │   └── README.md                      provenance of the vendored catalogs
@@ -127,7 +129,8 @@ oscal-control-layer-registry/
 │   ├── iso/                         vendored CC0 control-index sources (MONARC MOSP) for ISO 27017/27701
 │   ├── app_ism_crosswalk.py          analyst APP → ISM crosswalk (65 controls → real ISM ids)
 │   ├── pspf_ism_crosswalk.py         analyst PSPF → ISM crosswalk (220 controls → real ISM ids)
-│   └── wstg/                        vendored WSTG v5.0 checklist.json (checksum-pinned, CC BY-SA 4.0)
+│   ├── wstg/                        vendored WSTG v5.0 checklist.json (checksum-pinned, CC BY-SA 4.0)
+│   └── masvs/                       vendored MASVS v2.1.0 cdx.json + MASWE v1.0.0 yaml + MASTG v2 test front-matter (CC BY-SA)
 ├── schemas/
 │   └── oscal_catalog_schema.json      pinned NIST OSCAL catalog schema (v1.2.3)
 ├── metadata/
@@ -149,6 +152,7 @@ oscal-control-layer-registry/
     ├── generate-pspf-catalog.py            rebuild the PSPF Release 2026 catalog from pinned analyst source
     ├── generate-iso-index-catalogs.py      rebuild the ISO 27017/27701 control-index catalogs from CC0 sources
     ├── generate-wstg-catalog.py            rebuild the OWASP WSTG security-testing catalog from vendored checklist
+    ├── generate-masvs-catalog.py           rebuild the OWASP MASVS mobile verification catalog from vendored sources
 ```
 
 ## Catalogs Included
@@ -192,6 +196,7 @@ oscal-control-layer-registry/
 - **ISO/IEC 27701:2019 control index** — `[shipped]` — CC0 control-id/title **index** of the ISO 27701 privacy-information management standard's 189 controls (`oscal/iso-27701.catalog.oscal.json`). Edition-pinned to the withdrawn 2019 edition; normative text not reproduced.
 - **ISO/IEC 27018** — `[indexed, planned]` — no redistributable encoding exists; tracked as a gap card (`ISO-27018.md`).
 - **OWASP WSTG v5.0 security testing** — `[shipped]` — the 134 web-application security **test procedures** from the OWASP Web Security Testing Guide rendered as a testing catalogue (`oscal/wstg.catalog.oscal.json`) under **CC BY-SA 4.0** (share-alike; the WSTG's tests, not a compliance-obligation set). PTES and OSSTMM are reference/gap cards: PTES is a process standard (not compiled) and OSSTMM is **licence-blocked** (CC BY-NC-ND).
+- **OWASP MASVS v2.1.0 mobile security** — `[shipped]` — the **24 MASVS verification controls** across 8 groups (incl. MASVS-PRIVACY), each linked to its **MASWE weaknesses** (v1.0.0) and **MASTG v2 tests** (346 links, 202 distinct tests) — the full OWASP MAS chain in one catalogue (`oscal/masvs.catalog.oscal.json`), CC BY-SA 4.0. The non-web sibling of the WSTG catalogue.
 - **Energy-Supplier Profiles** — `[shipped]` — the composite OSCAL profiles modeling an Australian electricity supplier under SOCI + CIRMP + AESCSF; indexed as `type: profile`.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
 

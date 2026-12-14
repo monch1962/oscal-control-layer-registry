@@ -1,0 +1,4388 @@
+{
+  "catalog": {
+    "uuid": "689f4286-0a3a-4f18-8814-d40afdcb1db7",
+    "metadata": {
+      "title": "OWASP MASVS v2.1.0 — mobile application security verification controls (linked to MASTG v2 tests and MASWE v1.0.0 weaknesses)",
+      "published": "2025-01-01T00:00:00Z",
+      "last-modified": "2026-12-12T00:00:00Z",
+      "version": "1.0.0",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "status",
+          "value": "unofficial"
+        },
+        {
+          "name": "maintainer",
+          "value": "analyst-maintained"
+        },
+        {
+          "name": "category",
+          "value": "OWASP MASVS — mobile application security verification"
+        },
+        {
+          "name": "licence",
+          "value": "CC BY-SA 4.0 (OWASP) — derivative rendering, share-alike, not CC0"
+        },
+        {
+          "name": "edition",
+          "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+        },
+        {
+          "name": "benchmark-sources-hash",
+          "value": "00c9ff1bb354986d8d9130cd0cb4e37b1db8848b1308895f820bb5bea1a3d2ea"
+        },
+        {
+          "name": "verified-at",
+          "value": "2026-12-12"
+        },
+        {
+          "name": "control-count",
+          "value": "24"
+        },
+        {
+          "name": "provenance",
+          "value": "OWASP Mobile Application Security Verification Standard (MASVS) v2.1.0 — mobile application security VERIFICATION catalogue of 24 controls across 8 groups, each linked to its MASWE v1.0.0 weaknesses and MASTG v2 test procedures (202 tests reachable). Reproduced under CC BY-SA 4.0 (OWASP) as a machine-readable verification catalogue; MASVS control requirement text is from the official OWASP releases (mas.owasp.org). This is a VERIFICATION catalogue, NOT a compliance-obligation set and NOT a substitute for the MASVS/MASTG/MASWE publications. Analyst-maintained, unofficial; ships CC BY-SA 4.0 (share-alike), sources checksum-pinned."
+        }
+      ],
+      "links": [
+        {
+          "href": "https://mas.owasp.org/MASVS",
+          "rel": "canonical"
+        },
+        {
+          "href": "https://github.com/OWASP/masvs",
+          "rel": "source"
+        },
+        {
+          "href": "https://github.com/OWASP/mastg",
+          "rel": "source"
+        },
+        {
+          "href": "https://github.com/OWASP/maswe",
+          "rel": "source"
+        },
+        {
+          "href": "https://pages.nist.gov/OSCAL/resources/schemas/#oscal-catalog",
+          "rel": "schema"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "masvs-storage",
+        "title": "MASVS-STORAGE — Storage",
+        "props": [
+          {
+            "name": "masvs-group",
+            "value": "MASVS-STORAGE"
+          },
+          {
+            "name": "category",
+            "value": "OWASP MASVS — Storage"
+          }
+        ],
+        "controls": [
+          {
+            "id": "masvs-storage-1",
+            "title": "The app securely stores sensitive data.",
+            "parts": [
+              {
+                "id": "masvs-storage-1-req",
+                "name": "statement",
+                "prose": "Apps handle sensitive data coming from many sources such as the user, the backend, system services or other apps on the device and usually need to store it locally. The storage locations may be private to the app (e.g. its internal storage) or be public and therefore accessible by the user or other installed apps (e.g. public folders such as Downloads). This control ensures that any sensitive data that is intentionally stored by the app is properly protected independently of the target location."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-STORAGE-1"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "4"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "18"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0001"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0002"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0003"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0004"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0200"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0201"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0202"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0207"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0212"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0213"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0214"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0287"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0299"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0300"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0301"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0302"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0303"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0304"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0305"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0306"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0320"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0388"
+              },
+              {
+                "name": "cwe",
+                "value": "200"
+              },
+              {
+                "name": "cwe",
+                "value": "284"
+              },
+              {
+                "name": "cwe",
+                "value": "312"
+              },
+              {
+                "name": "cwe",
+                "value": "313"
+              },
+              {
+                "name": "cwe",
+                "value": "318"
+              },
+              {
+                "name": "cwe",
+                "value": "321"
+              },
+              {
+                "name": "cwe",
+                "value": "540"
+              },
+              {
+                "name": "cwe",
+                "value": "732"
+              },
+              {
+                "name": "cwe",
+                "value": "798"
+              },
+              {
+                "name": "cwe",
+                "value": "921"
+              },
+              {
+                "name": "cwe",
+                "value": "922"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          },
+          {
+            "id": "masvs-storage-2",
+            "title": "The app prevents leakage of sensitive data.",
+            "parts": [
+              {
+                "id": "masvs-storage-2-req",
+                "name": "statement",
+                "prose": "There are cases when sensitive data is unintentionally stored or exposed to publicly accessible locations; typically as a side-effect of using certain APIs, system capabilities such as backups or logs. This control covers this kind of unintentional leaks where the developer actually has a way to prevent it."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-STORAGE-2"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "15"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "72"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0001"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0002"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0005"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0006"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0018"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0029"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0030"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0031"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0032"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0033"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0034"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0036"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0037"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0038"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0040"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0200"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0201"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0202"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0203"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0207"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0215"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0216"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0231"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0250"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0251"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0252"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0253"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0258"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0262"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0276"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0277"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0278"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0279"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0280"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0287"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0289"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0290"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0291"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0292"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0293"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0294"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0296"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0297"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0298"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0299"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0300"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0301"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0302"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0303"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0304"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0305"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0306"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0313"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0314"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0315"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0316"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0320"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0333"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0334"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0335"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0336"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0340"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0346"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0347"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0355"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0356"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0357"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0364"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0365"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0366"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0370"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0371"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0372"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0374"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0376"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0377"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0378"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0379"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0380"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0381"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0388"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0389"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0393"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0394"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0395"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0403"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0404"
+              },
+              {
+                "name": "cwe",
+                "value": "22"
+              },
+              {
+                "name": "cwe",
+                "value": "79"
+              },
+              {
+                "name": "cwe",
+                "value": "94"
+              },
+              {
+                "name": "cwe",
+                "value": "200"
+              },
+              {
+                "name": "cwe",
+                "value": "209"
+              },
+              {
+                "name": "cwe",
+                "value": "212"
+              },
+              {
+                "name": "cwe",
+                "value": "284"
+              },
+              {
+                "name": "cwe",
+                "value": "306"
+              },
+              {
+                "name": "cwe",
+                "value": "312"
+              },
+              {
+                "name": "cwe",
+                "value": "313"
+              },
+              {
+                "name": "cwe",
+                "value": "359"
+              },
+              {
+                "name": "cwe",
+                "value": "497"
+              },
+              {
+                "name": "cwe",
+                "value": "532"
+              },
+              {
+                "name": "cwe",
+                "value": "668"
+              },
+              {
+                "name": "cwe",
+                "value": "669"
+              },
+              {
+                "name": "cwe",
+                "value": "732"
+              },
+              {
+                "name": "cwe",
+                "value": "749"
+              },
+              {
+                "name": "cwe",
+                "value": "829"
+              },
+              {
+                "name": "cwe",
+                "value": "862"
+              },
+              {
+                "name": "cwe",
+                "value": "863"
+              },
+              {
+                "name": "cwe",
+                "value": "917"
+              },
+              {
+                "name": "cwe",
+                "value": "921"
+              },
+              {
+                "name": "cwe",
+                "value": "922"
+              },
+              {
+                "name": "cwe",
+                "value": "923"
+              },
+              {
+                "name": "cwe",
+                "value": "926"
+              },
+              {
+                "name": "cwe",
+                "value": "927"
+              },
+              {
+                "name": "cwe",
+                "value": "939"
+              },
+              {
+                "name": "cwe",
+                "value": "940"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "masvs-crypto",
+        "title": "MASVS-CRYPTO — Cryptography",
+        "props": [
+          {
+            "name": "masvs-group",
+            "value": "MASVS-CRYPTO"
+          },
+          {
+            "name": "category",
+            "value": "OWASP MASVS — Cryptography"
+          }
+        ],
+        "controls": [
+          {
+            "id": "masvs-crypto-1",
+            "title": "The app employs current strong cryptography and uses it according to industry best practices.",
+            "parts": [
+              {
+                "id": "masvs-crypto-1-req",
+                "name": "statement",
+                "prose": "Cryptography plays an especially important role in securing the user's data - even more so in a mobile environment, where attackers having physical access to the user's device is a likely scenario. This control covers general cryptography best practices, which are typically defined in external standards."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-CRYPTO-1"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "7"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "15"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0007"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0008"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0009"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0010"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0011"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0012"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0047"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0204"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0205"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0210"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0211"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0221"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0232"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0307"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0308"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0309"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0310"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0311"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0312"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0317"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0349"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0350"
+              },
+              {
+                "name": "cwe",
+                "value": "208"
+              },
+              {
+                "name": "cwe",
+                "value": "287"
+              },
+              {
+                "name": "cwe",
+                "value": "295"
+              },
+              {
+                "name": "cwe",
+                "value": "323"
+              },
+              {
+                "name": "cwe",
+                "value": "325"
+              },
+              {
+                "name": "cwe",
+                "value": "326"
+              },
+              {
+                "name": "cwe",
+                "value": "327"
+              },
+              {
+                "name": "cwe",
+                "value": "328"
+              },
+              {
+                "name": "cwe",
+                "value": "329"
+              },
+              {
+                "name": "cwe",
+                "value": "330"
+              },
+              {
+                "name": "cwe",
+                "value": "332"
+              },
+              {
+                "name": "cwe",
+                "value": "337"
+              },
+              {
+                "name": "cwe",
+                "value": "338"
+              },
+              {
+                "name": "cwe",
+                "value": "347"
+              },
+              {
+                "name": "cwe",
+                "value": "354"
+              },
+              {
+                "name": "cwe",
+                "value": "780"
+              },
+              {
+                "name": "cwe",
+                "value": "807"
+              },
+              {
+                "name": "cwe",
+                "value": "1240"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          },
+          {
+            "id": "masvs-crypto-2",
+            "title": "The app performs key management according to industry best practices.",
+            "parts": [
+              {
+                "id": "masvs-crypto-2-req",
+                "name": "statement",
+                "prose": "Even the strongest cryptography would be compromised by poor key management. This control covers the management of cryptographic keys throughout their lifecycle, including key generation, storage and protection."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-CRYPTO-2"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "13"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "38"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0001"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0003"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0007"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0009"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0010"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0013"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0014"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0015"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0016"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0017"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0020"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0022"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0046"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0207"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0208"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0209"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0210"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0212"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0213"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0214"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0221"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0232"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0246"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0247"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0248"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0249"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0266"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0267"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0270"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0271"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0287"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0299"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0300"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0301"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0302"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0304"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0305"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0306"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0307"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0308"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0309"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0310"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0312"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0317"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0320"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0327"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0328"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0329"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0330"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0350"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0388"
+              },
+              {
+                "name": "cwe",
+                "value": "200"
+              },
+              {
+                "name": "cwe",
+                "value": "208"
+              },
+              {
+                "name": "cwe",
+                "value": "284"
+              },
+              {
+                "name": "cwe",
+                "value": "285"
+              },
+              {
+                "name": "cwe",
+                "value": "287"
+              },
+              {
+                "name": "cwe",
+                "value": "306"
+              },
+              {
+                "name": "cwe",
+                "value": "312"
+              },
+              {
+                "name": "cwe",
+                "value": "313"
+              },
+              {
+                "name": "cwe",
+                "value": "318"
+              },
+              {
+                "name": "cwe",
+                "value": "319"
+              },
+              {
+                "name": "cwe",
+                "value": "321"
+              },
+              {
+                "name": "cwe",
+                "value": "323"
+              },
+              {
+                "name": "cwe",
+                "value": "324"
+              },
+              {
+                "name": "cwe",
+                "value": "325"
+              },
+              {
+                "name": "cwe",
+                "value": "326"
+              },
+              {
+                "name": "cwe",
+                "value": "327"
+              },
+              {
+                "name": "cwe",
+                "value": "329"
+              },
+              {
+                "name": "cwe",
+                "value": "330"
+              },
+              {
+                "name": "cwe",
+                "value": "331"
+              },
+              {
+                "name": "cwe",
+                "value": "337"
+              },
+              {
+                "name": "cwe",
+                "value": "338"
+              },
+              {
+                "name": "cwe",
+                "value": "354"
+              },
+              {
+                "name": "cwe",
+                "value": "477"
+              },
+              {
+                "name": "cwe",
+                "value": "522"
+              },
+              {
+                "name": "cwe",
+                "value": "602"
+              },
+              {
+                "name": "cwe",
+                "value": "603"
+              },
+              {
+                "name": "cwe",
+                "value": "732"
+              },
+              {
+                "name": "cwe",
+                "value": "759"
+              },
+              {
+                "name": "cwe",
+                "value": "760"
+              },
+              {
+                "name": "cwe",
+                "value": "780"
+              },
+              {
+                "name": "cwe",
+                "value": "807"
+              },
+              {
+                "name": "cwe",
+                "value": "863"
+              },
+              {
+                "name": "cwe",
+                "value": "916"
+              },
+              {
+                "name": "cwe",
+                "value": "922"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "masvs-auth",
+        "title": "MASVS-AUTH — Authentication and Authorization",
+        "props": [
+          {
+            "name": "masvs-group",
+            "value": "MASVS-AUTH"
+          },
+          {
+            "name": "category",
+            "value": "OWASP MASVS — Authentication and Authorization"
+          }
+        ],
+        "controls": [
+          {
+            "id": "masvs-auth-1",
+            "title": "The app uses secure authentication and authorization protocols and follows the relevant best practices.",
+            "parts": [
+              {
+                "id": "masvs-auth-1-req",
+                "name": "statement",
+                "prose": "Most apps connecting to a remote endpoint require user authentication and also enforce some kind of authorization. While the enforcement of these mechanisms must be on the remote endpoint, the apps also have to ensure that it follows all the relevant best practices to ensure a secure use of the involved protocols."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-AUTH-1"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "3"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "6"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0018"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0019"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0047"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0355"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0356"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0357"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0364"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0365"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0366"
+              },
+              {
+                "name": "cwe",
+                "value": "287"
+              },
+              {
+                "name": "cwe",
+                "value": "306"
+              },
+              {
+                "name": "cwe",
+                "value": "326"
+              },
+              {
+                "name": "cwe",
+                "value": "327"
+              },
+              {
+                "name": "cwe",
+                "value": "522"
+              },
+              {
+                "name": "cwe",
+                "value": "749"
+              },
+              {
+                "name": "cwe",
+                "value": "862"
+              },
+              {
+                "name": "cwe",
+                "value": "863"
+              },
+              {
+                "name": "cwe",
+                "value": "923"
+              },
+              {
+                "name": "cwe",
+                "value": "926"
+              },
+              {
+                "name": "cwe",
+                "value": "939"
+              },
+              {
+                "name": "cwe",
+                "value": "940"
+              },
+              {
+                "name": "cwe",
+                "value": "1240"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          },
+          {
+            "id": "masvs-auth-2",
+            "title": "The app performs local authentication securely according to the platform best practices.",
+            "parts": [
+              {
+                "id": "masvs-auth-2-req",
+                "name": "statement",
+                "prose": "Many apps allow users to authenticate via biometrics or a local PIN code. These authentication mechanisms need to be correctly implemented. Additionally, some apps might not have a remote endpoint, and rely fully on local app authentication."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-AUTH-2"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "4"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "11"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0016"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0020"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0021"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0022"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0266"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0267"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0268"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0269"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0270"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0271"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0326"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0327"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0328"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0329"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0330"
+              },
+              {
+                "name": "cwe",
+                "value": "284"
+              },
+              {
+                "name": "cwe",
+                "value": "285"
+              },
+              {
+                "name": "cwe",
+                "value": "287"
+              },
+              {
+                "name": "cwe",
+                "value": "288"
+              },
+              {
+                "name": "cwe",
+                "value": "306"
+              },
+              {
+                "name": "cwe",
+                "value": "312"
+              },
+              {
+                "name": "cwe",
+                "value": "319"
+              },
+              {
+                "name": "cwe",
+                "value": "326"
+              },
+              {
+                "name": "cwe",
+                "value": "522"
+              },
+              {
+                "name": "cwe",
+                "value": "602"
+              },
+              {
+                "name": "cwe",
+                "value": "603"
+              },
+              {
+                "name": "cwe",
+                "value": "863"
+              },
+              {
+                "name": "cwe",
+                "value": "922"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          },
+          {
+            "id": "masvs-auth-3",
+            "title": "The app secures sensitive operations with additional authentication.",
+            "parts": [
+              {
+                "id": "masvs-auth-3-req",
+                "name": "statement",
+                "prose": "Some additional form of authentication is often desirable for sensitive actions inside the app. This can be done in different ways (biometric, pin, MFA code generator, email, deep links, etc) and they all need to be implemented securely."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-AUTH-3"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "5"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "0"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0016"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0019"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0023"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0024"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0025"
+              },
+              {
+                "name": "cwe",
+                "value": "284"
+              },
+              {
+                "name": "cwe",
+                "value": "285"
+              },
+              {
+                "name": "cwe",
+                "value": "287"
+              },
+              {
+                "name": "cwe",
+                "value": "306"
+              },
+              {
+                "name": "cwe",
+                "value": "451"
+              },
+              {
+                "name": "cwe",
+                "value": "522"
+              },
+              {
+                "name": "cwe",
+                "value": "613"
+              },
+              {
+                "name": "cwe",
+                "value": "778"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "masvs-network",
+        "title": "MASVS-NETWORK — Network Communication",
+        "props": [
+          {
+            "name": "masvs-group",
+            "value": "MASVS-NETWORK"
+          },
+          {
+            "name": "category",
+            "value": "OWASP MASVS — Network Communication"
+          }
+        ],
+        "controls": [
+          {
+            "id": "masvs-network-1",
+            "title": "The app secures all network traffic according to the current best practices.",
+            "parts": [
+              {
+                "id": "masvs-network-1-req",
+                "name": "statement",
+                "prose": "Ensuring data privacy and integrity of any data in transit is critical for any app that communicates over the network. This is typically done by encrypting data and authenticating the remote endpoint, as TLS does. However, there are many ways for a developer to disable the platform secure defaults, or bypass them completely by using low-level APIs or third-party libraries. This control ensures that the app is in fact setting up secure connections in any situation."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-NETWORK-1"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "4"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "25"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0026"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0027"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0047"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0062"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0217"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0218"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0233"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0234"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0235"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0236"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0237"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0238"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0239"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0282"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0283"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0284"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0285"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0286"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0295"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0321"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0322"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0323"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0342"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0343"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0344"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0345"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0348"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0396"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0397"
+              },
+              {
+                "name": "cwe",
+                "value": "287"
+              },
+              {
+                "name": "cwe",
+                "value": "295"
+              },
+              {
+                "name": "cwe",
+                "value": "297"
+              },
+              {
+                "name": "cwe",
+                "value": "319"
+              },
+              {
+                "name": "cwe",
+                "value": "326"
+              },
+              {
+                "name": "cwe",
+                "value": "327"
+              },
+              {
+                "name": "cwe",
+                "value": "1240"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              },
+              {
+                "name": "profile",
+                "value": "R"
+              }
+            ]
+          },
+          {
+            "id": "masvs-network-2",
+            "title": "The app performs identity pinning for all remote endpoints under the developer's control.",
+            "parts": [
+              {
+                "id": "masvs-network-2-req",
+                "name": "statement",
+                "prose": "Instead of trusting all the default root CAs of the framework or device, this control will make sure that only very specific CAs are trusted. This practice is typically called certificate pinning or public key pinning."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-NETWORK-2"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "1"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "4"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0028"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0242"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0243"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0244"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0385"
+              },
+              {
+                "name": "cwe",
+                "value": "295"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "masvs-platform",
+        "title": "MASVS-PLATFORM — Platform Interaction",
+        "props": [
+          {
+            "name": "masvs-group",
+            "value": "MASVS-PLATFORM"
+          },
+          {
+            "name": "category",
+            "value": "OWASP MASVS — Platform Interaction"
+          }
+        ],
+        "controls": [
+          {
+            "id": "masvs-platform-1",
+            "title": "The app uses IPC mechanisms securely.",
+            "parts": [
+              {
+                "id": "masvs-platform-1-req",
+                "name": "statement",
+                "prose": "Apps typically use platform provided IPC mechanisms to intentionally expose data or functionality. Both installed apps and the user are able to interact with the app in many different ways. This control ensures that all interactions involving IPC mechanisms happen securely."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-PLATFORM-1"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "5"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "15"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0018"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0029"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0030"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0031"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0032"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0355"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0356"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0357"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0364"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0365"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0366"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0370"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0371"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0372"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0374"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0381"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0389"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0393"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0394"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0395"
+              },
+              {
+                "name": "cwe",
+                "value": "200"
+              },
+              {
+                "name": "cwe",
+                "value": "306"
+              },
+              {
+                "name": "cwe",
+                "value": "668"
+              },
+              {
+                "name": "cwe",
+                "value": "749"
+              },
+              {
+                "name": "cwe",
+                "value": "829"
+              },
+              {
+                "name": "cwe",
+                "value": "862"
+              },
+              {
+                "name": "cwe",
+                "value": "863"
+              },
+              {
+                "name": "cwe",
+                "value": "917"
+              },
+              {
+                "name": "cwe",
+                "value": "923"
+              },
+              {
+                "name": "cwe",
+                "value": "926"
+              },
+              {
+                "name": "cwe",
+                "value": "927"
+              },
+              {
+                "name": "cwe",
+                "value": "939"
+              },
+              {
+                "name": "cwe",
+                "value": "940"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          },
+          {
+            "id": "masvs-platform-2",
+            "title": "The app uses WebViews securely.",
+            "parts": [
+              {
+                "id": "masvs-platform-2-req",
+                "name": "statement",
+                "prose": "WebViews are typically used by apps that have a need for increased control over the UI. This control ensures that WebViews are configured securely to prevent sensitive data leakage as well as sensitive functionality exposure (e.g. via JavaScript bridges to native code)."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-PLATFORM-2"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "4"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "21"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0033"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0034"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0035"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0063"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0226"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0227"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0250"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0251"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0252"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0253"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0261"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0331"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0332"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0333"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0334"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0335"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0336"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0376"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0377"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0378"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0379"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0380"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0398"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0399"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0400"
+              },
+              {
+                "name": "cwe",
+                "value": "22"
+              },
+              {
+                "name": "cwe",
+                "value": "79"
+              },
+              {
+                "name": "cwe",
+                "value": "94"
+              },
+              {
+                "name": "cwe",
+                "value": "200"
+              },
+              {
+                "name": "cwe",
+                "value": "489"
+              },
+              {
+                "name": "cwe",
+                "value": "601"
+              },
+              {
+                "name": "cwe",
+                "value": "669"
+              },
+              {
+                "name": "cwe",
+                "value": "749"
+              },
+              {
+                "name": "cwe",
+                "value": "829"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              },
+              {
+                "name": "profile",
+                "value": "R"
+              }
+            ]
+          },
+          {
+            "id": "masvs-platform-3",
+            "title": "The app uses the user interface securely.",
+            "parts": [
+              {
+                "id": "masvs-platform-3-req",
+                "name": "statement",
+                "prose": "Sensitive data has to be displayed in the UI in many situations (e.g. passwords, credit card details, OTP codes in notifications). This control ensures that this data doesn't end up being unintentionally leaked due to platform mechanisms such as auto-generated screenshots or accidentally disclosed via e.g. shoulder surfing or sharing the device with another person."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-PLATFORM-3"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "6"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "21"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0023"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0036"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0037"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0038"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0039"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0040"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0258"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0276"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0277"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0278"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0279"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0280"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0289"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0290"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0291"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0292"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0293"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0294"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0313"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0314"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0315"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0316"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0340"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0346"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0347"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0403"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0404"
+              },
+              {
+                "name": "cwe",
+                "value": "200"
+              },
+              {
+                "name": "cwe",
+                "value": "306"
+              },
+              {
+                "name": "cwe",
+                "value": "359"
+              },
+              {
+                "name": "cwe",
+                "value": "1021"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "masvs-code",
+        "title": "MASVS-CODE — Code Quality",
+        "props": [
+          {
+            "name": "masvs-group",
+            "value": "MASVS-CODE"
+          },
+          {
+            "name": "category",
+            "value": "OWASP MASVS — Code Quality"
+          }
+        ],
+        "controls": [
+          {
+            "id": "masvs-code-1",
+            "title": "The app requires an up-to-date platform version.",
+            "parts": [
+              {
+                "id": "masvs-code-1-req",
+                "name": "statement",
+                "prose": "Every release of the mobile OS includes security patches and new security features. By supporting older versions, apps stay vulnerable to well-known threats. This control ensures that the app is running on an up-to-date platform version so that users have the latest security protections."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-CODE-1"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "3"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "1"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0039"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0041"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0042"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0245"
+              },
+              {
+                "name": "cwe",
+                "value": "451"
+              },
+              {
+                "name": "cwe",
+                "value": "693"
+              },
+              {
+                "name": "cwe",
+                "value": "1021"
+              },
+              {
+                "name": "cwe",
+                "value": "1104"
+              },
+              {
+                "name": "cwe",
+                "value": "1357"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          },
+          {
+            "id": "masvs-code-2",
+            "title": "The app has a mechanism for enforcing app updates.",
+            "parts": [
+              {
+                "id": "masvs-code-2-req",
+                "name": "statement",
+                "prose": "Sometimes critical vulnerabilities are discovered in the app when it is already in production. This control ensures that there is a mechanism to force the users to update the app before they can continue using it."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-CODE-2"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "1"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "4"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0043"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0382"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0383"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0384"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0392"
+              },
+              {
+                "name": "cwe",
+                "value": "602"
+              },
+              {
+                "name": "cwe",
+                "value": "693"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          },
+          {
+            "id": "masvs-code-3",
+            "title": "The app only uses software components without known vulnerabilities.",
+            "parts": [
+              {
+                "id": "masvs-code-3-req",
+                "name": "statement",
+                "prose": "To be truly secure, a full whitebox assessment should have been performed on all app components. However, as it usually happens with e.g. for third-party components this is not always feasible and not typically part of a penetration test. This control covers \"low-hanging fruit\" cases, such as those that can be detected just by scanning libraries for known vulnerabilities."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-CODE-3"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "5"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "9"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0044"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0045"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0046"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0047"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0048"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0222"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0223"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0228"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0229"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0230"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0272"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0273"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0274"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0275"
+              },
+              {
+                "name": "cwe",
+                "value": "287"
+              },
+              {
+                "name": "cwe",
+                "value": "326"
+              },
+              {
+                "name": "cwe",
+                "value": "327"
+              },
+              {
+                "name": "cwe",
+                "value": "477"
+              },
+              {
+                "name": "cwe",
+                "value": "506"
+              },
+              {
+                "name": "cwe",
+                "value": "507"
+              },
+              {
+                "name": "cwe",
+                "value": "511"
+              },
+              {
+                "name": "cwe",
+                "value": "522"
+              },
+              {
+                "name": "cwe",
+                "value": "1240"
+              },
+              {
+                "name": "cwe",
+                "value": "1357"
+              },
+              {
+                "name": "cwe",
+                "value": "1395"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              }
+            ]
+          },
+          {
+            "id": "masvs-code-4",
+            "title": "The app validates and sanitizes all untrusted inputs.",
+            "parts": [
+              {
+                "id": "masvs-code-4-req",
+                "name": "statement",
+                "prose": "Apps have many data entry points including the UI, IPC, the network, the file system, etc. This incoming data might have been inadvertently modified by untrusted actors and may lead to bypass of critical security checks as well as classical injection attacks such as SQL injection, XSS or insecure deserialization. This control ensures that this data is treated as untrusted input and is properly verified and sanitized before it's used."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-CODE-4"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "7"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "34"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0029"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0034"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0035"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0045"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0049"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0050"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0057"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0222"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0223"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0228"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0229"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0230"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0250"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0251"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0252"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0253"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0331"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0332"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0333"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0334"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0335"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0336"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0337"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0338"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0339"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0370"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0371"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0375"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0376"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0377"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0378"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0379"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0380"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0386"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0387"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0393"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0394"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0395"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0398"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0399"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0400"
+              },
+              {
+                "name": "cwe",
+                "value": "20"
+              },
+              {
+                "name": "cwe",
+                "value": "22"
+              },
+              {
+                "name": "cwe",
+                "value": "73"
+              },
+              {
+                "name": "cwe",
+                "value": "79"
+              },
+              {
+                "name": "cwe",
+                "value": "89"
+              },
+              {
+                "name": "cwe",
+                "value": "116"
+              },
+              {
+                "name": "cwe",
+                "value": "200"
+              },
+              {
+                "name": "cwe",
+                "value": "345"
+              },
+              {
+                "name": "cwe",
+                "value": "348"
+              },
+              {
+                "name": "cwe",
+                "value": "349"
+              },
+              {
+                "name": "cwe",
+                "value": "471"
+              },
+              {
+                "name": "cwe",
+                "value": "494"
+              },
+              {
+                "name": "cwe",
+                "value": "502"
+              },
+              {
+                "name": "cwe",
+                "value": "601"
+              },
+              {
+                "name": "cwe",
+                "value": "611"
+              },
+              {
+                "name": "cwe",
+                "value": "669"
+              },
+              {
+                "name": "cwe",
+                "value": "829"
+              },
+              {
+                "name": "cwe",
+                "value": "917"
+              },
+              {
+                "name": "cwe",
+                "value": "924"
+              },
+              {
+                "name": "cwe",
+                "value": "939"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "L1"
+              },
+              {
+                "name": "profile",
+                "value": "L2"
+              },
+              {
+                "name": "profile",
+                "value": "R"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "masvs-resilience",
+        "title": "MASVS-RESILIENCE — Resilience Against Reverse Engineering and Tampering",
+        "props": [
+          {
+            "name": "masvs-group",
+            "value": "MASVS-RESILIENCE"
+          },
+          {
+            "name": "category",
+            "value": "OWASP MASVS — Resilience Against Reverse Engineering and Tampering"
+          }
+        ],
+        "controls": [
+          {
+            "id": "masvs-resilience-1",
+            "title": "The app validates the integrity of the platform.",
+            "parts": [
+              {
+                "id": "masvs-resilience-1-req",
+                "name": "statement",
+                "prose": "Running on a platform that has been tampered with can be very dangerous for apps, as this may disable certain security features, putting the data of the app at risk. Trusting the platform is essential for many of the MASVS controls relying on the platform being secure (e.g. secure storage, biometrics, sandboxing, etc.). This control tries to validate that the OS has not been compromised and its security features can thus be trusted."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-RESILIENCE-1"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "4"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "6"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0051"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0052"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0053"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0054"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0240"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0241"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0324"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0325"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0351"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0367"
+              },
+              {
+                "name": "cwe",
+                "value": "693"
+              },
+              {
+                "name": "cwe",
+                "value": "1326"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "R"
+              }
+            ]
+          },
+          {
+            "id": "masvs-resilience-2",
+            "title": "The app implements anti-tampering mechanisms.",
+            "parts": [
+              {
+                "id": "masvs-resilience-2-req",
+                "name": "statement",
+                "prose": "Apps run on a user-controlled device, and without proper protections it's relatively easy to run a modified version locally (e.g. to cheat in a game, or enable premium features without paying), or upload a backdoored version of it to third-party app stores. This control tries to ensure the integrity of the app's intended functionality by preventing modifications to the original code and resources."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-RESILIENCE-2"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "4"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "7"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0055"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0056"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0057"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0058"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0220"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0224"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0225"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0338"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0341"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0354"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0387"
+              },
+              {
+                "name": "cwe",
+                "value": "347"
+              },
+              {
+                "name": "cwe",
+                "value": "471"
+              },
+              {
+                "name": "cwe",
+                "value": "693"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "R"
+              }
+            ]
+          },
+          {
+            "id": "masvs-resilience-3",
+            "title": "The app implements anti-static analysis mechanisms.",
+            "parts": [
+              {
+                "id": "masvs-resilience-3-req",
+                "name": "statement",
+                "prose": "Understanding the internals of an app is typically the first step towards tampering with it (either dynamically, or statically). This control tries to impede comprehension by making it as difficult as possible to figure out how an app works using static analysis."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-RESILIENCE-3"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "4"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "10"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0059"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0060"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0061"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0062"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0219"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0263"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0264"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0265"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0288"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0358"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0359"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0368"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0369"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0391"
+              },
+              {
+                "name": "cwe",
+                "value": "319"
+              },
+              {
+                "name": "cwe",
+                "value": "489"
+              },
+              {
+                "name": "cwe",
+                "value": "497"
+              },
+              {
+                "name": "cwe",
+                "value": "540"
+              },
+              {
+                "name": "cwe",
+                "value": "693"
+              },
+              {
+                "name": "cwe",
+                "value": "912"
+              },
+              {
+                "name": "cwe",
+                "value": "1295"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "R"
+              }
+            ]
+          },
+          {
+            "id": "masvs-resilience-4",
+            "title": "The app implements anti-dynamic analysis techniques.",
+            "parts": [
+              {
+                "id": "masvs-resilience-4-req",
+                "name": "statement",
+                "prose": "Sometimes pure static analysis is very difficult and time consuming so it typically goes hand in hand with dynamic analysis. Observing and manipulating an app during runtime makes it much easier to decipher its behavior. This control aims to make it as difficult as possible to perform dynamic analysis, as well as prevent dynamic instrumentation which could allow an attacker to modify the code at runtime."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-RESILIENCE-4"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "5"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "13"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0051"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0053"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0063"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0064"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0065"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0226"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0227"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0240"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0241"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0261"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0324"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0325"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0351"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0352"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0353"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0367"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0401"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0402"
+              },
+              {
+                "name": "cwe",
+                "value": "489"
+              },
+              {
+                "name": "cwe",
+                "value": "1326"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "R"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "masvs-privacy",
+        "title": "MASVS-PRIVACY — Privacy",
+        "props": [
+          {
+            "name": "masvs-group",
+            "value": "MASVS-PRIVACY"
+          },
+          {
+            "name": "category",
+            "value": "OWASP MASVS — Privacy"
+          }
+        ],
+        "controls": [
+          {
+            "id": "masvs-privacy-1",
+            "title": "The app minimizes access to sensitive data and resources.",
+            "parts": [
+              {
+                "id": "masvs-privacy-1-req",
+                "name": "statement",
+                "prose": "Apps should only request access to the data they absolutely need for their functionality and always with informed consent from the user. This control ensures that apps practice data minimization and restricts access control, reducing the potential impact of data breaches or leaks.\n\nFurthermore, apps should share data with third parties only when necessary, and this should include enforcing that third-party SDKs operate based on user consent, not by default or without it. Apps should prevent third-party SDKs from ignoring consent signals or from collecting data before consent is confirmed.\n\nAdditionally, apps should be aware of the 'supply chain' of SDKs they incorporate, ensuring that no data is unnecessarily passed down their chain of dependencies. This end-to-end responsibility for data aligns with recent SBOM regulatory requirements, making apps more accountable for their data practices."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-PRIVACY-1"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "2"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "12"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0066"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0073"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0206"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0254"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0255"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0256"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0257"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0318"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0319"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0360"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0361"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0362"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0363"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0390"
+              },
+              {
+                "name": "cwe",
+                "value": "250"
+              },
+              {
+                "name": "cwe",
+                "value": "359"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "P"
+              }
+            ]
+          },
+          {
+            "id": "masvs-privacy-2",
+            "title": "The app prevents identification of the user.",
+            "parts": [
+              {
+                "id": "masvs-privacy-2-req",
+                "name": "statement",
+                "prose": "Protecting user identity is crucial. This control emphasizes the use of unlinkability techniques like data abstraction, anonymization and pseudonymization to prevent user identification and tracking.\n\nAnother key aspect addressed by this control is to establish technical barriers when employing complex 'fingerprint-like' signals (e.g. device IDs, IP addresses, behavioral patterns) for specific purposes. For instance, a fingerprint used for fraud detection should be isolated and not repurposed for audience measurement in an analytics SDK. This ensures that each data stream serves its intended function without risking user privacy."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-PRIVACY-2"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "5"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "0"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0067"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0068"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0069"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0070"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0071"
+              },
+              {
+                "name": "cwe",
+                "value": "359"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "P"
+              }
+            ]
+          },
+          {
+            "id": "masvs-privacy-3",
+            "title": "The app is transparent about data collection and usage.",
+            "parts": [
+              {
+                "id": "masvs-privacy-3-req",
+                "name": "statement",
+                "prose": "Users have the right to know how their data is being used. This control ensures that apps provide clear information about data collection, storage, and sharing practices, including any behavior a user wouldn't reasonably expect, such as background data collection. Apps should also adhere to platform guidelines on data declarations."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-PRIVACY-3"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "4"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "4"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0072"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0073"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0074"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0075"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0206"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0281"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0318"
+              },
+              {
+                "name": "mastg-test",
+                "value": "MASTG-TEST-0319"
+              },
+              {
+                "name": "cwe",
+                "value": "359"
+              },
+              {
+                "name": "cwe",
+                "value": "494"
+              },
+              {
+                "name": "cwe",
+                "value": "1357"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "P"
+              }
+            ]
+          },
+          {
+            "id": "masvs-privacy-4",
+            "title": "The app offers user control over their data.",
+            "parts": [
+              {
+                "id": "masvs-privacy-4-req",
+                "name": "statement",
+                "prose": "Users should have control over their data. This control ensures that apps provide mechanisms for users to manage, delete, and modify their data, and change privacy settings as needed (e.g. to revoke consent). Additionally, apps should re-prompt for consent and update their transparency disclosures when they require more data than initially specified."
+              }
+            ],
+            "props": [
+              {
+                "name": "status",
+                "value": "unofficial"
+              },
+              {
+                "name": "maintainer",
+                "value": "analyst-maintained"
+              },
+              {
+                "name": "category",
+                "value": "OWASP MASVS — mobile application security verification"
+              },
+              {
+                "name": "masvs-control",
+                "value": "MASVS-PRIVACY-4"
+              },
+              {
+                "name": "edition",
+                "value": "MASVS v2.1.0 / MASWE v1.0.0 / MASTG v2"
+              },
+              {
+                "name": "licence",
+                "value": "CC BY-SA 4.0 (OWASP); derivative rendering ships share-alike, not CC0"
+              },
+              {
+                "name": "maswe-count",
+                "value": "3"
+              },
+              {
+                "name": "mastg-test-count",
+                "value": "0"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0076"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0077"
+              },
+              {
+                "name": "maswe",
+                "value": "MASWE-0078"
+              },
+              {
+                "name": "cwe",
+                "value": "200"
+              },
+              {
+                "name": "cwe",
+                "value": "285"
+              },
+              {
+                "name": "cwe",
+                "value": "358"
+              },
+              {
+                "name": "cwe",
+                "value": "359"
+              },
+              {
+                "name": "platform",
+                "value": "android"
+              },
+              {
+                "name": "platform",
+                "value": "ios"
+              },
+              {
+                "name": "profile",
+                "value": "P"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "689f4286-0a3a-4f18-8814-d40afdcb1db1",
+          "title": "OWASP MASVS v2.1.0 cdx.json + OWASP_MASWE v1.0.0 yaml + MASTG v2 test front-matter (checksum-pinned)",
+          "rlinks": [
+            {
+              "href": "https://github.com/OWASP/masvs/releases/download/v2.1.0/OWASP_MASVS.cdx.json",
+              "media-type": "application/json"
+            },
+            {
+              "href": "https://github.com/OWASP/maswe/releases/download/v1.0.0/OWASP_MASWE.yaml",
+              "media-type": "application/yaml"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
