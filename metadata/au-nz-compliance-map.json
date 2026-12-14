@@ -71,6 +71,12 @@
           "relationship": "contributes-to",
           "coverage": "mobile-app security testing layer (20/24 anchored)",
           "notes": "MASVS→ISM crosswalk (data/masvs_ism_crosswalk.py), machine-verified vs official ISM; contributes-to / not satisfies."
+        },
+        {
+          "catalogId": "shield-ai",
+          "relationship": "contributes-to",
+          "coverage": "agentic-AI security framework (71 controls, 101 ISM ids cited)",
+          "notes": "SHIELD-AI agentic-AI framework catalogue (oscal/shield-ai.catalog.oscal.json); every ism prop machine-verified vs official ISM; contributes-to / not satisfies. Author-owned, CC0 by author's choice."
         }
       ],
       "regulatoryBody": "Australian Cyber Security Centre (ACSC)",
