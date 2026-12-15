@@ -67,6 +67,12 @@
           "notes": "AWS Well-Architected Framework (oscal/aws-well-architected.catalog.oscal.json, MIT-0 vendor mapping). Review-and-improvement framework, not a compliance obligation; contributes-to ISM at most, never satisfies. No ISM ids cited — every control honestly no-anchor."
         },
         {
+          "catalogId": "cloud-hardening",
+          "relationship": "contributes-to",
+          "coverage": "CIS AWS Foundations v7.1.0 hardening baseline (94 controls across 6 sections, L1/L2 profiles, automated + manual checks)",
+          "notes": "CIS AWS Foundations benchmark rendered as aws-hardening.catalog.oscal.json (Apache-2.0 Prowler source, analyst-maintained render, unofficial). Hardening controls that support ISM cloud-security expectations; contributes-to ISM at most, never satisfies. No ISM ids are machine-cited — the catalogue carries none; an ISM crosswalk would be added only if built and machine-verified (pspf/wstg style)."
+        },
+        {
           "catalogId": "wstg-ism-crosswalk",
           "relationship": "contributes-to",
           "coverage": "web-app security testing layer (116/134 anchored)",
