@@ -1,0 +1,107 @@
+{
+  "profile": {
+    "uuid": "fad781cc-f727-52a9-b85a-e1bf6cdeaeac",
+    "metadata": {
+      "title": "Essential Energy — CIRMP s.8A(2)(a)-(b) vulnerability & patch management (unofficial, engagement-scoped)",
+      "published": "2026-12-15T00:00:00Z",
+      "last-modified": "2026-12-15T00:00:00Z",
+      "version": "2026-12",
+      "oscal-version": "1.2.3",
+      "props": [
+        {
+          "name": "status",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "unofficial"
+        },
+        {
+          "name": "maintainer",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "analyst-maintained"
+        },
+        {
+          "name": "engagement-scope",
+          "ns": "https://cirmp-soci.example/energy/crosswalk",
+          "value": "Client-specific scope for a security assessment of Essential Energy's vulnerability and patch management process and capabilities. Assesses CIRMP s.8A(2)(a)-(b) only: (a) failure to patch or update operating or security systems in a timely manner; (b) failure to replace legacy systems or adequately mitigate risks from redundant, unsupported, obsolete or discontinued components or technology. The FULL CIRMP-S8A control is imported (OSCAL profiles select whole controls); s.8A(2)(c)-(d) (emerging technology) and the s.8A(3) framework-compliance table are declared OUT of scope for this engagement by this prop. Crosswalked AESCSF v2 controls are included as assessment targets for the vulnerability/patch capability."
+        },
+        {
+          "name": "composition",
+          "value": "imports CIRMP-S8A (cyber and information security hazards — enhanced) as the governing obligation, plus the AESCSF v2 vulnerability and patch-management controls selected from the AESCSF<->CIRMP analyst crosswalk; AESCSF controls contribute to the capability, they do not replace the CIRMP obligation"
+        },
+        {
+          "name": "client",
+          "ns": "https://cirmp-soci.example/energy/crosswalk",
+          "value": "Essential Energy (specific engagement)"
+        }
+      ]
+    },
+    "imports": [
+      {
+        "href": "../oscal/cirmp-rules.catalog.oscal.json",
+        "include-controls": [
+          {
+            "with-ids": ["CIRMP-S8A"]
+          }
+        ]
+      },
+      {
+        "href": "../oscal/aescsf-v2.catalog.oscal.json",
+        "include-controls": [
+          {
+            "with-ids": [
+              "threat-1l",
+              "asset-3d",
+              "asset-4e",
+              "asset-1g"
+            ]
+          }
+        ]
+      }
+    ],
+    "modify": {
+      "alters": [
+        {
+          "control-id": "CIRMP-S8A",
+          "adds": [
+            {
+              "position": "before",
+              "props": [
+                {
+                  "name": "aescsf-contributes-to",
+                  "ns": "https://cirmp-soci.example/energy/crosswalk",
+                  "value": "threat-1l,asset-3d,asset-4e,asset-1g"
+                },
+                {
+                  "name": "assessment-scope",
+                  "ns": "https://cirmp-soci.example/energy/crosswalk",
+                  "value": "s.8A(2)(a)-(b) vulnerability & patch management in scope; s.8A(2)(c)-(d) and the s.8A(3) framework-compliance table out of scope for this engagement"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "c8671a72-e2b4-53f0-9e3c-19d8e2f4a3b0",
+          "title": "AESCSF<->CIRMP analyst crosswalk (source)",
+          "rlinks": [
+            {
+              "href": "../oscal/aescsf-cirmp-crosswalk.py"
+            }
+          ]
+        },
+        {
+          "uuid": "7a4f3b1e-2c9d-44a6-9f01-8e715a2b6c34",
+          "title": "CIRMP Rules 2023 catalogue (vendored, source of CIRMP-S8A)",
+          "rlinks": [
+            {
+              "href": "../oscal/cirmp-rules.catalog.oscal.json"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
