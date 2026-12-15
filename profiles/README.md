@@ -14,6 +14,8 @@ adapts them.
 | `energy-sp-2.profile.oscal.json` | **Enhanced** composite (SOCI + CIRMP + AESCSF v2 SP2) — s.4A(1) / SoNS asset | CIRMP enhanced (13) + AESCSF v2 SP2 (275) |
 | `resolved/energy-sp-1.resolved-catalog.oscal.json` | The flat control set **re-exported as a valid OSCAL Catalog** (a resolved profile is canonically a resolved-profile Catalog) | 129 controls / 44 groups |
 | `resolved/energy-sp-2.resolved-catalog.oscal.json` | Same, for the enhanced composite | 288 controls / 53 groups |
+| `essential-energy-vuln-patch.profile.oscal.json` | **Engagement-scoped** profile for a specific assessment of Essential Energy's **vulnerability and patch management** process/capabilities — CIRMP s.8A(2)(a)-(b) only | CIRMP-S8A (in scope: (a)-(b)) + AESCSF v2 vuln/patch (4) |
+| `resolved/essential-energy-vuln-patch.resolved-catalog.oscal.json` | The engagement set flattened into a valid OSCAL Catalog | 5 controls / 2 groups |
 | `e4eit-<domain>.profile.oscal.json` ×8 | ASD Essentials for Enterprise IT — one **official** ASC-shipped domain profile per E4EIT domain | 37/27/37/9/35/35/20/12 actions selected |
 | `resolved/e4eit-<domain>.resolved-catalog.oscal.json` ×8 | The E4EIT domain baselines flattened into OSCAL Catalog form | matches the profile above |
 
@@ -41,6 +43,63 @@ These composite profiles show how that composes on the OSCAL model:
 
 Every AESCSF control id referenced is verified to exist in the vendored
 catalogue by the CI gate (`scripts/validate-profiles.py`).
+
+## The Essential Energy engagement profile
+
+`essential-energy-vuln-patch.profile.oscal.json` and its resolved catalog are
+**client/engagement-specific** — they exist for one security assessment: an
+evaluation of Essential Energy's **vulnerability and patch management process
+and capabilities**. They are intentionally narrower than the supplier composites
+above.
+
+- **Scope is a sub-clause of one obligation.** OSCAL profiles select *whole*
+  controls, and the CIRMP catalogue models s.8A as a single control
+  `CIRMP-S8A`. So the profile imports `CIRMP-S8A` in full and declares the
+  engagement boundary honestly in its `engagement-scope` prop:
+  **s.8A(2)(a)-(b) in scope** (timely patching; legacy / end-of-support
+  replacement or mitigation); **s.8A(2)(c)-(d)** (emerging technology) **and
+  the s.8A(3) framework-compliance table are out of scope** for this effort.
+  The profile does not pretend (a)+(b) is a standalone control; it scopes an
+  existing one.
+- **Crosswalked capability targets.** The second import pulls the four AESCSF
+  v2 vulnerability / change controls the analyst crosswalk maps to CIRMP-S8A —
+  `threat-1l`, `asset-1g`, `asset-3d`, `asset-4e` — as concrete targets for
+  assessing the *capability* behind the obligation.
+- **Status.** Unofficial, analyst-maintained, like the supplier composites;
+  named for a specific engagement (see `client` prop).
+
+## Regenerating the Essential Energy files with oscal-cli
+
+The resolved catalog is produced deterministically by
+`scripts/generate-essential-energy-resolved.py` — re-derive, don't hand-edit:
+
+```bash
+python scripts/generate-essential-energy-resolved.py            # (re)write it
+python scripts/generate-essential-energy-resolved.py --check    # fail if it has drifted
+```
+
+How it works:
+
+1. **Selection + alter (the oscal-cli role).** The generator calls
+   `oscal-cli resolve --profile … --format json` against the profile, which
+   exercises the real resolution engine and returns the selected control set
+   and the alter props to attach to `CIRMP-S8A`. If the `oscal-cli` binary is
+   absent (offline CI), it falls back to the profile's own
+   `imports[].include-controls[].with-ids` + `modify.alters`, which
+   `validate-profiles.py` already proves resolve against the imported
+   catalogues.
+2. **Bodies from source catalogues.** The control content (props, parts, links)
+   is copied *verbatim* from `oscal/cirmp-rules.catalog.oscal.json` and
+   `oscal/aescsf-v2.catalog.oscal.json` — never re-typed, so prose cannot
+   drift.
+3. **Deterministic assembly.** Groups, metadata props, and a fixed date are
+   applied in a declared order, so regeneration is byte-identical.
+
+The raw `oscal-cli resolve` output is **not** used as the final file directly:
+it emits a flat, generic-shaped catalog that drops `class`, `parts[].props` and
+`links`. The generator is the registry-side shaper that turns resolve's (correct)
+selection into the registry's `groups` + props convention. Both `--check` gates
+and the drift guard are wired into `registry-ci.yml`.
 
 ## Provenance / honesty
 
