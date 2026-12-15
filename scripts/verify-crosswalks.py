@@ -125,6 +125,19 @@ def main() -> int:
         if entry.get("no_direct_ism_anchor") and entry.get("ism"):
             problems.append("AWS-CIS: %s both flagged no-anchor and carries ism ids" % aid)
 
+    # --- AESCSF ↔ CIRMP (energy-supplier layer; CIRMP obligations → AESCSF v2 controls) ---
+    # Unlike the ISM crosswalks this maps CIRMP obligations to AESCSF controls
+    # (the s.8(4)/s.8A(3) framework-table relationship made transparent). Both
+    # sides are checked: each crosswalk key must be a real CIRMP obligation, and
+    # each AESCSF id must resolve in the vendored AESCSF v2 catalogue.
+    cirmp = load_module("aescsf_cirmp", os.path.join(REPO_ROOT, "oscal", "aescsf-cirmp-crosswalk.py"))
+    cirmp_ids = catalog_control_ids("oscal/cirmp-rules.catalog.oscal.json")
+    aescsf_ids = catalog_control_ids("oscal/aescsf-v2.catalog.oscal.json")
+    for coid, entry in cirmp.AESCSF_CIRMP_CROSSWALK.items():
+        if coid not in cirmp_ids:
+            problems.append("AESCSF↔CIRMP: %s not in cirmp-rules catalog" % coid)
+    problems += cirmp.verify_crosswalk_against_catalog(aescsf_ids)
+
     # --- SHIELD-AI → ISM (agentic-AI framework; ism props in the OSCAL catalog) ---
     # SHIELD-AI cites both numeric ism-#### and ism-principle-* ids, so the
     # full eligible ISM set (not the numeric-only crosswalk set) is used.
@@ -170,6 +183,9 @@ def main() -> int:
           % (len(masvs.MASVS_ISM_CROSSWALK), m_na, len({i for v in masvs.MASVS_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
     print("  AWS-CIS  -> ISM: %d mapped, %d declared no-anchor, %d ISM controls cited"
           % (len(aws.AWS_ISM_CROSSWALK), x_na, len({i for v in aws.AWS_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
+    print("  AESCSF↔CIRMP -> AESCSF: %d CIRMP obligations mapped to %d AESCSF v2 controls"
+          % (len(cirmp.AESCSF_CIRMP_CROSSWALK),
+             len({i for v in cirmp.AESCSF_CIRMP_CROSSWALK.values() for i in v.get("aescsf", [])})))
     print("  SHIELD-AI -> ISM: %d ism props resolve against the official ISM catalog"
           % len(schema_ism_ids))
     return 0
