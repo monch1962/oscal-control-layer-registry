@@ -200,7 +200,7 @@ REPOSITORY STATUS
 ================================================================================
 
 Initialized:   2026-12-10
-Commits:       84
+Commits:       88
 Catalogs:      45 shipped (see README.md; AU-Cyber-Strategy + Windows-11-workstation + DSPF + ISO-27018 + PTES + OSSTMM + MITRE-CAPEC are indexed-planned / known gaps)
 Size:          ~30MB (incl. vendored OSCAL catalogs and source data)
 License:       CC0 (public domain reference database)
