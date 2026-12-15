@@ -36,6 +36,7 @@ Each control carries its CIS statement (a `statement` part), a **rationale** gui
 
 ### Australia
 - **Regulatory:** not an AU regulation; aligns with ISM / Essential Eight cloud hardening guidance
+- **ISM Crosswalk:** shipped — `data/aws_ism_crosswalk.py` maps all 94 controls onto 52 real ISM controls (machine-verified by `verify-crosswalks.py`); contributes-to ISM, never satisfies
 - **Industry Relevance:** AWS estates across AU government (ISM-hosted-cloud), banking (APRA CPS 234), energy (SOCI/CIRMP + AESCSF), health and retail; the dominant AU public cloud
 - **Compliance Context:** a common cloud-hardening baseline paired with the ISM; useful input to Essential Eight, CIRMP/AESCSF and CSPF mapping for AWS workloads
 
