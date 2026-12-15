@@ -31,6 +31,10 @@
           "name": "client",
           "ns": "https://cirmp-soci.example/energy/crosswalk",
           "value": "Essential Energy (specific engagement)"
+        },
+        {
+          "name": "resolved-from",
+          "value": "essential-energy-vuln-patch"
         }
       ]
     },
@@ -57,6 +61,34 @@
         ]
       }
     ],
+    "merge": {
+      "custom": {
+        "groups": [
+          {
+            "id": "cyber-and-information-security-enhanced",
+            "title": "Cyber and information security (enhanced)",
+            "insert-controls": [
+              {
+                "include-controls": [
+                  { "with-ids": ["CIRMP-S8A"] }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "vulnerability-and-patch-capability",
+            "title": "Vulnerability & patch management capability (AESCSF v2)",
+            "insert-controls": [
+              {
+                "include-controls": [
+                  { "with-ids": ["threat-1l", "asset-1g", "asset-3d", "asset-4e"] }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
     "modify": {
       "alters": [
         {

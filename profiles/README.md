@@ -70,36 +70,42 @@ above.
 
 ## Regenerating the Essential Energy files with oscal-cli
 
-The resolved catalog is produced deterministically by
-`scripts/generate-essential-energy-resolved.py` — re-derive, don't hand-edit:
+The profile carries the full engagement scope, and the resolved catalog is
+produced **directly by `oscal-cli resolve`** — re-derive, don't hand-edit:
 
 ```bash
-python scripts/generate-essential-energy-resolved.py            # (re)write it
-python scripts/generate-essential-energy-resolved.py --check    # fail if it has drifted
+oscal-cli resolve --profile profiles/essential-energy-vuln-patch.profile.oscal.json --format json
 ```
 
-How it works:
+Redirection to the committed file reproduces it byte-for-byte:
 
-1. **Selection + alter (the oscal-cli role).** The generator calls
-   `oscal-cli resolve --profile … --format json` against the profile, which
-   exercises the real resolution engine and returns the selected control set
-   and the alter props to attach to `CIRMP-S8A`. If the `oscal-cli` binary is
-   absent (offline CI), it falls back to the profile's own
-   `imports[].include-controls[].with-ids` + `modify.alters`, which
-   `validate-profiles.py` already proves resolve against the imported
-   catalogues.
-2. **Bodies from source catalogues.** The control content (props, parts, links)
-   is copied *verbatim* from `oscal/cirmp-rules.catalog.oscal.json` and
-   `oscal/aescsf-v2.catalog.oscal.json` — never re-typed, so prose cannot
+```bash
+oscal-cli resolve --profile profiles/essential-energy-vuln-patch.profile.oscal.json \
+  --format json > profiles/resolved/essential-energy-vuln-patch.resolved-catalog.oscal.json
+```
+
+How it works (the oscal-cli resolve engine, not a registry-specific script):
+
+1. **Selection + tailoring (the oscal-cli role).** `oscal-cli resolve` runs the
+   real NIST resolution engine against the profile: it imports the source
+   catalogues, applies the `modify.alters` (which attach
+   `aescsf-contributes-to` + the s.8A(2)(a)-(b) `assessment-scope` props to
+   `CIRMP-S8A`), and — because the profile declares a `merge.custom` — emits
+   the two catalog groups in declared order.
+2. **Bodies from source catalogues.** Control content (props, parts, links,
+   class) is carried verbatim from `oscal/cirmp-rules.catalog.oscal.json` and
+   `oscal/aescsf-v2.catalog.oscal.json` — nothing is re-typed, so prose cannot
    drift.
-3. **Deterministic assembly.** Groups, metadata props, and a fixed date are
-   applied in a declared order, so regeneration is byte-identical.
+3. **Deterministic identity.** The profile's metadata (title, date, registry
+   props including `resolved-from`) is forwarded onto the emitted catalog, and
+   the uuid is profile-derived, so regeneration is byte-identical. The
+   `merge.custom` uses the NIST `insert-controls` form, so the profile also
+   validates against the pinned NIST profile schema.
 
-The raw `oscal-cli resolve` output is **not** used as the final file directly:
-it emits a flat, generic-shaped catalog that drops `class`, `parts[].props` and
-`links`. The generator is the registry-side shaper that turns resolve's (correct)
-selection into the registry's `groups` + props convention. Both `--check` gates
-and the drift guard are wired into `registry-ci.yml`.
+`validate-oscal.py` and `validate-profiles.py` confirm both files satisfy the
+NIST schema. Because the Essential Energy files are engagement/client-specific
+and kept local-only, this regeneration is a documented manual step rather than
+a remote-CI drift gate.
 
 ## Provenance / honesty
 
