@@ -37,7 +37,7 @@ import sys
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(REPO_ROOT, "data", "well-architected", "waf-lens.json")
-OUT = os.path.join(REPO_ROOT, "oscal", "well-architected.catalog.oscal.json")
+OUT = os.path.join(REPO_ROOT, "oscal", "aws-well-architected.catalog.oscal.json")
 SCHEMA_PIN = "https://pages.nist.gov/OSCAL/resources/schemas/#oscal-catalog"
 
 SOURCE_COMMIT = "4278cb3b9993d250eee479e141d3b13988f92a6c"
