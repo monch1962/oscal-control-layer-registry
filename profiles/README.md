@@ -151,5 +151,6 @@ python scripts/validate-profiles.py  # profiles
 
 Both gates are wired into `registry-ci.yml`.
 
-**Status:** shipped — two energy-supplier composite profiles (2026-12).
-**Last Updated:** 2026-12-10
+**Status:** shipped — two energy-supplier composite profiles and one
+engagement-scoped Essential Energy vulnerability & patch profile (2026-12).
+**Last Updated:** 2026-12-15
