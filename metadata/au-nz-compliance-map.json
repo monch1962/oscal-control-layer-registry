@@ -70,7 +70,7 @@
           "catalogId": "cloud-hardening",
           "relationship": "contributes-to",
           "coverage": "CIS AWS Foundations v7.1.0 hardening baseline (94 controls across 6 sections, L1/L2 profiles, automated + manual checks)",
-          "notes": "CIS AWS Foundations benchmark rendered as aws-hardening.catalog.oscal.json (Apache-2.0 Prowler source, analyst-maintained render, unofficial). Hardening controls that support ISM cloud-security expectations; contributes-to ISM at most, never satisfies. No ISM ids are machine-cited — the catalogue carries none; an ISM crosswalk would be added only if built and machine-verified (pspf/wstg style)."
+          "notes": "CIS AWS Foundations benchmark rendered as aws-hardening.catalog.oscal.json (Apache-2.0 Prowler source, analyst-maintained render, unofficial). An analyst AWS-CIS→ISM crosswalk (data/aws_ism_crosswalk.py) is machine-verified by verify-crosswalks.py: 94/94 controls mapped, 52 real ISM controls cited, 3 honestly no-anchor (AWS-internal mechanisms with no ISM counterpart). Contributes-to ISM at most, never satisfies."
         },
         {
           "catalogId": "wstg-ism-crosswalk",

@@ -3,7 +3,7 @@
 against the vendored official ASD ISM OSCAL catalog.
 
 The ISM is the registry's control spine. Crosswalks (APP→ISM, PSPF→ISM,
-WSTG→ISM, MASVS→ISM, AESCSF↔CIRMP) and the SHIELD-AI framework's ism props
+WSTG→ISM, MASVS→ISM, AWS-CIS→ISM, AESCSF↔CIRMP) and the SHIELD-AI framework's ism props
 link external frameworks' controls to real ISM control ids;
 this gate re-checks every referenced id literally exists in the vendored
 official ISM catalog (data/ism-oscal/ISM_catalog.json vendored as
@@ -114,6 +114,17 @@ def main() -> int:
         if entry.get("no_direct_ism_anchor") and entry.get("ism"):
             problems.append("MASVS: %s both flagged no-anchor and carries ism ids" % mid)
 
+    # --- AWS CIS hardening → ISM (cloud hardening layer) ---
+    aws = load_module("aws_ism", os.path.join(REPO_ROOT, "data", "aws_ism_crosswalk.py"))
+    aws_ids = catalog_control_ids("oscal/aws-hardening.catalog.oscal.json")
+    for aid, entry in aws.AWS_ISM_CROSSWALK.items():
+        if aid not in aws_ids:
+            problems.append("AWS-CIS: %s not in aws-hardening catalog" % aid)
+    problems += aws.verify_crosswalk_against_catalog(ism)
+    for aid, entry in aws.AWS_ISM_CROSSWALK.items():
+        if entry.get("no_direct_ism_anchor") and entry.get("ism"):
+            problems.append("AWS-CIS: %s both flagged no-anchor and carries ism ids" % aid)
+
     # --- SHIELD-AI → ISM (agentic-AI framework; ism props in the OSCAL catalog) ---
     # SHIELD-AI cites both numeric ism-#### and ism-principle-* ids, so the
     # full eligible ISM set (not the numeric-only crosswalk set) is used.
@@ -147,15 +158,18 @@ def main() -> int:
     p_an, p_na = split(pspf.PSPF_ISM_CROSSWALK)
     w_an, w_na = split(wstg.WSTG_ISM_CROSSWALK)
     m_an, m_na = split(masvs.MASVS_ISM_CROSSWALK)
+    x_an, x_na = split(aws.AWS_ISM_CROSSWALK)
     print("verify-crosswalks: OK")
-    print("  APP   -> ISM:  %d mapped, %d declared no-anchor, %d ISM controls cited"
+    print("  APP      -> ISM: %d mapped, %d declared no-anchor, %d ISM controls cited"
           % (len(app.APP_ISM_CROSSWALK), a_na, len({i for v in app.APP_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
-    print("  PSPF  -> ISM:  %d mapped, %d declared no-anchor, %d ISM controls cited"
+    print("  PSPF     -> ISM: %d mapped, %d declared no-anchor, %d ISM controls cited"
           % (len(pspf.PSPF_ISM_CROSSWALK), p_na, len({i for v in pspf.PSPF_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
-    print("  WSTG  -> ISM:  %d mapped, %d declared no-anchor, %d ISM controls cited"
+    print("  WSTG     -> ISM: %d mapped, %d declared no-anchor, %d ISM controls cited"
           % (len(wstg.WSTG_ISM_CROSSWALK), w_na, len({i for v in wstg.WSTG_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
-    print("  MASVS -> ISM:  %d mapped, %d declared no-anchor, %d ISM controls cited"
+    print("  MASVS    -> ISM: %d mapped, %d declared no-anchor, %d ISM controls cited"
           % (len(masvs.MASVS_ISM_CROSSWALK), m_na, len({i for v in masvs.MASVS_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
+    print("  AWS-CIS  -> ISM: %d mapped, %d declared no-anchor, %d ISM controls cited"
+          % (len(aws.AWS_ISM_CROSSWALK), x_na, len({i for v in aws.AWS_ISM_CROSSWALK.values() for i in v.get("ism", [])})))
     print("  SHIELD-AI -> ISM: %d ism props resolve against the official ISM catalog"
           % len(schema_ism_ids))
     return 0
