@@ -1,6 +1,6 @@
 # AWS Well-Architected Framework
 
-**[shipped]** — vendor-mapping OSCAL catalogue at `oscal/well-architected.catalog.oscal.json`, generated deterministically from AWS's own custom-lens JSON.
+**[shipped]** — vendor-mapping OSCAL catalogue at `oscal/aws-well-architected.catalog.oscal.json`, generated deterministically from AWS's own custom-lens JSON.
 **Version:** AWS Well-Architected Framework (latest; lens schema 2021-11-01, commit `4278cb3b`) — OSCAL catalogue v1.0.0
 **Published:** lens committed 11 Nov 2026; catalog rendered 14 Dec 2026
 **Authority:** AWS (Amazon Web Services) — licence **MIT-0** (Amazon.com, Inc.; no attribution required)
@@ -23,7 +23,7 @@ The **AWS Well-Architected Framework** is AWS's review-and-improvement framework
 ## Source
 
 - **Official URL:** https://aws.amazon.com/architecture/well-architected/
-- **OSCAL URL:** `oscal/well-architected.catalog.oscal.json` (generated from `data/well-architected/waf-lens.json`, checksum-pinned)
+- **OSCAL URL:** `oscal/aws-well-architected.catalog.oscal.json` (generated from `data/well-architected/waf-lens.json`, checksum-pinned)
 - **Source data:** `data/well-architected/` — `well-architected-framework/well-architected-framework.json` @ aws-samples/sample-well-architected-custom-lens (SHA `e79b1226…`, lens schema 2021-11-01, committed 2026-11-11)
 - **Last Verified:** 2026-12-14
 

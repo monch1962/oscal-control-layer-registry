@@ -670,7 +670,7 @@
       "note": "Author-shipped official-text rendering — the same person owns the source schema and the OSCAL form; not an analyst paraphrase of third-party text. Framework version moves weekly (schema updated Mondays); a scheduled job re-ingests after each weekly update. Contributes-to, never satisfies."
     },
     {
-      "catalogId": "well-architected",
+      "catalogId": "aws-well-architected",
       "name": "AWS Well-Architected Framework (cloud architecture review and improvement)",
       "officialSource": {
         "url": "https://aws.amazon.com/architecture/well-architected/",
@@ -679,7 +679,7 @@
         "lastVerified": "2026-12-14"
       },
       "oscalSource": {
-        "url": "./oscal/well-architected.catalog.oscal.json",
+        "url": "./oscal/aws-well-architected.catalog.oscal.json",
         "format": "JSON (vendor-mapping OSCAL catalog)",
         "verificationMethod": "Generated deterministically from data/well-architected/waf-lens.json (checksum-pinned, MIT-0); validated against pinned NIST catalog schema v1.2.3; 50 controls / 6 groups / 266 best-practice parts",
         "lastVerified": "2026-12-14"

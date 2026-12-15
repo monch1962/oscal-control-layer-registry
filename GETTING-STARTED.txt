@@ -73,7 +73,7 @@ assessments/                OSCAL assessments (evaluation plans) — PLACEHOLDER
    - OWASP MASVS v2.1.0 mobile-app security verification (24 controls / 8 groups, linked to MASTG v2 tests + MASWE, CC BY-SA)
    - MITRE CAPEC non-web attack-pattern dictionary (reference card — not a control set, no OSCAL catalogue)
    - SHIELD-AI agentic-AI framework (71 controls / 7 pillars, author-shipped official-text, CC0; re-ingested weekly)
-   - AWS Well-Architected Framework (50 controls / 6 pillars / 266 best practices, vendor mapping of AWS's MIT-0 lens JSON)
+   - AWS Well-Architected Framework (50 controls / 6 pillars / 266 best practices, vendor mapping of AWS's MIT-0 lens JSON, oscal/aws-well-architected.catalog.oscal.json)
    - Grundschutz++ (1000 German security controls in OSCAL)
 
 ✅ AU/NZ Specific Content
