@@ -864,6 +864,26 @@
       }
     },
     {
+      "id": "Well-Architected",
+      "name": "AWS Well-Architected Framework",
+      "type": "catalog",
+      "version": "AWS Well-Architected Framework (latest; lens schema 2021-11-01, commit `4278cb3b`) — OSCAL catalogue v1.0.0",
+      "published": "lens committed 11 Nov 2026; catalog rendered 14 Dec 2026",
+      "authority": "AWS (Amazon Web Services) — licence **MIT-0** (Amazon.com, Inc.; no attribution required)",
+      "oscalStatus": "**vendor mapping** — AWS-authoritative content rendered to OSCAL by this registry under the MIT-0 terms; NOT an AWS-published OSCAL document and not an analyst paraphrase",
+      "status": "shipped",
+      "cardPath": "cards/catalogs/Community/Well-Architected.md",
+      "source": {
+        "officialUrl": "https://aws.amazon.com/architecture/well-architected/",
+        "oscalUrl": null
+      },
+      "auNzRelevance": {
+        "australia": null,
+        "newZealand": null,
+        "notes": ""
+      }
+    },
+    {
       "id": "Windows-Server-CIS-Hardening",
       "name": "CIS Microsoft Windows Server 2022 Benchmark — Windows Server Hardening Controls",
       "type": "catalog",

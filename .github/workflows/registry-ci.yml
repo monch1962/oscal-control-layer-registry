@@ -61,6 +61,8 @@ jobs:
         run: python scripts/generate-masvs-catalog.py --check
       - name: SHIELD-AI agentic-AI catalog is not stale
         run: python scripts/generate-shield-ai-catalog.py --check
+      - name: AWS Well-Architected catalog is not stale
+        run: python scripts/generate-waf-catalog.py --check
       - name: Analyst crosswalks resolve against the official ISM catalog
         run: python scripts/verify-crosswalks.py
       - name: Vendored catalogs valid per NIST OSCAL schema v1.2.3

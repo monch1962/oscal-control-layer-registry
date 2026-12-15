@@ -670,6 +670,29 @@
       "note": "Author-shipped official-text rendering — the same person owns the source schema and the OSCAL form; not an analyst paraphrase of third-party text. Framework version moves weekly (schema updated Mondays); a scheduled job re-ingests after each weekly update. Contributes-to, never satisfies."
     },
     {
+      "catalogId": "well-architected",
+      "name": "AWS Well-Architected Framework (cloud architecture review and improvement)",
+      "officialSource": {
+        "url": "https://aws.amazon.com/architecture/well-architected/",
+        "organization": "AWS (Amazon Web Services)",
+        "verificationMethod": "AWS Well-Architected Framework custom-lens JSON (lens schema 2021-11-01, commit 4278cb3b, committed 2026-11-11); 6 pillars, 50 questions, 266 best practices",
+        "lastVerified": "2026-12-14"
+      },
+      "oscalSource": {
+        "url": "./oscal/well-architected.catalog.oscal.json",
+        "format": "JSON (vendor-mapping OSCAL catalog)",
+        "verificationMethod": "Generated deterministically from data/well-architected/waf-lens.json (checksum-pinned, MIT-0); validated against pinned NIST catalog schema v1.2.3; 50 controls / 6 groups / 266 best-practice parts",
+        "lastVerified": "2026-12-14"
+      },
+      "machineReadableArtifact": {
+        "url": "https://raw.githubusercontent.com/aws-samples/sample-well-architected-custom-lens/main/well-architected-framework/well-architected-framework.json",
+        "format": "JSON (Well-Architected Tool custom-lens schema 2021-11-01)",
+        "verificationMethod": "AWS-published, MIT-0 (no attribution required); identical schema the Well-Architected Tool consumes",
+        "lastVerified": "2026-12-14"
+      },
+      "note": "Vendor mapping of AWS-authoritative content under MIT-0; NOT AWS-published OSCAL, no implied endorsement. Review-and-improvement framework, contributes-to the ISM spine at most, never satisfies. No ISM anchors shipped (WAF cites none) — honest no-anchor. Framework lens only, not the industry lenses."
+    },
+    {
       "catalogId": "soci-act",
       "name": "Security of Critical Infrastructure Act 2018 (SOCI Act)",
       "officialSource": {

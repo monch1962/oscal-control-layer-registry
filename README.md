@@ -114,6 +114,7 @@ oscal-control-layer-registry/
 │   ├── iso-27017.catalog.oscal.json         [shipped] ISO/IEC 27017:2015 control index (CC0, 121 controls, index-only)
 │   ├── iso-27701.catalog.oscal.json         [shipped] ISO/IEC 27701:2019 control index (CC0, 189 controls, index-only)
 │   ├── wstg.catalog.oscal.json              [shipped] OWASP WSTG v5.0 web-app security testing (134 procedures, CC BY-SA)
+│   ├── well-architected.catalog.oscal.json   [shipped] AWS Well-Architected Framework (50 controls, MIT-0 vendor mapping)
 │   ├── masvs.catalog.oscal.json             [shipped] OWASP MASVS v2.1.0 mobile verification (24 controls, CC BY-SA)
 │   ├── shield-ai.catalog.oscal.json         [shipped] SHIELD-AI agentic-AI framework (71 controls, author-shipped, CC0)
 │   ├── aescsf-cirmp-crosswalk.py       analyst crosswalk for the composite profiles
@@ -138,7 +139,8 @@ oscal-control-layer-registry/
 │   ├── masvs_ism_crosswalk.py        analyst MASVS → ISM crosswalk (24 controls → real ISM ids)
 │   ├── wstg/                        vendored WSTG v5.0 checklist.json (checksum-pinned, CC BY-SA 4.0)
 │   ├── masvs/                       vendored MASVS v2.1.0 cdx.json + MASWE v1.0.0 yaml + MASTG v2 test front-matter (CC BY-SA)
-│   └── shield-ai/                   vendored SHIELD-AI control schema v1.27 (checksum-pinned, author-released CC0)
+│   ├── shield-ai/                   vendored SHIELD-AI control schema v1.27 (checksum-pinned, author-released CC0)
+│   └── well-architected/            vendored AWS WAF custom-lens JSON (checksum-pinned, MIT-0)
 ├── schemas/
 │   └── oscal_catalog_schema.json      pinned NIST OSCAL catalog schema (v1.2.3)
 ├── metadata/
@@ -161,6 +163,7 @@ oscal-control-layer-registry/
     ├── generate-iso-index-catalogs.py      rebuild the ISO 27017/27701 control-index catalogs from CC0 sources
     ├── generate-wstg-catalog.py            rebuild the OWASP WSTG security-testing catalog from vendored checklist
     ├── generate-masvs-catalog.py           rebuild the OWASP MASVS mobile verification catalog from vendored sources
+    ├── generate-waf-catalog.py             rebuild the AWS Well-Architected catalog from the vendored custom-lens JSON
     ├── generate-shield-ai-catalog.py       rebuild the SHIELD-AI agentic-AI catalog from the vendored schema
 ```
 
@@ -209,6 +212,7 @@ oscal-control-layer-registry/
 - **Analyst crosswalks onto ISM** — `[shipped]` — four machine-verified mappings from external frameworks onto the ISM spine (`scripts/verify-crosswalks.py` is the CI gate; every cited `ism-####` id resolves against the vendored official ISM catalog): **APP → ISM** (65 mapped / 25 cited), **PSPF → ISM** (220 / 151), **WSTG → ISM** (134 web tests / 102 cited) and **MASVS → ISM** (24 mobile controls / 43 cited). All analyst-maintained, unofficial, contributes-to (never satisfies).
 - **MITRE CAPEC** — `[indexed, planned]` — the non-web pen-testing reference layer: an attack-pattern *dictionary* (559 patterns), not a verification-control set, so it stays a reference card rather than an OSCAL catalogue (PTES and OSSTMM are the other non-web cards: PTES a process standard, OSSTMM licence-blocked).
 - **SHIELD-AI agentic-AI framework** — `[shipped]` — the 71-control, 7-pillar "Sovereign Australian Framework for Secure Agentic AI Deployment" rendered as an **author-shipped, official-text** OSCAL catalogue (`oscal/shield-ai.catalog.oscal.json`), **CC0 1.0 by the author's explicit choice**. Every control carries its statement, objective, assessment questions, L1–L4 maturity rubrics and machine props, including **101 real ISM ids** (numeric + principle) — all machine-verified against the vendored official ISM catalog by `verify-crosswalks.py`. The first agentic-AI framework in the registry; re-ingested weekly after the SHIELD-AI Monday schema update.
+- **AWS Well-Architected Framework** — `[shipped]` — the 6-pillar, 50-question, 266-best-practice cloud architecture review framework as a **vendor mapping** OSCAL catalogue (`oscal/well-architected.catalog.oscal.json`), generated deterministically from the **MIT-0** custom-lens JSON AWS itself publishes (the same schema the Well-Architected Tool consumes). No ISM anchors are fabricated (the WAF cites none — every control honestly no-anchor); it is a review-and-improvement framework, contributes-to the ISM spine at most, never satisfies. The cloud *architecture-quality* layer that completes hardening (CIS/Prowler) + testing (WSTG/MASVS) coverage.
 - **Energy-Supplier Profiles** — `[shipped]` — the composite OSCAL profiles modeling an Australian electricity supplier under SOCI + CIRMP + AESCSF; indexed as `type: profile`.
 - **AU Cyber Security Strategy** — `[indexed, planned]` — not yet curated.
 
