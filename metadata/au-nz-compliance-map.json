@@ -61,6 +61,12 @@
           "notes": "OWASP MASVS v2.1.0 mobile verification catalogue (oscal/masvs.catalog.oscal.json) supports ISM mobile-security requirements. CC BY-SA 4.0."
         },
         {
+          "catalogId": "well-architected",
+          "relationship": "contributes-to",
+          "coverage": "cloud architecture quality layer (50 questions / 266 best practices, 6 pillars)",
+          "notes": "AWS Well-Architected Framework (oscal/well-architected.catalog.oscal.json, MIT-0 vendor mapping). Review-and-improvement framework, not a compliance obligation; contributes-to ISM at most, never satisfies. No ISM ids cited — every control honestly no-anchor."
+        },
+        {
           "catalogId": "wstg-ism-crosswalk",
           "relationship": "contributes-to",
           "coverage": "web-app security testing layer (116/134 anchored)",
