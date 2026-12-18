@@ -17,6 +17,10 @@
           "value": "analyst-maintained"
         },
         {
+          "name": "licence",
+          "value": "Control text is CIS benchmark content (CIS retains copyright); encoded via the vendored ansible-lockdown task data, MIT licence. OSCAL rendering is unofficial and analyst-maintained; CIS has not reviewed it."
+        },
+        {
           "name": "benchmark",
           "value": "CIS Microsoft Windows Server 2022 Benchmark"
         },

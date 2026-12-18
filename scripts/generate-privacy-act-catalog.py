@@ -174,6 +174,8 @@ def build() -> str:
             {"name": "status", "value": "unofficial"},
             {"name": "maintainer", "value": "analyst-maintained"},
             {"name": "source", "value": "official-text"},
+            {"name": "licence",
+             "value": "Australian legislation is not subject to copyright (s.182A Copyright Act 1968); statements reproduce the verbatim statutory text of Schedule 1. OSCAL rendering is analyst-curated (official-text-based), not an independent copyright claim."},
             {"name": "legislation-id", "value": "C2026C00227"},
             {"name": "compilation-no", "value": "104"},
             {"name": "compilation-date", "value": "2026-06-04"},
