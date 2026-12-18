@@ -10,12 +10,12 @@
       "props": [
         {
           "name": "status",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "unofficial"
         },
         {
           "name": "maintainer",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "analyst-maintained"
         },
         {
@@ -183,7 +183,7 @@
               "props": [
                 {
                   "name": "aescsf-contributes-to",
-                  "ns": "https://cirmp-soci.example/energy/crosswalk",
+                  "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk",
                   "value": "architecture-1g,architecture-3h,architecture-3k,risk-4c"
                 }
               ]

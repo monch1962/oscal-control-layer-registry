@@ -10,17 +10,17 @@
       "props": [
         {
           "name": "status",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "unofficial"
         },
         {
           "name": "maintainer",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "analyst-maintained"
         },
         {
           "name": "engagement-scope",
-          "ns": "https://cirmp-soci.example/energy/crosswalk",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk",
           "value": "Client-specific scope for a security assessment of Essential Energy's vulnerability and patch management process and capabilities. Assesses CIRMP s.8A(2)(a)-(b) only: (a) failure to patch or update operating or security systems in a timely manner; (b) failure to replace legacy systems or adequately mitigate risks from redundant, unsupported, obsolete or discontinued components or technology. The FULL CIRMP-S8A control is imported (OSCAL profiles select whole controls); s.8A(2)(c)-(d) (emerging technology) and the s.8A(3) framework-compliance table are declared OUT of scope for this engagement by this prop. Crosswalked AESCSF v2 controls are included as assessment targets for the vulnerability/patch capability."
         },
         {
@@ -29,7 +29,7 @@
         },
         {
           "name": "client",
-          "ns": "https://cirmp-soci.example/energy/crosswalk",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk",
           "value": "Essential Energy (specific engagement)"
         },
         {
@@ -99,12 +99,12 @@
               "props": [
                 {
                   "name": "aescsf-contributes-to",
-                  "ns": "https://cirmp-soci.example/energy/crosswalk",
+                  "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk",
                   "value": "threat-1l,asset-3d,asset-4e,asset-1g"
                 },
                 {
                   "name": "assessment-scope",
-                  "ns": "https://cirmp-soci.example/energy/crosswalk",
+                  "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk",
                   "value": "s.8A(2)(a)-(b) vulnerability & patch management in scope; s.8A(2)(c)-(d) and the s.8A(3) framework-compliance table out of scope for this engagement"
                 }
               ]

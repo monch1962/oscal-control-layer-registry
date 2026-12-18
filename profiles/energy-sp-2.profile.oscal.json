@@ -10,12 +10,12 @@
       "props": [
         {
           "name": "status",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "unofficial"
         },
         {
           "name": "maintainer",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "analyst-maintained"
         },
         {
@@ -342,7 +342,7 @@
               "props": [
                 {
                   "name": "aescsf-contributes-to",
-                  "ns": "https://cirmp-soci.example/energy/crosswalk",
+                  "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk",
                   "value": "architecture-1g,architecture-3h,architecture-3k,risk-4c"
                 }
               ]
@@ -357,7 +357,7 @@
               "props": [
                 {
                   "name": "aescsf-contributes-to",
-                  "ns": "https://cirmp-soci.example/energy/crosswalk",
+                  "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk",
                   "value": "access-1h,access-1i,access-ap4"
                 }
               ]
@@ -372,7 +372,7 @@
               "props": [
                 {
                   "name": "aescsf-contributes-to",
-                  "ns": "https://cirmp-soci.example/energy/crosswalk",
+                  "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk",
                   "value": "architecture-2b,architecture-2h,architecture-2e,access-2d"
                 }
               ]
@@ -387,7 +387,7 @@
               "props": [
                 {
                   "name": "aescsf-contributes-to",
-                  "ns": "https://cirmp-soci.example/energy/crosswalk",
+                  "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk",
                   "value": "threat-1l,asset-3d,asset-4e,asset-1g"
                 }
               ]

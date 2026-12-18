@@ -43,6 +43,11 @@ import uuid
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RESOLVED_DIR = os.path.join(REPO_ROOT, "profiles", "resolved")
 
+# Real namespace URIs for analyst-maintained props (replaces the .example
+# placeholders). Consumers resolve these to the repo that owns the vocabulary.
+NS_UNOFFICIAL = "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial"
+NS_CROSSWALK = "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk"
+
 
 def _slug(title: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
@@ -79,7 +84,7 @@ def convert(flat_path: str) -> dict:
             if xw and xw.get("aescsf-contributes-to"):
                 control["props"] = [{
                     "name": "aescsf-contributes-to",
-                    "ns": "https://cirmp-soci.example/energy/crosswalk",
+                    "ns": NS_CROSSWALK,
                     "value": ",".join(xw["aescsf-contributes-to"]),
                 }]
             controls.append(control)
@@ -95,8 +100,8 @@ def convert(flat_path: str) -> dict:
             "version": "2026-12",
             "oscal-version": "1.2.3",
             "props": [
-                {"name": "status", "ns": "https://cirmp-soci.example/unofficial", "value": "unofficial"},
-                {"name": "maintainer", "ns": "https://cirmp-soci.example/unofficial", "value": "analyst-maintained"},
+                {"name": "status", "ns": NS_UNOFFICIAL, "value": "unofficial"},
+                {"name": "maintainer", "ns": NS_UNOFFICIAL, "value": "analyst-maintained"},
                 {"name": "composition", "value": flat.get("composition", "")},
                 {"name": "resolved-from", "value": flat.get("profile", "")},
             ],
