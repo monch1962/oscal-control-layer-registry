@@ -24,6 +24,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install schema-validation deps
+        # Keep this dep list in step with scripts/bootstrap-venv.sh (local use).
         run: pip install --quiet jsonschema regex pyyaml
       - name: Index is not stale
         run: python scripts/generate-index.py --check
