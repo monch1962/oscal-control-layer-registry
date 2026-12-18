@@ -246,6 +246,14 @@ def build() -> str:
         "props": [
             {"name": "status", "value": facts["status"]},
             {"name": "maintainer", "value": facts["maintainer"]},
+            {
+                "name": "licence",
+                "value": (
+                    "Control text is CIS benchmark content (CIS retains copyright); encoded "
+                    f"via {facts['prowler']}, Apache-2.0 (framework-file licence). OSCAL "
+                    "rendering is unofficial and analyst-maintained; CIS has not reviewed it."
+                ),
+            },
             {"name": "benchmark", "value": facts["benchmark"]},
             {"name": "benchmark-sources-hash", "value": src_sha},
             {"name": "benchmark-targets", "value": facts["benchmark-targets"]},

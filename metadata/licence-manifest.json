@@ -1,0 +1,184 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-18",
+  "note": "Per-catalogue licence record for the OSCAL files shipped under oscal/. This manifest is derived from the metadata props of each committed OSCAL document; it is the redistribution authority for the OSCAL compliance service (client GRC feeds, the public mirror, engagement packs). A catalogue's 'licence' field must match the licence prop inside the document itself; the verify gate enforces consistency. Redistribution verdicts apply to feeding the catalogue into a client's GRC platform and to re-publishing the catalogue; they do not modify the underlying source-material terms (see each entry).",
+  "catalogues": [
+    {
+      "id": "ism.catalog.oscal.json",
+      "source": "ASD/ACSC official ISM OSCAL (vendored, byte-identical)",
+      "licence": "CC BY 4.0 (ASD); Coat of Arms and ASD logo excluded",
+      "status": "official (vendored)",
+      "redistribution": "permitted with attribution; ASD terms apply",
+      "boundary": "do not present as your own work; keep ASD attribution"
+    },
+    {
+      "id": "e4eit.catalog.oscal.json",
+      "source": "ASD official E4EIT OSCAL (vendored, byte-identical)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official catalog: do not alter before redistribution"
+    },
+    {
+      "id": "aescsf-v2.catalog.oscal.json",
+      "source": "AEMO AESCSF v2 Core workbook, community/analyst conversion (badenh/aescsf-oscal lineage)",
+      "licence": "reference copy under AEMO's published copyright permissions",
+      "status": "community-generated / unofficial",
+      "redistribution": "restricted: reference copy for interoperability; attribution per AEMO",
+      "boundary": "do not present as an authoritative AESCSF distribution; do not claim conformance to AESCSF on the strength of this file"
+    },
+    {
+      "id": "aws-hardening.catalog.oscal.json",
+      "source": "CIS AWS Foundations Benchmark v7.1.0 via Prowler (Apache-2.0 framework file)",
+      "licence": "Control text is CIS benchmark content (CIS retains copyright); encoded via prowler-cloud/prowler v5.54.0 / prowler/compliance/aws/cis_7.0_aws.json, Apache-2.0 (framework-file licence). OSCAL rendering is unofficial and analyst-maintained; CIS has not reviewed it.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted with attribution; CIS not reviewed; no CIS endorsement claim",
+      "boundary": "hardening planning and assessment scoping only; does not certify compliance"
+    },
+    {
+      "id": "azure-hardening.catalog.oscal.json",
+      "source": "CIS Azure Foundations Benchmark v6.0.0 via Prowler (Apache-2.0 framework file)",
+      "licence": "Control text is CIS benchmark content (CIS retains copyright); encoded via prowler-cloud/prowler v5.54.0 / prowler/compliance/azure/cis_6.0_azure.json, Apache-2.0 (framework-file licence). OSCAL rendering is unofficial and analyst-maintained; CIS has not reviewed it.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted with attribution; CIS not reviewed; no CIS endorsement claim",
+      "boundary": "hardening planning and assessment scoping only; does not certify compliance"
+    },
+    {
+      "id": "gcp-hardening.catalog.oscal.json",
+      "source": "CIS GCP Foundations Benchmark v5.0.1 via Prowler (Apache-2.0 framework file)",
+      "licence": "Control text is CIS benchmark content (CIS retains copyright); encoded via prowler-cloud/prowler v5.54.0 / prowler/compliance/gcp/cis_5.0_gcp.json, Apache-2.0 (framework-file licence). OSCAL rendering is unofficial and analyst-maintained; CIS has not reviewed it.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted with attribution; CIS not reviewed; no CIS endorsement claim",
+      "boundary": "hardening planning and assessment scoping only; does not certify compliance"
+    },
+    {
+      "id": "kubernetes-hardening.catalog.oscal.json",
+      "source": "CIS Kubernetes Benchmark v2.0.0 via kube-bench (Apache-2.0)",
+      "licence": "Control text is CIS benchmark content (CIS retains copyright); encoded via aquasecurity/kube-bench, Apache-2.0. OSCAL rendering is unofficial and analyst-maintained; CIS has not reviewed it.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted with attribution; CIS not reviewed; no CIS endorsement claim",
+      "boundary": "hardening planning and assessment scoping only; does not certify compliance"
+    },
+    {
+      "id": "linux-hardening.catalog.oscal.json",
+      "source": "CIS Distribution-Independent Linux Benchmark 2.0.0 via linux-bench (Apache-2.0)",
+      "licence": "Control text is CIS benchmark content (CIS retains copyright); encoded via aquasecurity/linux-bench, Apache-2.0 audit labelling. OSCAL rendering is unofficial and analyst-maintained; CIS has not reviewed it.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted with attribution; CIS not reviewed; no CIS endorsement claim",
+      "boundary": "hardening planning and assessment scoping only; does not certify compliance"
+    },
+    {
+      "id": "m365-hardening.catalog.oscal.json",
+      "source": "CIS Microsoft 365 Foundations Benchmark v7.0.0 via Prowler (Apache-2.0 framework file)",
+      "licence": "Control text is CIS benchmark content (CIS retains copyright); encoded via prowler-cloud/prowler v5.54.0 / prowler/compliance/m365/cis_7.0_m365.json, Apache-2.0 (framework-file licence). OSCAL rendering is unofficial and analyst-maintained; CIS has not reviewed it.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted with attribution; CIS not reviewed; no CIS endorsement claim",
+      "boundary": "hardening planning and assessment scoping only; does not certify compliance"
+    },
+    {
+      "id": "windows-server-hardening.catalog.oscal.json",
+      "source": "CIS Windows Server 2022 Benchmark via ansible-lockdown (MIT)",
+      "licence": "Control text is CIS benchmark content (CIS retains copyright); encoded via the vendored ansible-lockdown task data, MIT licence. OSCAL rendering is unofficial and analyst-maintained; CIS has not reviewed it.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted with attribution; CIS not reviewed; no CIS endorsement claim",
+      "boundary": "hardening planning and assessment scoping only; does not certify compliance"
+    },
+    {
+      "id": "cirmp-rules.catalog.oscal.json",
+      "source": "CIRMP Rules 2023 (Commonwealth legislation, compiled)",
+      "licence": "catalogue content CC0 (public domain); underlying legislation subject to Crown copyright (CC BY 4.0)",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted (CC0 catalogue); underlying legislation terms apply",
+      "boundary": "paraphrase, not legal text; verify against compiled instrument"
+    },
+    {
+      "id": "soci-act.catalog.oscal.json",
+      "source": "SOCI Act 2018 (Commonwealth legislation, compiled)",
+      "licence": "catalogue content CC0 (public domain); underlying legislation subject to Crown copyright (CC BY 4.0)",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted (CC0 catalogue); underlying legislation terms apply",
+      "boundary": "paraphrase, not legal text; verify against compiled instrument"
+    },
+    {
+      "id": "cps-230.catalog.oscal.json",
+      "source": "APRA CPS 230 (regulator determination)",
+      "licence": "catalogue content CC0, analyst-authored; underlying standard subject to Crown copyright / APRA terms",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted (CC0 catalogue); APRA standard terms apply",
+      "boundary": "does not reproduce the standard's text; not the authoritative obligation"
+    },
+    {
+      "id": "cps-234.catalog.oscal.json",
+      "source": "APRA CPS 234 (regulator determination)",
+      "licence": "catalogue content CC0, analyst-authored; underlying standard subject to Crown copyright / APRA terms",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted (CC0 catalogue); APRA standard terms apply",
+      "boundary": "does not reproduce the standard's text; not the authoritative obligation"
+    },
+    {
+      "id": "pspf.catalog.oscal.json",
+      "source": "PSPF Release 2026 (Commonwealth policy)",
+      "licence": "catalogue content CC0, analyst-authored; underlying policy subject to Crown copyright",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted (CC0 catalogue); underlying policy terms apply",
+      "boundary": "does not reproduce the policy's text"
+    },
+    {
+      "id": "privacy-act.catalog.oscal.json",
+      "source": "Privacy Act 1988 Schedule 1 (statutory text)",
+      "licence": "Australian legislation is not subject to copyright (s.182A Copyright Act 1968); statements reproduce the verbatim statutory text of Schedule 1. OSCAL rendering is analyst-curated (official-text-based), not an independent copyright claim.",
+      "status": "official-text-based / analyst-curated",
+      "redistribution": "permitted; statutory text reproduced verbatim",
+      "boundary": "pinned to compilation C2026C00227 + commenced additions"
+    },
+    {
+      "id": "iso-27017.catalog.oscal.json",
+      "source": "MONARC/MOSP CC0 control index of ISO/IEC 27017:2015",
+      "licence": "catalogue content CC0; source index CC0; ISO normative text intentionally not reproduced",
+      "status": "unofficial / index-only",
+      "redistribution": "permitted (CC0 index); ISO text not included",
+      "boundary": "index of control ids/titles only, edition-pinned"
+    },
+    {
+      "id": "iso-27701.catalog.oscal.json",
+      "source": "MONARC/MOSP CC0 control index of ISO/IEC 27701:2019",
+      "licence": "catalogue content CC0; source index CC0; ISO normative text intentionally not reproduced",
+      "status": "unofficial / index-only",
+      "redistribution": "permitted (CC0 index); ISO text not included",
+      "boundary": "index of control ids/titles only, edition-pinned"
+    },
+    {
+      "id": "wstg.catalog.oscal.json",
+      "source": "OWASP WSTG v5.0 official checklist JSON",
+      "licence": "CC BY-SA 4.0 (OWASP) — derivative rendering, share-alike, not CC0",
+      "status": "unofficial / derivative",
+      "redistribution": "permitted under CC BY-SA 4.0; derivatives must share-alike",
+      "boundary": "share-alike: any derivative or redistribution retains CC BY-SA"
+    },
+    {
+      "id": "masvs.catalog.oscal.json",
+      "source": "OWASP MASVS v2.1.0",
+      "licence": "CC BY-SA 4.0 (OWASP) — derivative rendering, share-alike, not CC0",
+      "status": "unofficial / derivative",
+      "redistribution": "permitted under CC BY-SA 4.0; derivatives must share-alike",
+      "boundary": "share-alike: any derivative or redistribution retains CC BY-SA"
+    },
+    {
+      "id": "aws-well-architected.catalog.oscal.json",
+      "source": "AWS Well-Architected custom-lens JSON (MIT-0)",
+      "licence": "MIT-0 (Amazon.com, Inc.; no attribution required)",
+      "status": "vendor mapping",
+      "redistribution": "permitted (MIT-0)",
+      "boundary": "vendor content re-encoded; not endorsed-implied; not official OSCAL"
+    },
+    {
+      "id": "shield-ai.catalog.oscal.json",
+      "source": "SHIELD-AI framework (author-owned)",
+      "licence": "CC0 1.0 (author-released)",
+      "status": "official-text (author-shipped)",
+      "redistribution": "permitted (CC0)",
+      "boundary": "author-released; provenance in card and catalogue props"
+    }
+  ],
+  "crosswalk-and-profile-note": "Crosswalks (app_ism / aws_ism / masvs_ism / aescsf_cirmp) and profiles (baseline/enhanced, SP-1/SP-2, energy-supplier composites) are analyst-authored mappings: CC0 where composed of ids/links only; where they quote catalogue prose, the quoted text carries the source catalogue's licence. The energy-supplier composite profiles combine CIRMP + AESCSF and inherit each source's boundary (legislation CC0/Crown; AESCSF reference-copy)."
+}

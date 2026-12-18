@@ -17,6 +17,10 @@
           "value": "analyst-maintained"
         },
         {
+          "name": "licence",
+          "value": "Control text is CIS benchmark content (CIS retains copyright); encoded via prowler-cloud/prowler v5.54.0 / prowler/compliance/azure/cis_6.0_azure.json, Apache-2.0 (framework-file licence). OSCAL rendering is unofficial and analyst-maintained; CIS has not reviewed it."
+        },
+        {
           "name": "benchmark",
           "value": "CIS Microsoft Azure Foundations Benchmark v6.0.0"
         },

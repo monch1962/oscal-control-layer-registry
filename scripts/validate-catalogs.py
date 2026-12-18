@@ -91,6 +91,44 @@ def main() -> int:
     if gen.returncode != 0:
         problems.append("catalog-index.json is stale")
 
+    # 4. licence manifest covers every shipped OSCAL catalogue, and every
+    #    generated (non-vendored) catalogue carries a licence prop whose text
+    #    matches the manifest entry. Vendored officials (ISM, E4EIT) stay
+    #    byte-identical to their source and are exempt from the prop check —
+    #    their licence is recorded in the manifest and the card.
+    MANIFEST_PATH = os.path.join(REPO_ROOT, "metadata", "licence-manifest.json")
+    manifest = json.load(io.open(MANIFEST_PATH, encoding="utf-8"))
+    manifest_by_id = {c["id"]: c for c in manifest["catalogues"]}
+    prop_must_match = {
+        "aws-hardening.catalog.oscal.json", "azure-hardening.catalog.oscal.json",
+        "gcp-hardening.catalog.oscal.json", "kubernetes-hardening.catalog.oscal.json",
+        "linux-hardening.catalog.oscal.json", "m365-hardening.catalog.oscal.json",
+        "windows-server-hardening.catalog.oscal.json", "privacy-act.catalog.oscal.json",
+    }
+    for fn in sorted(os.listdir(os.path.join(REPO_ROOT, "oscal"))):
+        if not fn.endswith(".oscal.json"):
+            continue
+        if fn not in manifest_by_id:
+            problems.append("oscal/%s is not recorded in metadata/licence-manifest.json" % fn)
+            continue
+        if fn not in prop_must_match:
+            continue
+        doc = json.load(io.open(os.path.join(REPO_ROOT, "oscal", fn), encoding="utf-8"))
+        md = doc.get("catalog", {}).get("metadata", {})
+        licence_prop = next((p.get("value", "") for p in md.get("props", [])
+                             if p.get("name") == "licence"), "")
+        if not licence_prop:
+            problems.append("oscal/%s has no licence metadata prop" % fn)
+        else:
+            # The manifest holds the canonical licence determination; the prop
+            # may enrich it with generator detail (source path, version). The
+            # gate requires the manifest sentence to appear verbatim in the prop
+            # (whitespace-normalised), so the two cannot drift apart.
+            want = " ".join(str(manifest_by_id[fn]["licence"]).split())
+            have = " ".join(licence_prop.split())
+            if want not in have:
+                problems.append("oscal/%s licence prop is missing the manifest determination" % fn)
+
     if problems:
         print("validate-catalogs: FAILED")
         for p in problems:

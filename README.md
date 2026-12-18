@@ -9,6 +9,8 @@ Two distinct halves live in this repository, and it is worth telling them apart 
 1. **The control-layer registry (this README).** Reference cards for security frameworks and the OSCAL catalogs that model them, and structured metadata (`metadata/`) a tool can consume. This is the public, vendor-neutral part.
 2. **The Mantel product-planning documents** (`PHASE-1*`, `SIX-HATS-SYNTHESIS-RECOMMENDATION.md`, `TEAM-STRUCTURE-BUILD-STRATEGY.md`, `CATALOG-CURATION-STRATEGY.md`, `DELIVERABLES-INDEX.md`). These are internal working plans for building a fintech compliance capability. They are plans, not shipped artifacts — no fintech control catalog, SSP templates, or OSCAL artifacts from those phases exist in this tree yet. Read them as goals, not as a description of finished work.
 
+Every catalogue ships with its own licence terms. `metadata/licence-manifest.json` records, per shipped OSCAL document, the underlying source, the licence that applies, whether the catalogue may be redistributed (including into a client GRC), and the boundary each source imposes. `scripts/validate-catalogs.py` enforces that every catalogue under `oscal/` is in the manifest and that generated catalogues carry a matching licence prop. Client-facing engagements ship with `docs/licence-note-client.md`, a short plain-English version of the same record.
+
 ## Honesty labels
 
 Every claim in this registry carries a status so the README cannot over-claim:

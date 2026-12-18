@@ -1,0 +1,1036 @@
+{
+  "catalog": {
+    "uuid": "307fb80f-89a4-48b1-9994-9ce1755d7ca6",
+    "metadata": {
+      "title": "Essential Energy — CIRMP s.8A(2)(a)-(b) vulnerability \u0026 patch management (unofficial, engagement-scoped)",
+      "version": "2026-12",
+      "last-modified": "2026-12-15T00:00:00Z",
+      "oscal-version": "1.2.3",
+      "published": "2026-12-15T00:00:00Z",
+      "props": [
+        {
+          "name": "status",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "unofficial"
+        },
+        {
+          "name": "maintainer",
+          "ns": "https://cirmp-soci.example/unofficial",
+          "value": "analyst-maintained"
+        },
+        {
+          "name": "engagement-scope",
+          "ns": "https://cirmp-soci.example/energy/crosswalk",
+          "value": "Client-specific scope for a security assessment of Essential Energy's vulnerability and patch management process and capabilities. Assesses CIRMP s.8A(2)(a)-(b) only: (a) failure to patch or update operating or security systems in a timely manner; (b) failure to replace legacy systems or adequately mitigate risks from redundant, unsupported, obsolete or discontinued components or technology. The FULL CIRMP-S8A control is imported (OSCAL profiles select whole controls); s.8A(2)(c)-(d) (emerging technology) and the s.8A(3) framework-compliance table are declared OUT of scope for this engagement by this prop. Crosswalked AESCSF v2 controls are included as assessment targets for the vulnerability/patch capability."
+        },
+        {
+          "name": "composition",
+          "value": "imports CIRMP-S8A (cyber and information security hazards — enhanced) as the governing obligation, plus the AESCSF v2 vulnerability and patch-management controls selected from the AESCSF\u003c-\u003eCIRMP analyst crosswalk; AESCSF controls contribute to the capability, they do not replace the CIRMP obligation"
+        },
+        {
+          "name": "client",
+          "ns": "https://cirmp-soci.example/energy/crosswalk",
+          "value": "Essential Energy (specific engagement)"
+        },
+        {
+          "name": "resolved-from",
+          "value": "essential-energy-vuln-patch"
+        }
+      ]
+    },
+    "groups": [
+      {
+        "id": "cyber-and-information-security-enhanced",
+        "title": "Cyber and information security (enhanced)",
+        "controls": [
+          {
+            "id": "CIRMP-S8A",
+            "title": "Cyber and information security hazards — enhanced requirements",
+            "class": "obligation",
+            "props": [
+              {
+                "name": "obligation-id",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "cirmp-s8a"
+              },
+              {
+                "name": "citation",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "Rules, s.8A"
+              },
+              {
+                "name": "status",
+                "ns": "https://cirmp-soci.example/unofficial",
+                "value": "unofficial"
+              },
+              {
+                "name": "aescsf-contributes-to",
+                "ns": "https://cirmp-soci.example/energy/crosswalk",
+                "value": "threat-1l,asset-3d,asset-4e,asset-1g"
+              },
+              {
+                "name": "assessment-scope",
+                "ns": "https://cirmp-soci.example/energy/crosswalk",
+                "value": "s.8A(2)(a)-(b) vulnerability \u0026 patch management in scope; s.8A(2)(c)-(d) and the s.8A(3) framework-compliance table out of scope for this engagement"
+              }
+            ],
+            "parts": [
+              {
+                "id": "CIRMP-S8A-statement",
+                "name": "statement",
+                "class": "obligation-statement",
+                "props": [
+                  {
+                    "name": "citation",
+                    "ns": "https://cirmp-soci.example/unofficial",
+                    "value": "Rules, s.8A"
+                  }
+                ],
+                "prose": "For a CI asset specified in subsection 4A(1) (enhanced requirements), the responsible entity must establish and maintain a process or system in its CIRMP, so far as reasonably practicable, to minimise or eliminate material risks arising from: failure to patch or update operating or security systems in a timely manner; failure to replace legacy systems or adequately mitigate risks from redundant, unsupported, obsolete or discontinued components or technology; deployment or hosting of advanced, novel or emerging technology in a manner that could prejudice the asset's availability, integrity, reliability or confidentiality; and use of such technology against the asset. It must also comply with one of the enhanced frameworks in the s.8A(3) table (AS ISO/IEC 27001:2023; Essential Eight Maturity Model at maturity level two; NIST CSF 2.0; US DoE C2M2 v2.1 at Maturity Indicator Level 2; or the 2023 AESCSF Framework Core at Security Profile 2) or an equivalent, and have regard to whether the CIRMP contains appropriate measures to minimise or eliminate material risks."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vulnerability-and-patch-capability",
+        "title": "Vulnerability \u0026 patch management capability (AESCSF v2)",
+        "controls": [
+          {
+            "id": "threat-1l",
+            "title": "Vulnerability monitoring activities include review to confirm that actions taken in response to cybersecurity vulnerabilities were effective",
+            "class": "practice",
+            "props": [
+              {
+                "name": "label",
+                "value": "THREAT-1l"
+              },
+              {
+                "name": "domain",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "THREAT"
+              },
+              {
+                "name": "objective-id",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "THREAT-1"
+              },
+              {
+                "name": "practice-type",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "practice"
+              },
+              {
+                "name": "mil",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "MIL-3"
+              },
+              {
+                "name": "mil-level",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "3"
+              },
+              {
+                "name": "security-profile",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SP-3"
+              },
+              {
+                "name": "security-profile-level",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "3"
+              },
+              {
+                "name": "source-row",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "311"
+              },
+              {
+                "name": "cis-csc-v-7-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "13"
+              },
+              {
+                "name": "cis-csc-v-7-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "3"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "APO01.06"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "APO12.06"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "DSS05.04"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "DSS05.07"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "DSS06.02"
+              },
+              {
+                "name": "isa-62443-2-1-2009",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "None identified for this practice"
+              },
+              {
+                "name": "isa-62443-3-3-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SR 5.2"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.10.1.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.11.1.4"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.11.1.5"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.11.2.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.12.6.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.13.1.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.13.1.3"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.13.2.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.13.2.3"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.13.2.4"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.14.1.2"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.14.1.3"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.6.1.2"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.7.1.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.7.1.2"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.7.3.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.8.2.2"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.8.2.3"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.9.1.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.9.1.2"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.9.2.3"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.9.4.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.9.4.4"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.9.4.5"
+              },
+              {
+                "name": "nist-csf-v1-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "PR.DS-5"
+              },
+              {
+                "name": "nist-csf-v1-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "RS.MI-3"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "AC-4"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "AC-5"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "AC-6"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "AU-13"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CA-2"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CA-7"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "PE-19"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "PS-6"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "RA-3"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "RA-5"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "RA-7"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SC-7"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SI-4"
+              },
+              {
+                "name": "ism-security-control",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ISM-0298"
+              }
+            ],
+            "links": [
+              {
+                "href": "#3392c36b-0e15-5e34-a1b4-178385d7277a",
+                "rel": "reference",
+                "text": "ISM Security Control 0298"
+              },
+              {
+                "href": "#42d03064-85c8-52e8-826f-87c51cd96311",
+                "rel": "reference",
+                "text": "CIS CSC V 7.1"
+              },
+              {
+                "href": "#94e4777f-de1b-5461-add2-482ed8cf9ae5",
+                "rel": "reference",
+                "text": "COBIT 5"
+              },
+              {
+                "href": "#cf857ae9-8893-5396-a8e4-6ce74480c453",
+                "rel": "reference",
+                "text": "ISA 62443-2-1:2009"
+              },
+              {
+                "href": "#772aa338-1a42-548a-8c0d-020e1092fb79",
+                "rel": "reference",
+                "text": "ISA 62443-3-3:2013"
+              },
+              {
+                "href": "#babecfdd-f5a6-52d0-bce6-21d342eca724",
+                "rel": "reference",
+                "text": "ISO/IEC 27001:2013"
+              },
+              {
+                "href": "#417f0836-5d5d-5b53-b5bb-04d055f6afe8",
+                "rel": "reference",
+                "text": "NIST CSF V1.1"
+              },
+              {
+                "href": "#ede8fc87-ad0b-55fd-b432-42300cd1db58",
+                "rel": "reference",
+                "text": "NIST SP 800-53 R5"
+              }
+            ],
+            "parts": [
+              {
+                "id": "threat-1l_smt",
+                "name": "statement",
+                "prose": "Vulnerability monitoring activities include review to confirm that actions taken in response to cybersecurity vulnerabilities were effective"
+              },
+              {
+                "id": "threat-1l_gdn",
+                "name": "guidance",
+                "prose": "After a response has been made to address a vulnerability (such as deployment of patches), monitoring is conducted to make sure that the response has been effective. Methods to confirm effectiveness will vary depending on resources available to the cybersecurity program and the type of treatment chosen for a vulnerability. For example, if an operating system vendor has disclosed the presence of a vulnerability the organisation may choose to remediate the vulnerability and apply a patch. Afterward, a vulnerability scan could be used to confirm that the vulnerability has been resolved on affected systems. Advanced cybersecurity techniques such as threat hunting and active defense also can be used as methods of verification.\n\nRelated Practices\n- Progression: This practice is part of a practice progression. Practice progressions are groups of related practices that represent increasingly complete or more advanced implementations of an activity. The practices in this progression include: THREAT-1d, THREAT-1g, THREAT-1l."
+              }
+            ]
+          },
+          {
+            "id": "asset-1g",
+            "title": "The IT and OT asset inventory is current, that is, it is updated periodically and according to defined triggers, such as system changes",
+            "class": "practice",
+            "props": [
+              {
+                "name": "label",
+                "value": "ASSET-1g"
+              },
+              {
+                "name": "domain",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ASSET"
+              },
+              {
+                "name": "objective-id",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ASSET-1"
+              },
+              {
+                "name": "practice-type",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "practice"
+              },
+              {
+                "name": "mil",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "MIL-3"
+              },
+              {
+                "name": "mil-level",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "3"
+              },
+              {
+                "name": "security-profile",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SP-2"
+              },
+              {
+                "name": "security-profile-level",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "2"
+              },
+              {
+                "name": "source-row",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "103"
+              },
+              {
+                "name": "cis-csc-v-7-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "1"
+              },
+              {
+                "name": "cis-csc-v-7-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "2"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "APO10.01"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "BAI04.02"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "BAI09.01"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "BAI09.02"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "BAI09.05"
+              },
+              {
+                "name": "isa-62443-2-1-2009",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "4.2.3.4"
+              },
+              {
+                "name": "isa-62443-3-3-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SR 7.8"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.11.2.2"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.11.2.3"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.12.1.3"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.12.5.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.8.1.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.8.1.2"
+              },
+              {
+                "name": "nist-csf-v1-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ID.AM-1"
+              },
+              {
+                "name": "nist-csf-v1-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ID.AM-2"
+              },
+              {
+                "name": "nist-csf-v1-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ID.BE-4"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CM-8"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CP-2"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CP-8"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "PE-11"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "PE-9"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "PM-5"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "PM-8"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "RA-9"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SA-20"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SR-2"
+              },
+              {
+                "name": "ism-security-control",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ISM-0336"
+              },
+              {
+                "name": "ism-security-control",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ISM-1713"
+              },
+              {
+                "name": "ism-security-control",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ISM-1493"
+              }
+            ],
+            "links": [
+              {
+                "href": "#07859581-1d8e-5f01-9338-32175e1b1b90",
+                "rel": "reference",
+                "text": "ISM Security Control 0336"
+              },
+              {
+                "href": "#838d7cd6-0b73-505b-8030-b3df8a5c88e2",
+                "rel": "reference",
+                "text": "ISM Security Control 1713"
+              },
+              {
+                "href": "#9bc2787b-d102-567b-8049-e9aa01fedab8",
+                "rel": "reference",
+                "text": "ISM Security Control 1493"
+              },
+              {
+                "href": "#42d03064-85c8-52e8-826f-87c51cd96311",
+                "rel": "reference",
+                "text": "CIS CSC V 7.1"
+              },
+              {
+                "href": "#94e4777f-de1b-5461-add2-482ed8cf9ae5",
+                "rel": "reference",
+                "text": "COBIT 5"
+              },
+              {
+                "href": "#cf857ae9-8893-5396-a8e4-6ce74480c453",
+                "rel": "reference",
+                "text": "ISA 62443-2-1:2009"
+              },
+              {
+                "href": "#772aa338-1a42-548a-8c0d-020e1092fb79",
+                "rel": "reference",
+                "text": "ISA 62443-3-3:2013"
+              },
+              {
+                "href": "#babecfdd-f5a6-52d0-bce6-21d342eca724",
+                "rel": "reference",
+                "text": "ISO/IEC 27001:2013"
+              },
+              {
+                "href": "#417f0836-5d5d-5b53-b5bb-04d055f6afe8",
+                "rel": "reference",
+                "text": "NIST CSF V1.1"
+              },
+              {
+                "href": "#ede8fc87-ad0b-55fd-b432-42300cd1db58",
+                "rel": "reference",
+                "text": "NIST SP 800-53 R5"
+              }
+            ],
+            "parts": [
+              {
+                "id": "asset-1g_smt",
+                "name": "statement",
+                "prose": "The IT and OT asset inventory is current, that is, it is updated periodically and according to defined triggers, such as system changes"
+              },
+              {
+                "id": "asset-1g_gdn",
+                "name": "guidance",
+                "prose": "The inventory of assets and significant components should be updated and maintained as assets change throughout their lifecycle to ensure the inventory is complete and accurate. Ensuring that the asset inventory is current might involve change management procedures that require inventory updates any time assets are swapped out or significantly altered. The organisation might also conduct inventory reviews, both periodically (such as quarterly or yearly) and based on events (such as changes in organisational structure, major changes in technology infrastructure, and the acquisition and consolidation of another business). Organisations may consider implementing tools that may enable automated asset discovery and provide a more real-time understanding of inventories.\n\nRelated Practices\n- Progression: This practice is part of a practice progression. Practice progressions are groups of related practices that represent increasingly complete or more advanced implementations of an activity. The practices in this progression include: ASSET-1a, ASSET-1b, ASSET-1f, ASSET-1g."
+              }
+            ]
+          },
+          {
+            "id": "asset-3d",
+            "title": "Configuration baselines are reviewed and updated periodically and according to defined triggers, such as system changes and changes to the cybersecurity architecture",
+            "class": "practice",
+            "props": [
+              {
+                "name": "label",
+                "value": "ASSET-3d"
+              },
+              {
+                "name": "domain",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ASSET"
+              },
+              {
+                "name": "objective-id",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ASSET-3"
+              },
+              {
+                "name": "practice-type",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "practice"
+              },
+              {
+                "name": "mil",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "MIL-2"
+              },
+              {
+                "name": "mil-level",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "2"
+              },
+              {
+                "name": "security-profile",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SP-2"
+              },
+              {
+                "name": "security-profile-level",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "2"
+              },
+              {
+                "name": "source-row",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "116"
+              },
+              {
+                "name": "cis-csc-v-7-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "11"
+              },
+              {
+                "name": "cis-csc-v-7-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "5"
+              },
+              {
+                "name": "cis-csc-v-7-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "9"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "BAI10.01"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "BAI10.02"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "BAI10.03"
+              },
+              {
+                "name": "cobit-5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "BAI10.05"
+              },
+              {
+                "name": "isa-62443-2-1-2009",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "4.3.4.3.2"
+              },
+              {
+                "name": "isa-62443-2-1-2009",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "4.3.4.3.3"
+              },
+              {
+                "name": "isa-62443-3-3-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SR 7.6"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.12.1.2"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.12.5.1"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.12.6.2"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.14.2.2"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.14.2.3"
+              },
+              {
+                "name": "iso-iec-27001-2013",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "A.14.2.4"
+              },
+              {
+                "name": "nist-csf-v1-1",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "PR.IP-1"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CM-1"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CM-2"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CM-3"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CM-4"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CM-5"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CM-6"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CM-7"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "CM-9"
+              },
+              {
+                "name": "nist-sp-800-53-r5",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SA-10"
+              },
+              {
+                "name": "ism-security-control",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ISM-1588"
+              },
+              {
+                "name": "ism-security-control",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ISM-1406"
+              }
+            ],
+            "links": [
+              {
+                "href": "#8e56d553-50d1-503a-97d4-b436215fd391",
+                "rel": "reference",
+                "text": "ISM Security Control 1588"
+              },
+              {
+                "href": "#8555b982-f0df-548b-929c-fadc029c59c2",
+                "rel": "reference",
+                "text": "ISM Security Control 1406"
+              },
+              {
+                "href": "#42d03064-85c8-52e8-826f-87c51cd96311",
+                "rel": "reference",
+                "text": "CIS CSC V 7.1"
+              },
+              {
+                "href": "#94e4777f-de1b-5461-add2-482ed8cf9ae5",
+                "rel": "reference",
+                "text": "COBIT 5"
+              },
+              {
+                "href": "#cf857ae9-8893-5396-a8e4-6ce74480c453",
+                "rel": "reference",
+                "text": "ISA 62443-2-1:2009"
+              },
+              {
+                "href": "#772aa338-1a42-548a-8c0d-020e1092fb79",
+                "rel": "reference",
+                "text": "ISA 62443-3-3:2013"
+              },
+              {
+                "href": "#babecfdd-f5a6-52d0-bce6-21d342eca724",
+                "rel": "reference",
+                "text": "ISO/IEC 27001:2013"
+              },
+              {
+                "href": "#417f0836-5d5d-5b53-b5bb-04d055f6afe8",
+                "rel": "reference",
+                "text": "NIST CSF V1.1"
+              },
+              {
+                "href": "#ede8fc87-ad0b-55fd-b432-42300cd1db58",
+                "rel": "reference",
+                "text": "NIST SP 800-53 R5"
+              }
+            ],
+            "parts": [
+              {
+                "id": "asset-3d_smt",
+                "name": "statement",
+                "prose": "Configuration baselines are reviewed and updated periodically and according to defined triggers, such as system changes and changes to the cybersecurity architecture"
+              },
+              {
+                "id": "asset-3d_gdn",
+                "name": "guidance",
+                "prose": "The organisation has a defined schedule for reviewing baselines regularly and updating them as needed to ensure they continue to reflect appropriate security and functional requirements.\n\nRelated Practices\n- Progression: This practice is part of a practice progression. Practice progressions are groups of related practices that represent increasingly complete or more advanced implementations of an activity. The practices in this progression include: ASSET-3a, ASSET-3c, ASSET-3d."
+              }
+            ]
+          },
+          {
+            "id": "asset-4e",
+            "title": "Changes and updates are implemented in a secure manner",
+            "class": "practice",
+            "props": [
+              {
+                "name": "label",
+                "value": "ASSET-4e"
+              },
+              {
+                "name": "domain",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ASSET"
+              },
+              {
+                "name": "objective-id",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "ASSET-4"
+              },
+              {
+                "name": "practice-type",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "practice"
+              },
+              {
+                "name": "mil",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "MIL-2"
+              },
+              {
+                "name": "mil-level",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "2"
+              },
+              {
+                "name": "security-profile",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "SP-1"
+              },
+              {
+                "name": "security-profile-level",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "1"
+              },
+              {
+                "name": "source-row",
+                "ns": "https://aemo.com.au/ns/oscal/aescsf",
+                "value": "122"
+              }
+            ],
+            "parts": [
+              {
+                "id": "asset-4e_smt",
+                "name": "statement",
+                "prose": "Changes and updates are implemented in a secure manner"
+              },
+              {
+                "id": "asset-4e_gdn",
+                "name": "guidance",
+                "prose": "Procedures and tools used to update assets should incorporate appropriate controls to ensure that unintentional or intentional vulnerabilities or misconfigurations are not introduced as part of asset change processes. This may include use of secure communications protocols, verification methods, such as digital signatures, or other controls.\n\nRelated Practices\n- Progression: This practice is part of a practice progression. Practice progressions are groups of related practices that represent increasingly complete or more advanced implementations of an activity. The practices in this progression include: ASSET-4a, ASSET-4d, ASSET-4e, ASSET-4f, ASSET-4h."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
