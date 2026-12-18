@@ -104,6 +104,13 @@ def convert(flat_path: str) -> dict:
                 {"name": "maintainer", "ns": NS_UNOFFICIAL, "value": "analyst-maintained"},
                 {"name": "composition", "value": flat.get("composition", "")},
                 {"name": "resolved-from", "value": flat.get("profile", "")},
+                {"name": "licence", "ns": NS_UNOFFICIAL,
+                 "value": ("Resolved control set derived from analyst-authored composite profiles "
+                           "(CC0 selection); inlined control prose carries its source catalogue's "
+                           "licence (CIRMP Rules / SOCI Act legislation: Crown copyright, Federal "
+                           "Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published "
+                           "permissions). Unofficial and analyst-maintained; not reviewed or endorsed "
+                           "by any regulator.")},
             ],
         },
         "groups": catalogs_groups,

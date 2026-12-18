@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "lastUpdated": "2026-12-18",
-  "note": "Per-catalogue licence record for the OSCAL files shipped under oscal/. This manifest is derived from the metadata props of each committed OSCAL document; it is the redistribution authority for the OSCAL compliance service (client GRC feeds, the public mirror, engagement packs). A catalogue's 'licence' field must match the licence prop inside the document itself; the verify gate enforces consistency. Redistribution verdicts apply to feeding the catalogue into a client's GRC platform and to re-publishing the catalogue; they do not modify the underlying source-material terms (see each entry).",
+  "note": "Per-catalogue licence record for the OSCAL files shipped (oscal/ catalogues, profiles/ profiles, profiles/resolved/ resolved catalogs). This manifest is the redistribution authority for the OSCAL compliance service (client GRC feeds, the public mirror, engagement packs). A document's 'licence' field must match the licence prop inside it where the gate requires one; vendored officials (ISM, E4EIT) stay byte-identical and are recorded here + in cards rather than re-stamped.",
   "catalogues": [
     {
       "id": "ism.catalog.oscal.json",
@@ -180,5 +180,183 @@
       "boundary": "author-released; provenance in card and catalogue props"
     }
   ],
-  "crosswalk-and-profile-note": "Crosswalks (app_ism / aws_ism / masvs_ism / aescsf_cirmp) and profiles (baseline/enhanced, SP-1/SP-2, energy-supplier composites) are analyst-authored mappings: CC0 where composed of ids/links only; where they quote catalogue prose, the quoted text carries the source catalogue's licence. The energy-supplier composite profiles combine CIRMP + AESCSF and inherit each source's boundary (legislation CC0/Crown; AESCSF reference-copy)."
+  "crosswalk-and-profile-note": "Crosswalks (app_ism / aws_ism / masvs_ism / aescsf_cirmp) and profiles (baseline/enhanced, SP-1/SP-2, energy-supplier composites) are analyst-authored mappings: CC0 where composed of ids/links only; where they quote catalogue prose, the quoted text carries the source catalogue's licence. The energy-supplier composite profiles combine CIRMP + AESCSF and inherit each source's boundary (legislation CC0/Crown; AESCSF reference-copy).",
+  "profiles": [
+    {
+      "id": "profiles/e4eit-boundary-services.profile.oscal.json",
+      "source": "ASD official E4EIT domain profile (vendored, href-remap only)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official profile: remap is layout-only, content unchanged"
+    },
+    {
+      "id": "profiles/resolved/e4eit-boundary-services.resolved-catalog.oscal.json",
+      "source": "ASD official E4EIT domain resolved catalog (vendored)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official resolved catalog: do not alter before redistribution"
+    },
+    {
+      "id": "profiles/e4eit-business-systems.profile.oscal.json",
+      "source": "ASD official E4EIT domain profile (vendored, href-remap only)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official profile: remap is layout-only, content unchanged"
+    },
+    {
+      "id": "profiles/resolved/e4eit-business-systems.resolved-catalog.oscal.json",
+      "source": "ASD official E4EIT domain resolved catalog (vendored)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official resolved catalog: do not alter before redistribution"
+    },
+    {
+      "id": "profiles/e4eit-critical-processes-and-services.profile.oscal.json",
+      "source": "ASD official E4EIT domain profile (vendored, href-remap only)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official profile: remap is layout-only, content unchanged"
+    },
+    {
+      "id": "profiles/resolved/e4eit-critical-processes-and-services.resolved-catalog.oscal.json",
+      "source": "ASD official E4EIT domain resolved catalog (vendored)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official resolved catalog: do not alter before redistribution"
+    },
+    {
+      "id": "profiles/e4eit-governance-and-culture.profile.oscal.json",
+      "source": "ASD official E4EIT domain profile (vendored, href-remap only)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official profile: remap is layout-only, content unchanged"
+    },
+    {
+      "id": "profiles/resolved/e4eit-governance-and-culture.resolved-catalog.oscal.json",
+      "source": "ASD official E4EIT domain resolved catalog (vendored)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official resolved catalog: do not alter before redistribution"
+    },
+    {
+      "id": "profiles/e4eit-identity-services.profile.oscal.json",
+      "source": "ASD official E4EIT domain profile (vendored, href-remap only)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official profile: remap is layout-only, content unchanged"
+    },
+    {
+      "id": "profiles/resolved/e4eit-identity-services.resolved-catalog.oscal.json",
+      "source": "ASD official E4EIT domain resolved catalog (vendored)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official resolved catalog: do not alter before redistribution"
+    },
+    {
+      "id": "profiles/e4eit-privileged-environments.profile.oscal.json",
+      "source": "ASD official E4EIT domain profile (vendored, href-remap only)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official profile: remap is layout-only, content unchanged"
+    },
+    {
+      "id": "profiles/resolved/e4eit-privileged-environments.resolved-catalog.oscal.json",
+      "source": "ASD official E4EIT domain resolved catalog (vendored)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official resolved catalog: do not alter before redistribution"
+    },
+    {
+      "id": "profiles/e4eit-user-devices.profile.oscal.json",
+      "source": "ASD official E4EIT domain profile (vendored, href-remap only)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official profile: remap is layout-only, content unchanged"
+    },
+    {
+      "id": "profiles/resolved/e4eit-user-devices.resolved-catalog.oscal.json",
+      "source": "ASD official E4EIT domain resolved catalog (vendored)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official resolved catalog: do not alter before redistribution"
+    },
+    {
+      "id": "profiles/e4eit-visibility-and-response.profile.oscal.json",
+      "source": "ASD official E4EIT domain profile (vendored, href-remap only)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official profile: remap is layout-only, content unchanged"
+    },
+    {
+      "id": "profiles/resolved/e4eit-visibility-and-response.resolved-catalog.oscal.json",
+      "source": "ASD official E4EIT domain resolved catalog (vendored)",
+      "licence": "ASD published OSCAL release terms (official catalog)",
+      "status": "official (vendored)",
+      "redistribution": "permitted under ASD's published terms",
+      "boundary": "official resolved catalog: do not alter before redistribution"
+    },
+    {
+      "id": "profiles/energy-sp-1.profile.oscal.json",
+      "source": "Composite CIRMP baseline (6) + AESCSF SP1 (123), crosswalk alters",
+      "licence": "Profile selection, tailoring and crosswalk content are analyst-authored (CC0); imported control prose carries its source catalogue's licence (CIRMP Rules / SOCI Act legislation: Crown copyright, reproduced from the Federal Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published permissions). Unofficial and analyst-maintained; not reviewed or endorsed by any regulator.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted (CC0 selection + attribution); underlying source terms apply",
+      "boundary": "composite/profile of analyst-authored mappings over vendored catalogues; does not certify compliance"
+    },
+    {
+      "id": "profiles/energy-sp-2.profile.oscal.json",
+      "source": "Composite CIRMP enhanced (13) + AESCSF SP2 (275), crosswalk alters",
+      "licence": "Profile selection, tailoring and crosswalk content are analyst-authored (CC0); imported control prose carries its source catalogue's licence (CIRMP Rules / SOCI Act legislation: Crown copyright, reproduced from the Federal Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published permissions). Unofficial and analyst-maintained; not reviewed or endorsed by any regulator.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted (CC0 selection + attribution); underlying source terms apply",
+      "boundary": "composite/profile of analyst-authored mappings over vendored catalogues; does not certify compliance"
+    },
+    {
+      "id": "profiles/essential-energy-vuln-patch.profile.oscal.json",
+      "source": "Engagement-scoped profile (CIRMP s.8A(2)(a)-(b) + AESCSF vuln/patch)",
+      "licence": "Profile selection, tailoring and crosswalk content are analyst-authored (CC0); imported control prose carries its source catalogue's licence (CIRMP Rules / SOCI Act legislation: Crown copyright, reproduced from the Federal Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published permissions). Unofficial and analyst-maintained; not reviewed or endorsed by any regulator.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted (CC0 selection + attribution); underlying source terms apply",
+      "boundary": "composite/profile of analyst-authored mappings over vendored catalogues; does not certify compliance"
+    },
+    {
+      "id": "profiles/resolved/energy-sp-1.resolved-catalog.oscal.json",
+      "source": "Flat control set (129) re-exported as OSCAL Catalog",
+      "licence": "Resolved control set derived from analyst-authored composite profiles (CC0 selection); inlined control prose carries its source catalogue's licence (CIRMP Rules / SOCI Act legislation: Crown copyright, Federal Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published permissions). Unofficial and analyst-maintained; not reviewed or endorsed by any regulator.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted (CC0 selection + attribution); underlying source terms apply",
+      "boundary": "composite/profile of analyst-authored mappings over vendored catalogues; does not certify compliance"
+    },
+    {
+      "id": "profiles/resolved/energy-sp-2.resolved-catalog.oscal.json",
+      "source": "Flat control set (288) re-exported as OSCAL Catalog",
+      "licence": "Resolved control set derived from analyst-authored composite profiles (CC0 selection); inlined control prose carries its source catalogue's licence (CIRMP Rules / SOCI Act legislation: Crown copyright, Federal Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published permissions). Unofficial and analyst-maintained; not reviewed or endorsed by any regulator.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted (CC0 selection + attribution); underlying source terms apply",
+      "boundary": "composite/profile of analyst-authored mappings over vendored catalogues; does not certify compliance"
+    },
+    {
+      "id": "profiles/resolved/essential-energy-vuln-patch.resolved-catalog.oscal.json",
+      "source": "Engagement control set (5) re-exported as OSCAL Catalog",
+      "licence": "Profile selection, tailoring and crosswalk content are analyst-authored (CC0); imported control prose carries its source catalogue's licence (CIRMP Rules / SOCI Act legislation: Crown copyright, reproduced from the Federal Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published permissions). Unofficial and analyst-maintained; not reviewed or endorsed by any regulator.",
+      "status": "unofficial / analyst-maintained",
+      "redistribution": "permitted (CC0 selection + attribution); underlying source terms apply",
+      "boundary": "composite/profile of analyst-authored mappings over vendored catalogues; does not certify compliance"
+    }
+  ]
 }

@@ -25,6 +25,11 @@
         {
           "name": "resolved-from",
           "value": "energy-sp-1"
+        },
+        {
+          "name": "licence",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
+          "value": "Resolved control set derived from analyst-authored composite profiles (CC0 selection); inlined control prose carries its source catalogue's licence (CIRMP Rules / SOCI Act legislation: Crown copyright, Federal Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published permissions). Unofficial and analyst-maintained; not reviewed or endorsed by any regulator."
         }
       ]
     },
