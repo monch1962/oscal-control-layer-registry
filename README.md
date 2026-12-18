@@ -317,8 +317,31 @@ output.
 
 `python scripts/validate-catalogs.py` is an offline consistency check. It
 verifies that every index entry marked `shipped` has a real card, that each
-card's source URL is present and well-formed, and that the index marks nothing
-`shipped` that does not exist. Exit code is non-zero on any breach.
+card's source URL is present and well-formed, that the index marks nothing
+`shipped` that does not exist, and — since the licence pass — that every
+shipped OSCAL document under `oscal/`, `profiles/` and `profiles/resolved/`
+is recorded in `metadata/licence-manifest.json`, with the analyst-authored
+ones carrying a licence prop that contains the manifest's determination
+(whitespace-normalised substring match; the gate is negative-proven in the
+test suite). Exit code is non-zero on any breach.
+
+### Freshness gates
+
+Every generator that derives a committed artifact from vendored data is wired
+into `registry-ci.yml` with a `--check` byte-compare: catalogues (8),
+privacy-act, PSPF, ISO indices, the profiles in `profiles/` vs the
+`data/energy-supplier/` source pin (`generate-energy-profiles.py --check`),
+and the licence manifest. A stale artifact fails the build, not a later
+review.
+
+### Unit tests
+
+`python -W ignore::ResourceWarning -m unittest discover -s tests` runs the
+stdlib-only suite (no extra deps beyond the gate venv): the licence manifest
+must be bijective with the shipped files and its sentences must match
+`scripts/_licence.py`, and the energy pin must re-derive the committed
+profiles/resolved catalogs byte-identically. Wired into CI alongside the
+gates.
 
 ### Vendored-catalog and profile schema gates
 
