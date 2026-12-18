@@ -40,12 +40,13 @@ import re
 import sys
 import uuid
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _licence import LICENCE_RESOLVED, NS_UNOFFICIAL  # noqa: E402
+
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RESOLVED_DIR = os.path.join(REPO_ROOT, "profiles", "resolved")
 
-# Real namespace URIs for analyst-maintained props (replaces the .example
-# placeholders). Consumers resolve these to the repo that owns the vocabulary.
-NS_UNOFFICIAL = "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial"
+# Real namespace URI for the analyst-maintained crosswalk vocabulary.
 NS_CROSSWALK = "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk"
 
 
@@ -104,13 +105,7 @@ def convert(flat_path: str) -> dict:
                 {"name": "maintainer", "ns": NS_UNOFFICIAL, "value": "analyst-maintained"},
                 {"name": "composition", "value": flat.get("composition", "")},
                 {"name": "resolved-from", "value": flat.get("profile", "")},
-                {"name": "licence", "ns": NS_UNOFFICIAL,
-                 "value": ("Resolved control set derived from analyst-authored composite profiles "
-                           "(CC0 selection); inlined control prose carries its source catalogue's "
-                           "licence (CIRMP Rules / SOCI Act legislation: Crown copyright, Federal "
-                           "Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published "
-                           "permissions). Unofficial and analyst-maintained; not reviewed or endorsed "
-                           "by any regulator.")},
+                {"name": "licence", "ns": NS_UNOFFICIAL, "value": LICENCE_RESOLVED},
             ],
         },
         "groups": catalogs_groups,

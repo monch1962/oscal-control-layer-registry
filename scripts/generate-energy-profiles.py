@@ -31,32 +31,15 @@ import importlib.util
 import io
 import json
 import os
+import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(REPO, "scripts"))
+from _licence import LICENCE_PROFILE, LICENCE_RESOLVED, NS_UNOFFICIAL  # noqa: E402
+
 PIN = os.path.join(REPO, "data", "energy-supplier")
 PROFILE_OUT = os.path.join(REPO, "profiles")
 RESOLVED_OUT = os.path.join(REPO, "profiles", "resolved")
-
-NS_UNOFFICIAL = "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial"
-
-# Licence determination must match the licence manifest and the upstream
-# generators. The gate (validate-catalogs.py) asserts this sentence appears
-# verbatim (whitespace-normalised) in each emitted document's licence prop.
-LICENCE_PROFILE = (
-    "Profile selection, tailoring and crosswalk content are analyst-authored (CC0); "
-    "imported control prose carries its source catalogue's licence (CIRMP Rules / SOCI Act "
-    "legislation: Crown copyright, reproduced from the Federal Register under CC BY 4.0; "
-    "AESCSF v2: reference copy under AEMO's published permissions). Unofficial and "
-    "analyst-maintained; not reviewed or endorsed by any regulator."
-)
-LICENCE_RESOLVED = (
-    "Resolved control set derived from analyst-authored composite profiles "
-    "(CC0 selection); inlined control prose carries its source catalogue's "
-    "licence (CIRMP Rules / SOCI Act legislation: Crown copyright, Federal "
-    "Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published "
-    "permissions). Unofficial and analyst-maintained; not reviewed or endorsed "
-    "by any regulator."
-)
 
 HREF_MAP = [
     ("../catalog/cirmp-rules.catalog.json", "../oscal/cirmp-rules.catalog.oscal.json"),

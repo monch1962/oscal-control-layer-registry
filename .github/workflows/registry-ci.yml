@@ -52,6 +52,8 @@ jobs:
         run: python scripts/generate-privacy-act-catalog.py --check
       - name: Energy-supplier profiles track the cirmp-soci source pin
         run: python scripts/generate-energy-profiles.py --check
+      - name: Unit tests (licence manifest, energy pin)
+        run: python -W ignore::ResourceWarning -m unittest discover -s tests
       - name: PSPF Release 2026 catalog is not stale
         run: python scripts/generate-pspf-catalog.py --check
       - name: ISO 27017 control-index catalog is not stale
