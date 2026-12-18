@@ -28,6 +28,11 @@
           "value": "imports CIRMP-S8A (cyber and information security hazards — enhanced) as the governing obligation, plus the AESCSF v2 vulnerability and patch-management controls selected from the AESCSF<->CIRMP analyst crosswalk; AESCSF controls contribute to the capability, they do not replace the CIRMP obligation"
         },
         {
+          "name": "licence",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
+          "value": "Profile selection, tailoring and crosswalk content are analyst-authored (CC0); imported control prose carries its source catalogue's licence (CIRMP Rules / SOCI Act legislation: Crown copyright, reproduced from the Federal Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published permissions). Unofficial and analyst-maintained; not reviewed or endorsed by any regulator."
+        },
+        {
           "name": "client",
           "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/energy/crosswalk",
           "value": "Essential Energy (specific engagement)"

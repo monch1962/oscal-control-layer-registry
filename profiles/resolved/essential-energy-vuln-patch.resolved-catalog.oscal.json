@@ -1,6 +1,6 @@
 {
   "catalog": {
-    "uuid": "c6384f82-e6ba-4d71-99d8-e7813c32ca0a",
+    "uuid": "307fb80f-89a4-48b1-9994-9ce1755d7ca6",
     "metadata": {
       "title": "Essential Energy — CIRMP s.8A(2)(a)-(b) vulnerability \u0026 patch management (unofficial, engagement-scoped)",
       "version": "2026-12",
@@ -26,6 +26,11 @@
         {
           "name": "composition",
           "value": "imports CIRMP-S8A (cyber and information security hazards — enhanced) as the governing obligation, plus the AESCSF v2 vulnerability and patch-management controls selected from the AESCSF\u003c-\u003eCIRMP analyst crosswalk; AESCSF controls contribute to the capability, they do not replace the CIRMP obligation"
+        },
+        {
+          "name": "licence",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
+          "value": "Profile selection, tailoring and crosswalk content are analyst-authored (CC0); imported control prose carries its source catalogue's licence (CIRMP Rules / SOCI Act legislation: Crown copyright, reproduced from the Federal Register under CC BY 4.0; AESCSF v2: reference copy under AEMO's published permissions). Unofficial and analyst-maintained; not reviewed or endorsed by any regulator."
         },
         {
           "name": "client",
