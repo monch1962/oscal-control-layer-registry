@@ -10,57 +10,57 @@
       "props": [
         {
           "name": "osc-version",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "Security of Critical Infrastructure Act 2018 (No. 29, 2018) — Compilation No. 9, compilation date 4 June 2026 (C2026C00213)"
         },
         {
           "name": "osc-version-as-of-compilation-date",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "2026-06-04"
         },
         {
           "name": "generated-at",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "2026-12-10T00:00:00Z"
         },
         {
           "name": "status",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "unofficial"
         },
         {
           "name": "maintainer",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "analyst-maintained"
         },
         {
           "name": "licence",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "Catalogue content: CC0 (public domain). Underlying Commonwealth legislation remains subject to Crown copyright (CC BY 4.0); see the vendored source."
         },
         {
           "name": "registration-id",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "C2018A00029"
         },
         {
           "name": "compilation-id",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "C2026C00213"
         },
         {
           "name": "compilation",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "Compilation No. 9"
         },
         {
           "name": "verified-at",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "2026-12-10"
         },
         {
           "name": "provenance",
-          "ns": "https://cirmp-soci.example/unofficial",
+          "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
           "value": "Converted from the compiled instrument (Security of Critical Infrastructure Act 2018 (No. 29, 2018), Compilation No. 9, compilation id C2026C00213, registered C2018A00029); see source/. This catalogue is analyst-maintained for scoping, planning and cross-walk use, not legal advice: it summarises obligations as a faithful plain-language paraphrase and does not certify compliance or reproduce the legal text verbatim. Verify any obligation against the compiled legislation before relying on it in an engagement."
         }
       ]
@@ -78,17 +78,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30ac"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30AC"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -100,7 +100,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30AC"
                   }
                 ],
@@ -115,17 +115,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30ad"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30AD"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -137,7 +137,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30AD"
                   }
                 ],
@@ -152,17 +152,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30ae"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30AE"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -174,7 +174,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30AE"
                   }
                 ],
@@ -189,17 +189,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30af"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30AF"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -211,7 +211,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30AF"
                   }
                 ],
@@ -226,17 +226,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30ag"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30AG"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -248,7 +248,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30AG"
                   }
                 ],
@@ -263,17 +263,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30ah"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30AH"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -285,7 +285,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30AH"
                   }
                 ],
@@ -307,17 +307,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30aq"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30AQ"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -329,7 +329,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30AQ"
                   }
                 ],
@@ -351,17 +351,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30bc"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30BC"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -373,7 +373,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30BC"
                   }
                 ],
@@ -388,17 +388,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30bd"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30BD"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -410,7 +410,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30BD"
                   }
                 ],
@@ -432,17 +432,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30cd"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30CD"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -454,7 +454,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30CD"
                   }
                 ],
@@ -469,17 +469,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30ce"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30CE"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -491,7 +491,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30CE"
                   }
                 ],
@@ -506,17 +506,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30cg"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30CG"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -528,7 +528,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30CG"
                   }
                 ],
@@ -543,17 +543,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30ch"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30CH"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -565,7 +565,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30CH"
                   }
                 ],
@@ -580,17 +580,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30cj"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30CJ"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -602,7 +602,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30CJ"
                   }
                 ],
@@ -617,17 +617,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30cm"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30CM"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -639,7 +639,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30CM"
                   }
                 ],
@@ -654,17 +654,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30cq"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30CQ"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -676,7 +676,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30CQ"
                   }
                 ],
@@ -691,17 +691,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-30cu"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, s.30CU"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -713,7 +713,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, s.30CU"
                   }
                 ],
@@ -735,17 +735,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-part2"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, Part 2 (ss.23-30)"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -757,7 +757,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, Part 2 (ss.23-30)"
                   }
                 ],
@@ -772,17 +772,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-part3"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, Part 3 (ss.31-34)"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -794,7 +794,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, Part 3 (ss.31-34)"
                   }
                 ],
@@ -809,17 +809,17 @@
             "props": [
               {
                 "name": "obligation-id",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "soci-part4"
               },
               {
                 "name": "citation",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "SOCI Act, Part 4 (ss.36-47)"
               },
               {
                 "name": "status",
-                "ns": "https://cirmp-soci.example/unofficial",
+                "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                 "value": "unofficial"
               }
             ],
@@ -831,7 +831,7 @@
                 "props": [
                   {
                     "name": "citation",
-                    "ns": "https://cirmp-soci.example/unofficial",
+                    "ns": "https://github.com/monch1962/oscal-cirmp-soci/ns/unofficial",
                     "value": "SOCI Act, Part 4 (ss.36-47)"
                   }
                 ],
