@@ -132,18 +132,34 @@ the segment immediately before it: `.profile.oscal.json` for a profile,
 `.resolved-catalog.oscal.json` for a resolved-profile Catalog. A bare `*.json`
 in this tree is *not* OSCAL and should not be relied on as such.
 
-## Layout note (href remap)
+## Single source of truth: the cirmp-soci source pin
 
-These profiles were authored in the `oscal-cirmp-soci` upstream, whose layout
-uses `../catalog/…`, `../source/aescsf/…` and `../data/…`. Here they are
-remapped to resolve against this repo's `oscal/` layout (so import hrefs and
-the crosswalk `rlinks` resolve). If you regenerate a profile, re-apply the
-remap or regenerate in this layout.
+The energy-supplier profiles are authored upstream in `monch1962/oscal-cirmp-soci`.
+This repo vendors the upstream outputs verbatim under
+`data/energy-supplier/` (profiles + flat resolved exports, plus a
+`VERSION-VERIFICATION.md` recording the pinned upstream commit and a
+`SOURCES.sha256` manifest) — so "the registry tracks upstream" is a
+byte-checkable fact, not a promise.
+
+`scripts/generate-energy-profiles.py` is the single-source-of-truth bridge:
+it re-derives `profiles/energy-sp-{1,2}.profile.oscal.json` (re-pointing the
+import hrefs to this repo's `oscal/` layout and carrying the licence prop) and
+`profiles/resolved/energy-sp-{1,2}.resolved-catalog.oscal.json` (delegating to
+`build-resolved-catalogs.convert` so the uuid seed, group slugs and mapping
+are ONE derivation). Run it with `--check` to prove the committed outputs
+match the pin; the CI gate (`registry-ci.yml`) runs it every build. The
+crosswalk `rlinks` resolve against this repo's `oscal/` layout.
+
+Update process: re-run the upstream generators, copy the four output files
+into `data/energy-supplier/`, record the new upstream commit in
+`VERSION-VERIFICATION.md`, run `scripts/generate-energy-profiles.py` (no
+`--check`) to re-derive, then verify the full chain is green.
 
 ## Regenerating the resolved catalogs
 
 `scripts/build-resolved-catalogs.py` turns the flat, consumable control set
-(the sensor-facing export) into a NIST-valid resolved-profile Catalog;
+(the sensor-facing export) into a NIST-valid resolved-profile Catalog
+(E4EIT resolved catalogs are vendored official remaps, not converted here);
 `scripts/validate-oscal.py` then checks the result against the pinned schema.
 Both are deterministic — re-derive, don't hand-edit.
 
